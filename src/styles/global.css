@@ -1,23 +1,40 @@
 @import "tailwindcss";
 
 /* ── Reverse the Inversion design tokens ───────────────────────────────────────── */
+/* Dark is the default; light ("paper") is chosen with the theme toggle. Every
+   text colour meets WCAG AA contrast on its background. */
 :root {
   --gold:    #c8a45a;
   --bg:      #0a0a0a;
   --surface: #111111;
   --border:  #222222;
-  --muted:   #666666;
+  --muted:   #8a8a8a;
   --text:    #e8e4dc;
+  --truth:   #4f9e69;
+  --why:     #cf6464;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --gold:    #7d5f1e;
+  --bg:      #f6f3ec;
+  --surface: #ece7dc;
+  --border:  #d6cfbf;
+  --muted:   #5c574d;
+  --text:    #1a1814;
+  --truth:   #2f6b44;
+  --why:     #8f2f2f;
+  color-scheme: light;
 }
 
 /* Expose tokens to Tailwind v4 utilities (text-gold, bg-surface, …) */
-@theme {
-  --color-gold:    #c8a45a;
-  --color-bg:      #0a0a0a;
-  --color-surface: #111111;
-  --color-border:  #222222;
-  --color-muted:   #666666;
-  --color-text:    #e8e4dc;
+@theme inline {
+  --color-gold:    var(--gold);
+  --color-bg:      var(--bg);
+  --color-surface: var(--surface);
+  --color-border:  var(--border);
+  --color-muted:   var(--muted);
+  --color-text:    var(--text);
 
   --font-serif: Georgia, 'Times New Roman', Times, serif;
   --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
@@ -26,7 +43,6 @@
 /* ── Base ─────────────────────────────────────────────────────────── */
 html {
   background: var(--bg);
-  color-scheme: dark;
   scroll-behavior: smooth;
 }
 
@@ -76,3 +92,8 @@ sup.cite a {
 sup.cite a:hover {
   text-decoration: underline;
 }
+
+/* Theme toggle shows the sun in dark mode (switch to light) and the moon in light mode. */
+.theme-icon-moon { display: none; }
+:root[data-theme='light'] .theme-icon-sun { display: none; }
+:root[data-theme='light'] .theme-icon-moon { display: block; }

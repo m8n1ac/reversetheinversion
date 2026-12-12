@@ -72,8 +72,8 @@ const jsonLdHtml = JSON.stringify(jsonLd).replace(/</g, '\\u003c');
 // The three-question framework — label + accent per section.
 const SECTIONS = [
   { key: 'conditioned', label: 'What were we conditioned to believe?', accent: 'var(--gold)' },
-  { key: 'truth',       label: 'What is the actual truth?',            accent: '#4a9463'     },
-  { key: 'why',         label: 'Why?',                                 accent: '#a04040'     },
+  { key: 'truth',       label: 'What is the actual truth?',            accent: 'var(--truth)' },
+  { key: 'why',         label: 'Why?',                                 accent: 'var(--why)'   },
 ] as const;
 ---
 

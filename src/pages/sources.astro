@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EPISODES } from '../data/episodes.ts';
+import { SOURCES, SOURCE_KIND_LABEL, type SourceKind } from '../data/sources.ts';
+
+const pad = (x: number) => String(x).padStart(2, '0');
+const all = EPISODES.flatMap((e) => SOURCES[pad(e.n)]);
+const kinds = (Object.keys(SOURCE_KIND_LABEL) as SourceKind[])
+  .map((k) => ({ k, count: all.filter((s) => s.kind === k).length }))
+  .filter(({ count }) => count > 0);
+---
+
+<BaseLayout title="Sources" description={`All ${all.length} documents cited across the Reverse the Inversion archive, by entry and type.`}>
+  <section class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <header class="mb-10">
+      <p class="font-mono text-xs uppercase tracking-[0.3em] text-gold mb-4">The Archive</p>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight">Sources</h1>
+      <p class="text-muted mt-4 max-w-prose">{all.length} documents cited across {EPISODES.length} entries.</p>
+    </header>
+
+    <div class="mb-12" role="group" aria-label="Filter by type">
+      <p class="font-mono text-xs uppercase tracking-[0.2em] text-muted mb-3">Show</p>
+      <ul class="flex flex-wrap gap-2">
+        <li><button type="button" data-filter="all" aria-pressed="true" class="source-filter font-mono text-xs border border-border px-3 py-1.5">All <span class="text-gold">{all.length}</span></button></li>
+        {kinds.map(({ k, count }) => (
+          <li><button type="button" data-filter={k} aria-pressed="false" class="source-filter font-mono text-xs border border-border px-3 py-1.5">{SOURCE_KIND_LABEL[k]} <span class="text-gold">{count}</span></button></li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="space-y-14">
+      {EPISODES.map((e) => (
+        <section class="source-group" aria-labelledby={`src-${e.slug}`}>
+          <h2 id={`src-${e.slug}`} class="text-xl font-bold leading-snug mb-5">
+            <a href={`/episode/${e.slug}#sources`} class="hover:text-gold transition-colors">
+              <span class="font-mono text-sm text-gold mr-2">{pad(e.n)}</span>{e.title}
+            </a>
+          </h2>
+          <ol class="space-y-4">
+            {SOURCES[pad(e.n)].map((s) => (
+              <li data-kind={s.kind} class="source-item border-l border-border pl-4">
+                <a href={s.url} target="_blank" rel="noopener noreferrer" class="leading-snug underline decoration-border hover:decoration-gold hover:text-gold transition-colors">{s.title}</a>
+                <p class="mt-1 text-sm text-muted">
+                  <span class="font-mono text-[0.65rem] uppercase tracking-[0.15em] mr-2">{SOURCE_KIND_LABEL[s.kind]}</span>{s.supports}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.source-filter');
+  const items = document.querySelectorAll<HTMLElement>('.source-item');
+  const groups = document.querySelectorAll<HTMLElement>('.source-group');
+  buttons.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const kind = btn.dataset.filter;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      items.forEach((li) => (li.hidden = kind !== 'all' && li.dataset.kind !== kind));
+      groups.forEach((g) => (g.hidden = !g.querySelector('.source-item:not([hidden])')));
+    }),
+  );
+</script>
+
+<style>
+  .source-filter { color: var(--muted); }
+  .source-filter:hover { color: var(--text); border-color: var(--gold); }
+  .source-filter[aria-pressed='true'] { color: var(--gold); border-color: var(--gold); }
+</style>
