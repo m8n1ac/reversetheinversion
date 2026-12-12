@@ -60,3 +60,19 @@ button:focus-visible {
   outline-offset: 3px;
   border-radius: 1px;
 }
+
+/* Footnote markers in entry copy, linking to the Sources list */
+sup.cite {
+  font-family: var(--font-mono);
+  font-size: 0.65em;
+  line-height: 0;
+  margin-left: 1px;
+}
+sup.cite a {
+  color: var(--gold);
+  text-decoration: none;
+  padding: 0 1px;
+}
+sup.cite a:hover {
+  text-decoration: underline;
+}

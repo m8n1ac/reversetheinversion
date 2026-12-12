@@ -1,0 +1,32 @@
+---
+import EpisodeLayout from '../../components/EpisodeLayout.astro';
+---
+
+<EpisodeLayout
+  episodeNumber="27"
+  title={"Human Radiation Experiments and Project Sunshine"}
+  subtitle={"Plutonium injections, Project Sunshine, and the bodies the Atomic Energy Commission measured without asking"}
+  intro={"Between 1944 and 1974 the federal government sponsored nearly four thousand human radiation experiments, with little evidence of consent practices outside research on healthy volunteers [1]. At the same time the Atomic Energy Commission gathered bones from the dead, many of them infants, to measure the fallout from its own weapons tests. Both programs were documented by the government itself, and both were withheld for decades."}
+  topics={[
+    {
+      heading: "The Injections",
+      conditioned: "Cold War nuclear medicine was conducted by physicians on consenting patients for their own benefit, and the abuses of human experimentation belonged to other regimes.",
+      truth: [
+        "On April 10, 1945, at Oak Ridge, a patient designated HP-12, Ebb Cade, was injected with 4.7 micrograms of plutonium; one physician involved later recalled that there was no consent from the patient, though a colleague disputed the account [2]. Eighteen people were injected between 1945 and 1947, at Oak Ridge, Chicago, Rochester and the University of California [2]. Of one Rochester subject, her son Milton Stadt said, \"My mother and father were never told or asked for any kind of consent to have this done to them\" [2].",
+        "In October 1986 a staff report for Representative Edward J. Markey's House subcommittee, American Nuclear Guinea Pigs, identified \"31 experiments, during which about 695 persons were exposed,\" and concluded that \"American citizens thus became nuclear calibration devices\" [5]. Eileen Welsome's series in the Albuquerque Tribune appeared a month before Energy Secretary Hazel O'Leary released documents on the injections in December 1993 [4]. Welsome's reporting won a 1994 Pulitzer Prize and became The Plutonium Files (Dial Press, 1999) [6].",
+        "In January 1994 President Clinton created the Advisory Committee on Human Radiation Experiments [4]. Its final report, issued in October 1995 [3], found \"little evidence of rules or practices of consent except in research with healthy subjects\" and several hundred intentional releases of radiation into the environment [1]. The President apologized, and the government settled with the sixteen plutonium families who came forward [3].",
+      ],
+      why: "The weapons program needed to know how much plutonium a worker's body would retain, and the most direct measurement was a human body. Hospital patients were available, and classification kept the work from review. Nine years separated the Markey report from the advisory committee's accounting, and the records moved only after a newspaper series and a cabinet secretary's decision to release them [4][5].",
+    },
+    {
+      heading: "The Bones",
+      conditioned: "Fallout from atmospheric testing was monitored openly through air, soil and milk sampling, and the dead were left undisturbed.",
+      truth: [
+        "Project Sunshine, co-sponsored by the Atomic Energy Commission and the RAND Corporation from 1953, measured strontium-90 in human bone [7]. At an August 1953 meeting of the AEC's General Advisory Committee, Willard Libby \"commented on the difficulty of obtaining human samples,\" and the minutes record that \"stillborn babies, which are often turned over to the physician for disposal, might be a practical source\" [7].",
+        "At a secret meeting in 1955 Libby, by then an AEC commissioner, said: \"Human samples are of prime importance, and if anybody knows how to do a good job of body snatching,\" they would be serving their country [8]. Documents released by the presidential advisory committee in June 1995 showed the AEC used \"a surreptitious worldwide network of doctors and hospitals\" to collect \"teeth, bones and other body parts from dead babies and adults\" [8].",
+        "ABC News reported in 2001, citing United States government documents, that \"More than 1,500 cadavers — many of them babies\" had been gathered from half a dozen countries in the 1950s, and that Australia's health ministry had opened an investigation [9]. Australia's own strontium-90 program ran from 1957 to 1978, taking bone from the deceased, particularly young children, without the knowledge of their families, according to the International Campaign to Abolish Nuclear Weapons [10].",
+      ],
+      why: "Atmospheric testing could continue only if fallout was judged tolerable, and that judgment required bone from the population receiving it. Asking families would have announced what was being measured [8]. The advisory committee concluded that the greatest harm \"may be the legacy of distrust they created\" [1].",
+    },
+  ]}
+/>

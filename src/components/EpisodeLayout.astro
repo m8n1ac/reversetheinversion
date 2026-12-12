@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { EPISODES, episodeByNumber } from '../data/episodes.ts';
+import { episodeByNumber } from '../data/episodes.ts';
+import { SOURCES, SOURCE_KIND_LABEL } from '../data/sources.ts';
+import { cite } from '../lib/cite.ts';
 
 interface Topic {
   /** Optional segment heading */
@@ -29,6 +31,9 @@ const n = parseInt(episodeNumber, 10);
 const pad = (x: number) => String(x).padStart(2, '0');
 const prevEp = episodeByNumber(n - 1) ?? null;
 const nextEp = episodeByNumber(n + 1) ?? null;
+const sources = SOURCES[episodeNumber] ?? [];
+// Documents that carry their own authority get the gold badge.
+const DOCUMENTARY = new Set(['primary', 'official', 'court', 'legislative']);
 
 // The three-question framework — label + accent per section.
 const SECTIONS = [
@@ -40,7 +45,7 @@ const SECTIONS = [
 
 <BaseLayout
   title={title}
-  description={`${subtitle} — Reverse the Inversion. Episode ${episodeNumber}.`}
+  description={`${subtitle} — Reverse the Inversion. Entry ${episodeNumber}.`}
   episode={{ number: n }}
 >
   <article class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
@@ -62,7 +67,7 @@ const SECTIONS = [
       </div>
 
       {intro && (
-        <p class="mt-8 text-lg leading-relaxed border-t border-border pt-8">{intro}</p>
+        <p class="mt-8 text-lg leading-relaxed border-t border-border pt-8" set:html={cite(intro)} />
       )}
     </header>
 
@@ -91,11 +96,11 @@ const SECTIONS = [
                 {key === 'truth' ? (
                   <div class="space-y-4">
                     {topic.truth.map((para) => (
-                      <p class="leading-relaxed">{para}</p>
+                      <p class="leading-relaxed" set:html={cite(para)} />
                     ))}
                   </div>
                 ) : (
-                  <p class="leading-relaxed">{key === 'conditioned' ? topic.conditioned : topic.why}</p>
+                  <p class="leading-relaxed" set:html={cite(key === 'conditioned' ? topic.conditioned : topic.why)} />
                 )}
               </div>
             ))}
@@ -103,6 +108,36 @@ const SECTIONS = [
         </section>
       ))}
     </div>
+
+    <!-- ── Sources ─────────────────────────────────────────────── -->
+    {sources.length > 0 && (
+      <section id="sources" class="mt-20 pt-10 border-t border-border" aria-labelledby="sources-heading">
+        <h2 id="sources-heading" class="font-mono text-xs uppercase tracking-[0.3em] text-muted mb-8">
+          Sources <span class="text-gold">({sources.length})</span>
+        </h2>
+        <ol class="space-y-6" role="doc-endnotes">
+          {sources.map((s, i) => (
+            <li id={`source-${i + 1}`} class="flex gap-4 scroll-mt-24">
+              <span class="font-mono text-xs text-gold pt-1 w-6 shrink-0 text-right">{i + 1}</span>
+              <div>
+                <a href={s.url} target="_blank" rel="noopener noreferrer" class="leading-snug underline decoration-border hover:decoration-gold hover:text-gold transition-colors">
+                  {s.title}
+                </a>
+                {s.also?.map((a) => (
+                  <> · <a href={a.url} target="_blank" rel="noopener noreferrer" class="text-muted underline decoration-border hover:text-gold">{a.title}</a></>
+                ))}
+                <p class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+                  <span class={`font-mono text-[0.65rem] uppercase tracking-[0.15em] border px-2 py-0.5 ${DOCUMENTARY.has(s.kind) ? 'border-gold text-gold' : 'border-border text-muted'}`}>
+                    {SOURCE_KIND_LABEL[s.kind]}
+                  </span>
+                  <span>{s.supports}</span>
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
 
     <!-- ── Prev / Next navigation ──────────────────────────────── -->
     <nav class="mt-12 pt-8 border-t border-border flex items-center justify-between gap-4 font-mono text-xs uppercase tracking-[0.2em]" aria-label="Entry">

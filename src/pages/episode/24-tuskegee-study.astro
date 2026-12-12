@@ -1,0 +1,32 @@
+---
+import EpisodeLayout from '../../components/EpisodeLayout.astro';
+---
+
+<EpisodeLayout
+  episodeNumber="24"
+  title={"The Tuskegee Study"}
+  subtitle={"Forty years of watching disease in men who were never told"}
+  intro={"From 1932 to 1972 the United States Public Health Service observed hundreds of Black men in Macon County, Alabama, to record the course of syphilis left untreated [1][4]. The men were not asked for consent and were not told what the study was. They were not offered the cure that became standard while it ran [1][2]."}
+  topics={[
+    {
+      heading: "The Study",
+      conditioned: "The study was a well-meant project of its time, and the men in it were patients receiving their government's care.",
+      truth: [
+        "In 1932 the Public Health Service, working with the Tuskegee Institute, \"began a study to record the natural history of syphilis,\" enrolling \"600 Black men – 399 with syphilis, 201 who did not have the disease\" [1]. Researchers told the men they were being treated for \"bad blood\" and gave them \"free medical exams, free meals, and burial insurance\" [1]. The CDC states that \"researchers did not collect informed consent from participants\" [2].",
+        "By 1943 \"penicillin was the treatment of choice for syphilis,\" yet the participants \"were not offered treatment\" [1]. The federal panel later convened to review the study concluded that \"Penicillin therapy should have been made available to the participants in this study not later than 1953\" and judged the study \"ethically unjustified in 1932\" [4].",
+        "The men and their families bore the cost. According to the Associated Press, by the time the study was exposed at least seven men had died directly of syphilis and another 154 of heart disease [3]. The CDC records that \"some women contracted syphilis from men who participated in the study's syphilitic group\" [2].",
+      ],
+      why: "A long observational series yields data only if nobody intervenes, and the Public Health Service kept this one running as a scientific asset for four decades, even after a cure was standard [1][9]. Meals, examinations and burial insurance secured the men's attendance, not their health [1]. In 1997 the President called it \"a study so clearly racist\" [8].",
+    },
+    {
+      heading: "Exposure, Hearings, Apology",
+      conditioned: "Once the government learned of the study it ended it, and the wrong was set right.",
+      truth: [
+        "The government already knew. In 1966 Peter Buxtun, a Public Health Service employee in San Francisco, learned of the study, twice raised objections with his superiors, and was told to tend to his own work [3]. The study went on until an AP story by Jean Heller ran on July 25, 1972 [3]. An advisory panel called it \"ethically unjustified\" and advised stopping it in October 1972 [1].",
+        "In 1973 Senator Edward Kennedy's health subcommittee held hearings on human experimentation [7]. Kennedy said the risks of new drugs and procedures are borne \"most often by the poor, the minority groups and the institutionalized\" [6]. Survivors Charlie Pollard and Lester Scott testified they had been told only of \"bad blood\"; Pollard said that after 25 years in the study he had received $25 and a certificate [5].",
+        "A class-action suit ended in \"a $10 million, out-of-court settlement in 1974\" [1], and the National Research Act of July 12, 1974 created the national commission on human subjects [9]. On May 16, 1997, with five survivors present, President Clinton said: \"The United States Government did something that was wrong, deeply, profoundly, morally wrong\" [8]. The last participant died in January 2004 [1].",
+      ],
+      why: "Every corrective step came from outside the agency's chain of command: an employee whose objections were set aside, a wire-service reporter, a review panel, a lawsuit and a Senate subcommittee [1][3][5]. The institution running the study had the information, the authority and decades in which to stop it, and did not.",
+    },
+  ]}
+/>
