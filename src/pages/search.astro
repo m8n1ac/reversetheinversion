@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search" description="Search every entry and source in the Reverse the Inversion archive.">
+  <link slot="head" href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <section class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <p class="font-mono text-xs uppercase tracking-[0.3em] text-gold mb-4">The Archive</p>
+    <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-10">Search</h1>
+    <div id="search"></div>
+  </section>
+</BaseLayout>
+
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>
+  const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) ui.triggerSearch(q);
+</script>
+
+<style is:global>
+  #search {
+    --pagefind-ui-scale: 1;
+    --pagefind-ui-primary: var(--gold);
+    --pagefind-ui-text: var(--text);
+    --pagefind-ui-background: var(--bg);
+    --pagefind-ui-border: var(--border);
+    --pagefind-ui-tag: var(--surface);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 0;
+    --pagefind-ui-font: inherit;
+  }
+</style>

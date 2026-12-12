@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import EntryList from '../components/EntryList.astro';
 import { EPISODES } from '../data/episodes.ts';
+import { TAGS, entriesFor, type TagId } from '../data/tags.ts';
 ---
 
 <BaseLayout
@@ -16,33 +18,21 @@ import { EPISODES } from '../data/episodes.ts';
         {EPISODES.length} entries. Three questions each.
         <span class="italic">Examine in any order. The record is interconnected.</span>
       </p>
+      <nav class="mt-8" aria-label="Themes">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-muted mb-3">Browse by theme</p>
+        <ul class="flex flex-wrap gap-2">
+          {(Object.keys(TAGS) as TagId[]).map((t) => (
+            <li>
+              <a href={`/tags/${t}`} class="font-mono text-xs border border-border px-3 py-1.5 text-muted hover:border-gold hover:text-gold transition-colors">
+                {TAGS[t]} <span class="text-gold">{entriesFor(t).length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
     </header>
 
-    <ol class="border-t border-border">
-      {EPISODES.map(({ n, slug, title, topic, blurb }) => (
-        <li>
-          <a
-            href={`/episode/${slug}`}
-            class="group flex gap-5 sm:gap-8 py-7 border-b border-border transition-colors hover:bg-surface px-3 -mx-3"
-          >
-            <span class="font-mono text-gold text-sm tracking-widest pt-1.5 shrink-0 w-8">
-              {String(n).padStart(2, '0')}
-            </span>
-            <div class="flex-1 min-w-0">
-              <h2 class="text-xl sm:text-2xl font-bold leading-snug group-hover:text-gold transition-colors">
-                {title}
-              </h2>
-              <p class="font-mono text-[11px] uppercase tracking-[0.15em] text-muted mt-1.5">{topic}</p>
-              <p class="text-sm text-muted mt-2.5 leading-relaxed">{blurb}</p>
-            </div>
-            <span
-              class="self-center font-mono text-muted group-hover:text-gold transition-all group-hover:translate-x-1 shrink-0 hidden sm:block"
-              aria-hidden="true"
-            >&rarr;</span>
-          </a>
-        </li>
-      ))}
-    </ol>
+    <EntryList entries={EPISODES} />
 
   </section>
 </BaseLayout>

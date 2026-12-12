@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TAGS, entriesFor, type TagId } from '../../data/tags.ts';
+---
+
+<BaseLayout title="Themes" description="The Reverse the Inversion archive grouped by theme: intelligence agencies, finance, war, science and space, public health, media, history and religion.">
+  <section class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <p class="font-mono text-xs uppercase tracking-[0.3em] text-gold mb-4">The Archive</p>
+    <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-12">Themes</h1>
+    <ul class="border-t border-border">
+      {(Object.keys(TAGS) as TagId[]).map((t) => (
+        <li class="border-b border-border">
+          <a href={`/tags/${t}`} class="flex items-baseline justify-between gap-4 py-5 hover:text-gold transition-colors">
+            <span class="text-xl font-bold">{TAGS[t]}</span>
+            <span class="font-mono text-xs text-muted">{entriesFor(t).length} entries</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

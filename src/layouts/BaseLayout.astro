@@ -21,6 +21,7 @@ interface Props {
 }
 
 const { title, description, episode, ogImage = '/og.png' } = Astro.props;
+const ogImageAlt = episode ? title : 'Reverse the Inversion — everything you were taught. The record reconsidered.';
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 // Absolute URL is required — iMessage, Slack, and Twitter all reject relative og:image.
@@ -43,6 +44,7 @@ const fullTitle = episode?.number != null
     <link rel="canonical" href={canonicalURL} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="Reverse the Inversion" href="/rss.xml" />
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
@@ -55,7 +57,7 @@ const fullTitle = episode?.number != null
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Reverse the Inversion — everything you were taught. The record reconsidered." />
+    <meta property="og:image:alt" content={ogImageAlt} />
     {episode?.audioUrl && (
       <meta property="og:audio" content={new URL(episode.audioUrl, Astro.site)} />
     )}

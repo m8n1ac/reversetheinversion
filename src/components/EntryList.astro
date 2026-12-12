@@ -1,0 +1,28 @@
+---
+import type { EpisodeMeta } from '../data/episodes.ts';
+import { SOURCES } from '../data/sources.ts';
+import TagChips from './TagChips.astro';
+
+interface Props { entries: EpisodeMeta[] }
+const { entries } = Astro.props;
+const pad = (x: number) => String(x).padStart(2, '0');
+---
+
+<ol class="border-t border-border">
+  {entries.map(({ n, slug, title, topic, blurb }) => (
+    <li class="flex gap-5 sm:gap-8 py-7 border-b border-border px-3 -mx-3">
+      <span class="font-mono text-gold text-sm tracking-widest pt-1.5 shrink-0 w-8">{pad(n)}</span>
+      <div class="flex-1 min-w-0">
+        <h2 class="text-xl sm:text-2xl font-bold leading-snug">
+          <a href={`/episode/${slug}`} class="hover:text-gold transition-colors">{title}</a>
+        </h2>
+        <p class="font-mono text-[11px] uppercase tracking-[0.15em] text-muted mt-1.5">{topic}</p>
+        <p class="text-sm text-muted mt-2.5 leading-relaxed">{blurb}</p>
+        <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <TagChips n={n} />
+          <span class="font-mono text-[0.65rem] uppercase tracking-[0.15em] text-muted">{SOURCES[pad(n)].length} sources</span>
+        </div>
+      </div>
+    </li>
+  ))}
+</ol>

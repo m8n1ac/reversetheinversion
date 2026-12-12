@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reversetheinversion.com/sitemap-index.xml

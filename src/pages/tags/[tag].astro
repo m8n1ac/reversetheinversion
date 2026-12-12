@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EntryList from '../../components/EntryList.astro';
+import { TAGS, entriesFor, type TagId } from '../../data/tags.ts';
+
+export function getStaticPaths() {
+  return (Object.keys(TAGS) as TagId[]).map((tag) => ({ params: { tag } }));
+}
+
+const tag = Astro.params.tag as TagId;
+const entries = entriesFor(tag);
+---
+
+<BaseLayout title={TAGS[tag]} description={`${entries.length} Reverse the Inversion entries on ${TAGS[tag].toLowerCase()}.`}>
+  <section class="max-w-3xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <header class="mb-12">
+      <a href="/tags" class="font-mono text-xs uppercase tracking-[0.2em] text-muted hover:text-gold transition-colors">&larr; All themes</a>
+      <h1 class="text-4xl sm:text-5xl font-bold leading-tight mt-8">{TAGS[tag]}</h1>
+      <p class="text-muted mt-4">{entries.length} entries</p>
+    </header>
+    <EntryList entries={entries} />
+  </section>
+</BaseLayout>

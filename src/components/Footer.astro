@@ -1,10 +1,20 @@
 ---
+const LINKS = [
+  { href: '/episodes', label: 'Archive' },
+  { href: '/tags', label: 'Themes' },
+  { href: '/search', label: 'Search' },
+  { href: '/about', label: 'About' },
+  { href: '/rss.xml', label: 'RSS' },
+];
 ---
 
 <footer class="border-t border-border mt-24">
-  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-10 font-mono text-xs text-muted leading-relaxed">
-    <p>
-      Reverse the Inversion — reversetheinversion.com
-    </p>
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-10 font-mono text-xs text-muted leading-relaxed flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <p>Reverse the Inversion — reversetheinversion.com</p>
+    <ul class="flex flex-wrap gap-x-6 gap-y-2 uppercase tracking-[0.2em]">
+      {LINKS.map(({ href, label }) => (
+        <li><a href={href} class="hover:text-gold transition-colors">{label}</a></li>
+      ))}
+    </ul>
   </div>
 </footer>

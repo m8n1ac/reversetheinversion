@@ -2,6 +2,8 @@
 const LINKS = [
   { href: '/', label: 'Home' },
   { href: '/episodes', label: 'Archive' },
+  { href: '/tags', label: 'Themes' },
+  { href: '/search', label: 'Search' },
   { href: '/about', label: 'About' },
 ];
 
@@ -19,7 +21,7 @@ const isActive = (href: string) =>
     </a>
 
     <!-- Desktop links -->
-    <ul class="hidden sm:flex items-center gap-8">
+    <ul class="hidden md:flex items-center gap-8">
       {LINKS.map(({ href, label }) => (
         <li>
           <a
@@ -42,7 +44,7 @@ const isActive = (href: string) =>
     <button
       id="nav-toggle"
       type="button"
-      class="sm:hidden flex flex-col justify-center items-center w-10 h-10 gap-[5px] group"
+      class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-[5px] group"
       aria-expanded="false"
       aria-controls="mobile-menu"
       aria-label="Open menu"
@@ -54,7 +56,7 @@ const isActive = (href: string) =>
   </nav>
 
   <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden sm:hidden border-t border-border bg-surface">
+  <div id="mobile-menu" class="hidden md:hidden border-t border-border bg-surface">
     <ul class="px-5 py-3">
       {LINKS.map(({ href, label }) => (
         <li>

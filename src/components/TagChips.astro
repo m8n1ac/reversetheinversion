@@ -1,0 +1,16 @@
+---
+import { TAGS, tagsFor } from '../data/tags.ts';
+
+interface Props { n: number }
+const { n } = Astro.props;
+---
+
+<ul class="flex flex-wrap gap-2" aria-label="Themes">
+  {tagsFor(n).map((t) => (
+    <li>
+      <a href={`/tags/${t}`} class="font-mono text-[0.65rem] uppercase tracking-[0.15em] border border-border text-muted px-2 py-0.5 hover:border-gold hover:text-gold transition-colors">
+        {TAGS[t]}
+      </a>
+    </li>
+  ))}
+</ul>
