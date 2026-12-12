@@ -1,6 +1,6 @@
 /**
  * Sources for every entry, keyed by the zero-padded entry number.
- * Entries 21 onward cite these by number with [n] markers in their text.
+ * Every entry cites these by number with [n] markers in its text.
  */
 export type SourceKind = 'primary' | 'official' | 'court' | 'legislative' | 'research' | 'book' | 'journalism' | 'proponent' | 'reference';
 
