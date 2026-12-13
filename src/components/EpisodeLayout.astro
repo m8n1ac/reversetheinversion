@@ -4,6 +4,7 @@ import { episodeByNumber } from '../data/episodes.ts';
 import { SOURCES, SOURCE_KIND_LABEL } from '../data/sources.ts';
 import { cite } from '../lib/cite.ts';
 import { relatedTo } from '../data/tags.ts';
+import { SCANS } from '../data/scans.ts';
 import TagChips from './TagChips.astro';
 
 interface Topic {
@@ -40,6 +41,7 @@ const sources = SOURCES[episodeNumber] ?? [];
 const DOCUMENTARY = new Set(['primary', 'official', 'court', 'legislative']);
 
 const related = relatedTo(n);
+const scan = SCANS[n];
 const pageURL = new URL(`/episode/${entry.slug}/`, Astro.site).href;
 const ogImage = `/og/${entry.slug}.png`;
 
@@ -107,6 +109,19 @@ const SECTIONS = [
         <p class="mt-8 text-lg leading-relaxed border-t border-border pt-8" set:html={cite(intro)} />
       )}
     </header>
+
+    <!-- ── Document scan ───────────────────────────────────────── -->
+    {scan && (
+      <figure class="mb-16 border border-border bg-surface p-4 sm:p-6" data-pagefind-ignore>
+        <a href={scan.page} target="_blank" rel="noopener noreferrer" class="block max-w-md mx-auto">
+          <img src={scan.src} width={scan.width} height={scan.height} alt={scan.alt} loading="lazy" decoding="async" class="w-full h-auto border border-border bg-white" />
+        </a>
+        <figcaption class="mt-4 text-sm leading-relaxed">
+          {scan.caption}
+          <span class="block mt-1 font-mono text-[0.7rem] text-muted">{scan.credit} <a href={scan.page} target="_blank" rel="noopener noreferrer" class="underline hover:text-gold">Full size</a></span>
+        </figcaption>
+      </figure>
+    )}
 
     <!-- ── Topics: the three-question framework ────────────────── -->
     <div class="space-y-16">
