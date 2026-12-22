@@ -137,12 +137,21 @@ p.hero-rise { animation-delay: .25s; }
 .band { padding-block: 4.5rem; position: relative; }
 .band::before { content: ''; position: absolute; inset: 0 var(--gutter) auto; border-top: 1px solid var(--border); }
 .band .band-title { margin-bottom: 2.5rem; }
-.questions, .cards { display: grid; gap: 1.25rem; }
+.cards { display: grid; gap: 1.25rem; }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 768px) { .questions { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 1024px) { .cards { grid-template-columns: repeat(3, 1fr); } }
-.panel, .card { background: var(--surface); border: 1px solid var(--border); padding: 1.625rem; }
-.panel p { margin-top: 1rem; font-size: 1.1875rem; font-style: italic; line-height: 1.4; }
+/* The three questions read downward: above the archive on phones and tablets,
+   and down the left side, level with the middle of the window, on wider screens. */
+.framework { margin-bottom: 4.5rem; }
+.questions { border-left: 1px solid var(--gold); }
+.questions li { padding: .25rem 0 .25rem 1.75rem; }
+.questions li + li { margin-top: 2.25rem; }
+.questions p { margin-top: .5rem; font-size: 1.375rem; font-style: italic; line-height: 1.35; }
+@media (min-width: 1024px) {
+  .home-body { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 3.5rem; }
+  .framework { position: sticky; top: max(6rem, calc(50vh - 13rem)); align-self: start; margin-bottom: 0; }
+}
+@media (min-width: 1700px) { .home-body .cards { grid-template-columns: repeat(3, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--border); padding: 1.625rem; }
 .card { display: flex; flex-direction: column; transition: transform .2s, border-color .2s; }
 .card:hover { color: inherit; border-color: var(--gold); transform: translateY(-4px); }
 .card h3 { margin-top: .75rem; font-size: 1.1875rem; }

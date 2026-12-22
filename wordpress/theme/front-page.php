@@ -12,27 +12,29 @@ get_header(); ?>
   <p class="hero-sub hero-rise">A structured archive of alternative accounts.</p>
 </section>
 
-<section class="band wide">
-  <h2 class="band-title">The Framework <span>/</span> every entry, three questions</h2>
-  <div class="questions">
-    <?php foreach (RTI_QUESTIONS as $key => $question) : ?>
-      <div class="panel"><span class="num"><?php echo $numerals[$key]; ?>.</span><p><?php echo $question; ?></p></div>
-    <?php endforeach; ?>
-  </div>
-</section>
+<div class="home-body band wide">
+  <section class="framework" aria-labelledby="framework-title">
+    <h2 id="framework-title" class="band-title">The Framework <span>/</span> every entry, three questions</h2>
+    <ol class="questions">
+      <?php foreach (RTI_QUESTIONS as $key => $question) : ?>
+        <li><span class="num"><?php echo $numerals[$key]; ?>.</span><p><?php echo $question; ?></p></li>
+      <?php endforeach; ?>
+    </ol>
+  </section>
 
-<section class="band wide">
-  <h2 class="band-title">The Archive <span>/</span> <?php echo count($entries); ?> entries</h2>
-  <div class="cards">
-    <?php foreach ($entries as $e) : ?>
-      <a class="card" href="<?php echo esc_url(get_permalink($e)); ?>">
-        <span class="num"><?php echo rti_pad($e->menu_order); ?></span>
-        <h3><?php echo esc_html(get_the_title($e)); ?></h3>
-        <p class="topic"><?php echo esc_html(rti_meta($e->ID, 'topic')); ?></p>
-        <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
-        <span class="more">Examine <span>&rarr;</span></span>
-      </a>
-    <?php endforeach; ?>
-  </div>
-</section>
+  <section aria-labelledby="archive-title">
+    <h2 id="archive-title" class="band-title">The Archive <span>/</span> <?php echo count($entries); ?> entries</h2>
+    <div class="cards">
+      <?php foreach ($entries as $e) : ?>
+        <a class="card" href="<?php echo esc_url(get_permalink($e)); ?>">
+          <span class="num"><?php echo rti_pad($e->menu_order); ?></span>
+          <h3><?php echo esc_html(get_the_title($e)); ?></h3>
+          <p class="topic"><?php echo esc_html(rti_meta($e->ID, 'topic')); ?></p>
+          <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
+          <span class="more">Examine <span>&rarr;</span></span>
+        </a>
+      <?php endforeach; ?>
+    </div>
+  </section>
+</div>
 <?php get_footer();
