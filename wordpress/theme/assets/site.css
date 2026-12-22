@@ -135,7 +135,7 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .hero-top { display: block; color: var(--muted); font-size: clamp(.875rem, .5rem + 1.6vw, 1.75rem); letter-spacing: .5em; }
 .hero-word { display: block; width: fit-content; margin-top: 1.25rem; font-size: clamp(2.3rem, 10.8vw, 6.25rem); letter-spacing: .18em; margin-right: -.18em; transform-origin: 50% 55%; animation: flip-upright 1.5s cubic-bezier(.65, 0, .25, 1) .25s both; }
 .hero-art {
-  width: min(84vw, 30rem); margin: 0 calc(-1 * var(--gutter)) clamp(-2.5rem, (20rem - 100vw) * .3, 0rem) auto; mix-blend-mode: screen; animation: art-in 1.6s ease-out both;
+  width: min(84vw, 30rem); margin: 0 calc(-1 * var(--gutter)) clamp(-2.5rem, (27rem - 100vw) * .3, 0rem) auto; mix-blend-mode: screen; animation: art-in 1.6s ease-out both;
   mask: linear-gradient(90deg, transparent 8%, #000 26%, #000 90%, transparent), linear-gradient(#000 88%, transparent); mask-composite: intersect;
 }
 [data-theme='light'] .hero-art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: multiply; }
