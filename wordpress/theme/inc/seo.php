@@ -109,6 +109,15 @@ add_action('pre_get_posts', function (WP_Query $q) {
 add_filter('the_title_rss', function (string $title): string {
     return get_post_type() === 'entry' ? 'Entry ' . rti_pad(get_post()->menu_order) . ": $title" : $title;
 });
+// The site has one feed: every other feed address leads to it.
+add_action('template_redirect', function () {
+    if (is_feed() && !get_query_var('rti_all')) {
+        wp_safe_redirect(home_url('/rss.xml'), 301);
+        exit;
+    }
+}, 0);
+// An unknown address gets the not-found page, never a redirect to the home page.
+add_filter('redirect_canonical', fn($to) => is_404() ? false : $to);
 // The feed names the site as author, never the login.
 add_filter('the_author', fn($name) => is_feed() ? get_bloginfo('name') : $name);
 add_filter('the_generator', '__return_empty_string');

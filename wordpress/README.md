@@ -2,8 +2,8 @@
 
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
-- `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page poster and the site icon (`import.php` runs both).
-- `media/` the poster, the site icon and the layout the share picture (`public/og.png`) is made from.
+- `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page picture and the site icon (`import.php` runs both).
+- `media/` the prism at the top of the home page, the first poster, the site icon and the layout the share picture (`public/og.png`) is made from.
 - `server/` the PHP and nginx settings.
 
 ## Set up the private copy
@@ -36,10 +36,11 @@ Have a separate verification agent do this, fix what it finds, and check again u
   - Opening and saving entry 21 keeps its 8 sources, and no block is marked invalid.
   - Upload one picture, one video, one audio file, no large samples: a few MB at most, through the Media Library. Put them in a draft blog post and a draft entry, and check that they show and play. Report the upload limit as configured.
   - A blog post can be published from the editor and appears at `/blog/`. A scheduled post publishes on time.
-- Home page: the poster is whole, centered and sharp at the top; the three questions run down the left side from 1024 pixels up; the group bar jumps to each group. Page descriptions, share tags and `/rss.xml` carry the line "Almost everything you KNOW is a LIE". `/og.png` is the prism card, `/favicon.ico` and the icon links in the page show the two triangles. A new entry appears in the group picked for it.
+- Home page: the prism stands alone in the top right corner with no visible box, dark and light, and never touches the headline; "INVERSION" turns upright once (not with reduced motion); the three questions run down the left side from 1024 pixels up; the group bar jumps to each group. Page descriptions, share tags and `/rss.xml` carry the line "Almost everything you KNOW is a LIE". `/og.png` is the prism card, `/favicon.ico` and the icon links in the page show the two triangles. A new entry appears in the group picked for it.
 - An upload without signing in is refused, and a `.php` file in uploads does not run.
 - Delete every test post, entry, file and user afterwards.
 - Every other site on the server answers as it did before.
+- Unknown addresses such as `/about-us/` return 404. `/feed/` leads to `/rss.xml`. Search passages read as sentences. After a change to `rti_index()`, index everything again: `wp eval 'foreach (get_posts(["post_type" => ["entry", "post"], "post_status" => "any", "numberposts" => -1, "fields" => "ids"]) as $id) rti_index($id);'`
 
 ## Going live, later and only when the owner says so
 

@@ -7,16 +7,22 @@ function rti_index(int $id): void {
     $post = get_post($id);
     if (!in_array($post->post_type, ['entry', 'post'], true)) return;
     $parts = [$post->post_title, rti_meta($id, 'subtitle'), $post->post_excerpt, rti_plain($post->post_content), rti_meta($id, 'topic')];
-    foreach (rti_sources($id) as $s) $parts[] = "Source: {$s['title']}. {$s['supports']}";
-    $text = html_entity_decode(implode("\n", array_filter($parts)), ENT_QUOTES);
+    foreach (rti_sources($id) as $s) $parts[] = rti_sentences("Source: {$s['title']}\n{$s['supports']}");
+    $text = rti_sentences(html_entity_decode(implode("\n", $parts), ENT_QUOTES));
     update_post_meta($id, '_rti_search', wp_slash($text));
 }
 add_action('save_post', fn($id) => wp_is_post_revision($id) || rti_index($id), 20); // after the sources box has saved
 
-/** Block markup to plain text, with spaces between blocks and no footnote numbers. */
+/** Block markup to plain text, one line per block and no footnote numbers. */
 function rti_plain(string $html): string {
-    $text = wp_strip_all_tags(preg_replace('/<(\/(p|h\d|li|td|th|figcaption|blockquote)|br\s*\/?)>/i', ' ', $html));
-    return trim(preg_replace(['/\s*\[\d+\]/', '/\s+/u'], ['', ' '], $text));
+    $text = wp_strip_all_tags(preg_replace('/<(\/(p|h\d|li|td|th|figcaption|blockquote)|br\s*\/?)>/i', "\n", $html));
+    return preg_replace('/\s*\[\d+\]/', '', $text);
+}
+
+/** Lines to running text: a line without closing punctuation gets a full stop, so a heading never runs into what follows. */
+function rti_sentences(string $lines): string {
+    $lines = array_filter(array_map(fn($l) => trim(preg_replace('/\s+/u', ' ', $l)), explode("\n", $lines)), 'strlen');
+    return implode(' ', array_map(fn($l) => preg_match('/[.!?:;,…—][\'"’”)\]]*$/u', $l) ? $l : "$l.", $lines));
 }
 
 /** The words to look for, without surrounding quotes and punctuation. */
@@ -46,12 +52,12 @@ function rti_search(string $q): array {
 /** A short passage around the first match, with the matched words marked. */
 function rti_search_snippet(WP_Post $post, string $q): string {
     $words = rti_search_words($q);
-    $text = preg_replace('/\s+/u', ' ', get_post_meta($post->ID, '_rti_search', true));
+    $text = get_post_meta($post->ID, '_rti_search', true);
     // The title is already shown above the passage, so look past it when the word appears again.
     $title_end = mb_strlen($post->post_title);
     $at = mb_stripos($text, $words[0], min($title_end, mb_strlen($text)));
     $from = $at === false ? $title_end : max($title_end, $at - 90);
-    $cut = trim(mb_substr($text, $from, 240));
+    $cut = ltrim(mb_substr($text, $from, 240), '. ');
     if ($from > $title_end) $cut = '… ' . preg_replace('/^\S*\s/u', '', $cut);
     if ($from + 240 < mb_strlen($text)) $cut = preg_replace('/\s\S*$/u', '', $cut) . ' …';
     $pattern = '/(' . implode('|', array_map(fn($w) => preg_quote($w, '/'), $words)) . ')/iu';
