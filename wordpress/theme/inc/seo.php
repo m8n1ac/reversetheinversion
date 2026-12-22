@@ -116,8 +116,9 @@ add_action('template_redirect', function () {
         exit;
     }
 }, 0);
-// An unknown address gets the not-found page, never a redirect to the home page.
-add_filter('redirect_canonical', fn($to) => is_404() ? false : $to);
+// This server runs PHP with cgi.fix_pathinfo off, which leaves PHP_SELF empty. WordPress then fills it with the
+// requested address, takes every unknown address for its own script and redirects to the home page instead of a 404.
+$_SERVER['PHP_SELF'] = $_SERVER['SCRIPT_NAME'];
 // The feed names the site as author, never the login.
 add_filter('the_author', fn($name) => is_feed() ? get_bloginfo('name') : $name);
 add_filter('the_generator', '__return_empty_string');
