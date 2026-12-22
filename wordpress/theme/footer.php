@@ -1,5 +1,6 @@
 </main>
 <footer class="site-foot">
+  <img class="foot-art" src="<?php echo esc_url(get_theme_file_uri('assets/cross-infinity.webp')); ?>" width="1280" height="720" alt="A glowing cross standing before an infinity loop of dark stone" loading="lazy" decoding="async">
   <div class="wide">
     <p>reversetheinversion.com</p>
     <ul>

@@ -1,15 +1,18 @@
 /* ── Tokens ──────────────────────────────────────────────────────────
    Dark is the default; light ("paper") is chosen with the toggle.
    Every text colour meets WCAG AA contrast on its background. */
-:root {
+:root, .site-foot { /* the footer stays dark in light mode too */
   --gold: #c8a45a; --bg: #0a0a0a; --surface: #111; --border: #222; --muted: #8a8a8a;
   --text: #e8e4dc; --truth: #4f9e69; --why: #cf6464;
+  color-scheme: dark;
+}
+:root {
+  --page: var(--bg);      /* the page's own background, also readable inside the footer */
   --serif: Georgia, 'Times New Roman', Times, serif;
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
   --gutter: 1.25rem;      /* side space at every width */
   --wide: 82rem;          /* lists, cards, navigation */
   --read: 58rem;          /* entries, posts, pages of prose */
-  color-scheme: dark;
 }
 :root[data-theme='light'] {
   --gold: #7d5f1e; --bg: #f6f3ec; --surface: #ece7dc; --border: #d6cfbf; --muted: #5c574d;
@@ -111,7 +114,14 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 }
 
 /* ── Footer ───────────────────────────────────────────────────────── */
-.site-foot { margin-top: 5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .8125rem; }
+/* Every page ends by fading into the dark, where the cross stands. Screen blending drops the
+   picture's black, and the mask fades its edges, so it has no visible box. */
+.site-foot { --fade: 4rem; margin-top: 4rem; overflow: clip; color: var(--muted); font-size: .8125rem; background: linear-gradient(var(--page), color-mix(in oklab, var(--page) 95%, var(--bg)) calc(var(--fade) * 0.15), color-mix(in oklab, var(--page) 81%, var(--bg)) calc(var(--fade) * 0.3), color-mix(in oklab, var(--page) 50%, var(--bg)) calc(var(--fade) * 0.5), color-mix(in oklab, var(--page) 19%, var(--bg)) calc(var(--fade) * 0.7), color-mix(in oklab, var(--page) 5%, var(--bg)) calc(var(--fade) * 0.85), var(--bg) var(--fade)); }
+[data-theme='light'] .site-foot { --fade: 16rem; }
+.foot-art {
+  width: min(116vw, 60rem); max-width: none; margin-left: 50%; margin-top: calc(var(--fade) - 4rem); translate: -50%; mix-blend-mode: screen;
+  mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent), linear-gradient(transparent, #000 12%, #000 78%, transparent); mask-composite: intersect;
+}
 .site-foot .wide { padding-block: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }
 .site-foot ul { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; text-transform: uppercase; letter-spacing: .15em; }
 .site-foot li a { display: inline-block; padding-block: .25rem; }
