@@ -1,0 +1,10 @@
+<?php
+/** Reverse the Inversion theme. Each concern lives in its own file under inc/. */
+defined('ABSPATH') || exit;
+
+require __DIR__ . '/inc/setup.php';      // theme supports, assets, clean-up
+require __DIR__ . '/inc/entries.php';    // the Entry content type, its themes and stored fields
+require __DIR__ . '/inc/admin.php';      // edit-screen boxes for an entry's details and sources
+require __DIR__ . '/inc/render.php';     // small template helpers
+require __DIR__ . '/inc/search.php';     // /search/ results
+require __DIR__ . '/inc/seo.php';        // titles, share cards, structured data, feed, sitemap

@@ -1,0 +1,8 @@
+#rti-source-list { margin: 0; padding: 0; list-style: none; counter-reset: source; }
+.rti-source { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid #dcdcde; counter-increment: source; }
+.rti-source-n::before { content: counter(source); font-weight: 600; font-size: 16px; }
+.rti-source-n { width: 28px; text-align: right; }
+.rti-source-fields { flex: 1; display: grid; gap: 8px; }
+.rti-source-fields label { font-weight: 600; }
+.rti-source-fields input, .rti-source-fields select, .rti-source-fields textarea { display: block; margin-top: 4px; font-weight: 400; }
+.column-rti_n { width: 48px; }

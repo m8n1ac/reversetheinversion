@@ -1,0 +1,11 @@
+/* The block editor: same type and the three coloured questions, on white. */
+body { font-family: Georgia, 'Times New Roman', serif; font-size: 18px; line-height: 1.7; }
+.wp-block { max-width: 800px; }
+.wp-block .wp-block { max-width: none; }
+.segment { margin-top: 48px; }
+.q { border-left: 2px solid #7d5f1e; padding: 4px 0 4px 24px; margin-block: 28px; }
+.q-truth { border-color: #2f6b44; }
+.q-why { border-color: #8f2f2f; }
+.q-label { font: 700 13px/1.6 ui-monospace, Menlo, Consolas, monospace !important; text-transform: uppercase; letter-spacing: .2em; color: #7d5f1e; }
+.q-truth .q-label { color: #2f6b44; }
+.q-why .q-label { color: #8f2f2f; }
