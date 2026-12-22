@@ -6,9 +6,9 @@ require_once ABSPATH . 'wp-admin/includes/media.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
 require_once ABSPATH . 'wp-admin/includes/image.php';
 
-/** Plain entry copy to inline HTML: escaped, with *italics*. */
+/** Plain entry copy to inline HTML: escaped, with *italics* and [links](/to/this/site). */
 function rti_import_inline(string $t): string {
-    return preg_replace('/\*([^*]+)\*/', '<em>$1</em>', htmlspecialchars($t, ENT_NOQUOTES));
+    return preg_replace(['/\*([^*]+)\*/', '~\[([^\]]+)\]\((/[^)"]+)\)~'], ['<em>$1</em>', '<a href="$2">$1</a>'], htmlspecialchars($t, ENT_NOQUOTES));
 }
 
 function rti_import_post(array $post): int {
@@ -34,12 +34,12 @@ function rti_import_scan(array $scan, int $post_id): string {
     );
 }
 
-/** Creates the entry, or replaces the one that already has its number. Themes must exist. */
+/** Creates the entry, or replaces the one that already has its number, keeping its date. Themes must exist. */
 function rti_import_entry(array $e, string $date): int {
     $existing = array_values(array_filter(rti_entries(['post_status' => 'any']), fn($p) => $p->menu_order === $e['n']))[0]->ID ?? 0;
     $id = rti_import_post([
         'ID' => $existing, 'post_type' => 'entry', 'post_name' => $e['slug'], 'post_title' => htmlspecialchars($e['title'], ENT_NOQUOTES),
-        'post_excerpt' => $e['blurb'], 'menu_order' => $e['n'], 'post_date' => $date,
+        'post_excerpt' => $e['blurb'], 'menu_order' => $e['n'], 'post_date' => $existing ? get_post($existing)->post_date : $date,
     ]);
     $blocks = [];
     if ($e['intro']) $blocks[] = "<!-- wp:paragraph {\"className\":\"entry-intro\"} -->\n<p class=\"entry-intro\">" . rti_import_inline($e['intro']) . "</p>\n<!-- /wp:paragraph -->";

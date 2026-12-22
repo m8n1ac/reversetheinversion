@@ -78,7 +78,7 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .wordmark { font-weight: 700; font-size: clamp(.75rem, .55rem + .9vw, 1rem); letter-spacing: .2em; white-space: nowrap; padding-block: .75rem; }
 @media (max-width: 374.98px) { .wordmark { letter-spacing: .1em; } }
 .wordmark:hover { color: inherit; }
-.wordmark span, .hero-word span { color: var(--gold); }
+.wordmark span { color: var(--gold); }
 .nav-buttons { display: flex; }
 .nav-buttons button { width: 2.75rem; height: 2.75rem; display: flex; align-items: center; justify-content: center; color: var(--muted); }
 .nav-buttons button:hover { color: var(--gold); }
@@ -117,26 +117,13 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .site-foot li a { display: inline-block; padding-block: .25rem; }
 
 /* ── Home ─────────────────────────────────────────────────────────── */
-.hero { text-align: center; padding-block: clamp(5rem, 12vw, 9rem) 5rem; }
-/* The whole poster fits in the window, and never wider than it stays sharp. */
-.hero:has(.poster) { padding-top: 2rem; }
-.poster { width: auto; max-height: min(80svh, 675px); margin: 0 auto 4rem; }
-.hero h1 { font-family: var(--mono); line-height: 1; user-select: none; }
-.hero-top { display: block; color: var(--muted); font-size: clamp(.875rem, .4rem + 2vw, 1.875rem); letter-spacing: .5em; margin-right: -.5em; }
-.hero-word { display: block; margin-top: 1.5rem; font-size: clamp(2.3rem, 10.5vw, 7rem); letter-spacing: .18em; margin-right: -.18em; transform-origin: 50% 55%; animation: flip-upright 1.5s cubic-bezier(.65, 0, .25, 1) .25s both; }
-.gold-rule { height: 1px; width: min(16rem, 60%); margin: 2.5rem auto; background: var(--gold); animation: rule-draw 1.1s cubic-bezier(.22, 1, .36, 1) .15s both; }
-.hero-line { font-size: clamp(1.25rem, 1rem + 1vw, 1.625rem); font-style: italic; text-wrap: balance; }
-.hero-sub { font-family: var(--mono); font-size: clamp(.875rem, .75rem + .5vw, 1.125rem); letter-spacing: .08em; color: var(--muted); margin-top: 1.25rem; }
+/* The whole poster and the line under it fit in the window, and the poster is never wider than it stays sharp. */
+.hero { text-align: center; padding-block: 2rem 3.5rem; }
+.poster { width: auto; max-height: min(72svh, 675px); margin: 0 auto 1.75rem; }
+.hero-line { font-size: clamp(1.25rem, 1rem + 1.5vw, 2rem); font-style: italic; line-height: 1.35; text-wrap: balance; }
 .hero-rise { animation: rise .8s cubic-bezier(.22, 1, .36, 1) both; }
 p.hero-rise { animation-delay: .25s; }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
-@keyframes rule-draw { from { transform: scaleX(0); opacity: 0; } }
-/* "INVERSION" arrives upside down and turns upright: the inversion, reversed. */
-@keyframes flip-upright {
-  0% { transform: perspective(900px) rotateX(180deg); opacity: 0; }
-  30% { transform: perspective(900px) rotateX(180deg); opacity: 1; }
-  100% { transform: perspective(900px) rotateX(0); opacity: 1; }
-}
 .band { padding-block: 4.5rem; position: relative; }
 .band::before { content: ''; position: absolute; inset: 0 var(--gutter) auto; border-top: 1px solid var(--border); }
 .band .band-title { margin-bottom: 2.5rem; }
