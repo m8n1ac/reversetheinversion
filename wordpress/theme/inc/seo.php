@@ -117,8 +117,15 @@ remove_action('wp_head', 'feed_links', 2);
 remove_action('wp_head', 'feed_links_extra', 3);
 add_action('wp_head', fn() => printf("<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Reverse the Inversion\" href=\"%s\">\n", esc_url(home_url('/rss.xml'))));
 
-// Sitemap: WordPress's own, without the author list; the old address leads to it.
+// Sitemap: WordPress's own, with the archive page, without authors, categories and post tags.
 add_filter('wp_sitemaps_add_provider', fn($provider, $name) => $name === 'users' ? false : $provider, 10, 2);
+add_filter('wp_sitemaps_taxonomies', fn($t) => array_diff_key($t, ['category' => 1, 'post_tag' => 1]));
+add_action('init', fn() => wp_register_sitemap_provider('archive', new class extends WP_Sitemaps_Provider {
+    public function __construct() { $this->name = 'archive'; $this->object_type = 'archive'; }
+    public function get_url_list($page_num, $object_subtype = '') { return [['loc' => home_url('/episodes/')]]; }
+    public function get_max_num_pages($object_subtype = '') { return 1; }
+}));
+// The old sitemap addresses lead to the new one.
 add_action('template_redirect', function () {
     if (in_array($GLOBALS['wp']->request, ['sitemap-index.xml', 'sitemap-0.xml'], true)) {
         wp_safe_redirect(home_url('/wp-sitemap.xml'), 301);

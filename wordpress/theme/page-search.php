@@ -1,5 +1,5 @@
 <?php
-$q = trim(sanitize_text_field(wp_unslash($_GET['q'] ?? '')));
+$q = is_string($_GET['q'] ?? null) ? mb_substr(trim(wp_check_invalid_utf8(wp_unslash($_GET['q']))), 0, 200) : '';
 $results = $q === '' ? [] : rti_search($q);
 get_header(); ?>
 <div class="sheet wide">

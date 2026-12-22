@@ -8,7 +8,7 @@
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
   --gutter: 1.25rem;      /* side space at every width */
   --wide: 82rem;          /* lists, cards, navigation */
-  --read: 57rem;          /* entries, posts, pages of prose */
+  --read: 58rem;          /* entries, posts, pages of prose */
   color-scheme: dark;
 }
 :root[data-theme='light'] {
@@ -38,6 +38,7 @@ a:hover { color: var(--gold); }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 img, svg, video { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
+:is(h1, h2, h3, p, li, a, figcaption) { overflow-wrap: anywhere; }
 ::selection { background: var(--gold); color: var(--bg); }
 :is(a, button, input):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 [hidden] { display: none !important; }
@@ -234,14 +235,15 @@ mark { background: none; color: var(--gold); font-weight: 700; }
 
 /* ── Written content (entries, posts, pages) ──────────────────────── */
 .content { margin-top: 2.5rem; font-size: 1.0625rem; line-height: 1.75; }
-@media (min-width: 1024px) { .content { font-size: 1.125rem; } }
+@media (min-width: 640px) { .content { font-size: 1.125rem; } }
+@media (min-width: 1024px) { .content { font-size: 1.1875rem; } }
 .content > * + * { margin-top: 1.5rem; }
 .content :is(p, ul, ol, blockquote) + :is(p, ul, ol, blockquote) { margin-top: 1.25rem; }
 .content h2 { font-size: 1.625rem; margin-top: 3rem; }
 .content h3 { font-size: 1.3125rem; margin-top: 2.25rem; }
 .content h2 + *, .content h3 + * { margin-top: 1rem; }
 .content > :first-child { margin-top: 0; }
-.content :is(p, li, figcaption) > a, .content blockquote a { color: var(--gold); text-decoration: underline; }
+.content a:not(.wp-block-button__link) { color: var(--gold); text-decoration: underline; }
 .content ul { list-style: disc; } .content ol { list-style: decimal; }
 .content :is(ul, ol) { padding-left: 1.5rem; }
 .content li + li { margin-top: .375rem; }
@@ -255,13 +257,15 @@ mark { background: none; color: var(--gold); font-weight: 700; }
 .content video { max-height: 80vh; background: #000; }
 .content figcaption, .lead-image figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.55; color: var(--muted); text-align: left; }
 .content .wp-block-table { overflow-x: auto; }
-.content table { width: 100%; border-collapse: collapse; font-size: 1rem; }
-.content :is(td, th) { border: 1px solid var(--border); padding: .625rem .875rem; text-align: left; min-width: 7rem; }
+.content .wp-block-table table { width: 100%; table-layout: auto; border-collapse: collapse; font-size: 1rem; }
+.content :is(td, th) { border: 1px solid var(--border); padding: .625rem .875rem; text-align: left; min-width: 7rem; overflow-wrap: normal; }
 .content .wp-block-file a { overflow-wrap: anywhere; }
-.content .entry-intro { font-size: 1.1875rem; border-top: 1px solid var(--border); padding-top: 2rem; }
+.content .entry-intro { font-size: 1.112em; border-top: 1px solid var(--border); padding-top: 2rem; }
 sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-left: 1px; }
 .content sup.cite a { color: var(--gold); padding: .5em .2em; text-decoration: none; }
 .content sup.cite a:hover { text-decoration: underline; }
+
+@media (max-width: 639.98px) { .content :is(.alignleft, .alignright) { float: none; margin-inline: 0; } }
 
 /* The three questions */
 .content .segment { margin-top: 4rem; }
@@ -278,7 +282,8 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 
 /* Document scans */
 .content .scan { border: 1px solid var(--border); background: var(--surface); padding: 1rem; }
-.content .scan img { max-width: min(28rem, 100%); margin-inline: auto; border: 1px solid var(--border); background: #fff; }
+.content .scan > a { display: block; max-width: 28rem; margin-inline: auto; }
+.content .scan img { width: 100%; border: 1px solid var(--border); background: #fff; }
 .content .scan figcaption { color: var(--text); }
 @media (min-width: 640px) { .content .scan { padding: 1.5rem; } }
 

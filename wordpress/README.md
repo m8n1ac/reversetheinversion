@@ -2,7 +2,7 @@
 
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
-- `import.php` loads `content.json` into a new WordPress, once.
+- `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use.
 - `server/` the PHP and nginx settings.
 
 ## Set up the private copy
@@ -14,27 +14,37 @@ The live site, its folder (`src-repo/dist`) and its nginx file stay untouched th
 3. **User and pool.** Create the system user `rti-wp` (no login shell), then install `server/php-fpm-pool.conf` as `/etc/php/8.3/fpm/pool.d/reversetheinversion.conf`. Run `php-fpm8.3 -t`, then reload PHP-FPM.
 4. **Database.** Create `reversetheinversion_wp` (utf8mb4) with its own MySQL user limited to that database, on localhost.
 5. **WordPress.** As `rti-wp`, in `/var/www/reversetheinversion/wordpress` (owned by `rti-wp`), with wp-cli:
-   - `wp core download`, then `wp config create` with random salts and these constants: `DISALLOW_FILE_EDIT` true, `FORCE_SSL_ADMIN` true, `WP_POST_REVISIONS` 20.
+   - `wp core download`, then `wp config create` with random salts and these constants: `DISALLOW_FILE_EDIT` true, `FORCE_SSL_ADMIN` true, `WP_POST_REVISIONS` 20, `DISABLE_WP_CRON` true.
+   - Because the password blocks WordPress's own timer, add `/etc/cron.d/reversetheinversion-wp`: every 5 minutes, as `rti-wp`, `wp --path=/var/www/reversetheinversion/wordpress cron event run --due-now --quiet`. Scheduled posts and WordPress security updates depend on it.
    - `wp core install --url=https://inverted.m8n1ac.com --title="Reverse the Inversion" --skip-email`, with a username that is not `admin`.
    - Link the theme: `wp-content/themes/reverse-the-inversion` → `/var/www/reversetheinversion/wp-repo/wordpress/theme`, and activate it.
    - `wp eval-file /var/www/reversetheinversion/wp-repo/wordpress/import.php`, then `wp rewrite flush`.
    - `wp option update blog_public 0`. Delete the bundled plugins (Akismet, Hello Dolly) and all bundled themes but the newest.
    - Copy into the WordPress folder: `scans/`, `og.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` from `wp-repo/public/`, and `og/` from the live `src-repo/dist/og/`.
 6. **Passwords.** Generate the WordPress password, the database password and the preview password at random. Write the preview and WordPress logins to `/root/reversetheinversion-logins.txt` (root only, mode 600). Never print them.
-7. **nginx.** Install `server/nginx-wordpress.conf` as `/etc/nginx/snippets/reversetheinversion-wordpress.conf` and `server/nginx-private.conf` as the site for `inverted.m8n1ac.com`. Create `/etc/nginx/.htpasswd-reversetheinversion`. Run `nginx -t`, then reload.
+7. **nginx.** The certificate for `inverted.m8n1ac.com` already exists, so issue nothing new. Install `server/nginx-limit.conf` as `/etc/nginx/conf.d/reversetheinversion-limit.conf`, `server/nginx-wordpress.conf` as `/etc/nginx/snippets/reversetheinversion-wordpress.conf` and `server/nginx-private.conf` as the site for `inverted.m8n1ac.com`. Create `/etc/nginx/.htpasswd-reversetheinversion`. Run `nginx -t`, then reload.
 
 ## Check it
 
-- Every address in the live site's `sitemap-0.xml` returns 200 on the private copy, with the login. Without it, everything returns 401.
-- Signed in to the admin, upload one picture, one video, one audio file and one file of about 1 GB through the Media Library. Put the first three in a draft blog post and a draft entry, and check that they show and play. An upload without signing in must be refused. Delete the test files and drafts afterwards.
-- Every other site on the server still answers as before.
+Have a separate verification agent do this, fix what it finds, and check again until it is clean.
 
-## Going live, later and only when Darrin says so
+- Every address in the live site's `sitemap-0.xml` returns 200 on the private copy with the login, or leads to a page that does. Without the login, everything returns 401 or 403: pages, `wp-login.php`, `wp-json`, uploads.
+- Home, an entry with a scan (21), a long entry, the blog, a post, themes, timeline, sources, search and about, in a real browser at 390, 820, 1366 and 1920 pixels wide, dark and light: no sideways scrolling, nothing clipped or overlapping.
+- Signed in to the admin, as a user who has never opened the editor:
+  - In a new entry, the "Entry details" and "Sources" boxes are visible under the text without opening anything. Two sources, a subtitle with quotes and the years all save and show.
+  - Opening and saving entry 21 keeps its 8 sources, and no block is marked invalid.
+  - Upload one picture, one video, one audio file and one real video of close to 1 GB (make it with ffmpeg; padding a small file with zeros fails for the wrong reason) through the Media Library. Put the first three in a draft blog post and a draft entry, and check that they show and play. Note the largest size that worked.
+  - A blog post can be published from the editor and appears at `/blog/`. A scheduled post publishes on time.
+- An upload without signing in is refused, and a `.php` file in uploads does not run.
+- Delete every test post, entry, file and user afterwards.
+- Every other site on the server answers as it did before.
 
-1. Back up the database and the current `reversetheinversion.com` nginx file. The Astro site in `src-repo/dist` stays as the rollback.
-2. `wp search-replace https://inverted.m8n1ac.com https://reversetheinversion.com --all-tables --skip-columns=guid`, then `wp option update blog_public 1` and `wp rewrite flush`.
-3. In the live nginx site, replace the `root` and `location` rules with the shared snippet, and move the `limit_req_zone` line there. `nginx -t`, reload, check.
-4. Rollback: restore the saved nginx file and reload.
+## Going live, later and only when the owner says so
+
+1. Back up the database (`wp db export`) and the current `reversetheinversion.com` nginx file. The Astro site in `src-repo/dist` stays as the rollback.
+2. `wp search-replace https://inverted.m8n1ac.com https://reversetheinversion.com --all-tables`, then `wp option update blog_public 1` and `wp rewrite flush`.
+3. In the live nginx site, replace the `root` and `location` rules with the shared snippet, dropping any setting the snippet already makes. `nginx -t`, reload, check. Remove the password-protected site last, once the live one is checked.
+4. Rollback: restore the saved nginx file and reload, then import the database backup so WordPress answers on the private address again.
 
 ## Updating the theme
 

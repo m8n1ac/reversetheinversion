@@ -3,7 +3,7 @@ get_header();
 the_post();
 $entry = get_post();
 $n = $entry->menu_order;
-$sources = rti_sources($entry->ID);
+$sources = post_password_required() ? [] : rti_sources($entry->ID);
 $related = rti_related($entry);
 $all = rti_entries();
 $i = array_search($entry->ID, array_column($all, 'ID'), true);

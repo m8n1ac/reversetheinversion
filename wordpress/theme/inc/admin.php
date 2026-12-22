@@ -57,7 +57,7 @@ function rti_sources_box(WP_Post $post): void {
 add_action('admin_enqueue_scripts', function () {
     if (get_current_screen()?->post_type !== 'entry') return;
     $dir = get_template_directory();
-    wp_enqueue_script('rti-admin', get_template_directory_uri() . '/assets/admin.js', [], filemtime("$dir/assets/admin.js"), true);
+    wp_enqueue_script('rti-admin', get_template_directory_uri() . '/assets/admin.js', ['wp-dom-ready', 'wp-data', 'wp-preferences'], filemtime("$dir/assets/admin.js"), true);
     wp_enqueue_style('rti-admin', get_template_directory_uri() . '/assets/admin.css', [], filemtime("$dir/assets/admin.css"));
 });
 
@@ -95,9 +95,9 @@ function rti_clean_sources(array $rows): array {
         if ($title === '' && $url === '') continue;
         $also = [];
         foreach (preg_split('/\R/', $row['also'] ?? '', -1, PREG_SPLIT_NO_EMPTY) as $line) {
-            [$t, $u] = array_pad(array_map('trim', explode('|', $line, 2)), 2, '');
+            [$t, $u] = str_contains($line, '|') ? array_map('trim', explode('|', $line, 2)) : ['', trim($line)];
             $u = esc_url_raw($u, ['http', 'https']);
-            if ($u) $also[] = ['title' => sanitize_text_field($t), 'url' => $u];
+            if ($u) $also[] = ['title' => sanitize_text_field($t) ?: 'copy', 'url' => $u];
         }
         $out[] = [
             'title' => $title ?: $url, 'url' => $url,

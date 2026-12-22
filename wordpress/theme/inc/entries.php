@@ -98,7 +98,7 @@ function rti_segment_markup(?string $heading, string $conditioned, array $truth,
 /** All published entries in number order. */
 function rti_entries(array $args = []): array {
     return get_posts($args + [
-        'post_type' => 'entry', 'numberposts' => -1,
+        'post_type' => 'entry', 'numberposts' => -1, 'has_password' => is_admin() ? null : false,
         'orderby' => ['menu_order' => 'ASC', 'date' => 'ASC'],
     ]);
 }

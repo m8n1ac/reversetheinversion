@@ -1,4 +1,7 @@
 (() => {
+  // The details and sources boxes sit in a panel that WordPress starts folded; start it open.
+  window.wp?.domReady?.(() => wp.data?.dispatch('core/preferences')?.set('core/edit-post', 'metaBoxesMainIsOpen', true));
+
   const list = document.getElementById('rti-source-list');
   const template = document.getElementById('rti-source-template');
   if (!list || !template) return;

@@ -1,51 +1,65 @@
 <?php
-/** /search/?q=… looks through entries, their sources, blog posts and nothing else. */
+/** /search/?q=… looks through the visible words of entries, their sources and blog posts. */
 defined('ABSPATH') || exit;
 
-/** Published entries and posts matching every word of $q, title matches first. */
+/** Keeps each entry's and post's visible words in one field, so search never sees markup. */
+function rti_index(int $id): void {
+    $post = get_post($id);
+    if (!in_array($post->post_type, ['entry', 'post'], true)) return;
+    $parts = [$post->post_title, rti_meta($id, 'subtitle'), $post->post_excerpt, rti_plain($post->post_content), rti_meta($id, 'topic')];
+    foreach (rti_sources($id) as $s) $parts[] = "Source: {$s['title']}. {$s['supports']}";
+    $text = html_entity_decode(implode("\n", array_filter($parts)), ENT_QUOTES);
+    update_post_meta($id, '_rti_search', wp_slash($text));
+}
+add_action('save_post', fn($id) => wp_is_post_revision($id) || rti_index($id), 20); // after the sources box has saved
+
+/** Block markup to plain text, with spaces between blocks and no footnote numbers. */
+function rti_plain(string $html): string {
+    $text = wp_strip_all_tags(preg_replace('/<(\/(p|h\d|li|td|th|figcaption|blockquote)|br\s*\/?)>/i', ' ', $html));
+    return trim(preg_replace(['/\s*\[\d+\]/', '/\s+/u'], ['', ' '], $text));
+}
+
+/** The words to look for, without surrounding quotes and punctuation. */
+function rti_search_words(string $q): array {
+    $words = array_map(fn($w) => preg_replace('/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/u', '', $w), preg_split('/\s+/u', $q));
+    return array_slice(array_values(array_filter($words, 'strlen')), 0, 8);
+}
+
+/** Published entries and posts containing every word, title matches first. */
 function rti_search(string $q): array {
     global $wpdb;
-    $words = array_slice(preg_split('/\s+/u', trim($q), -1, PREG_SPLIT_NO_EMPTY), 0, 8);
+    $words = rti_search_words($q);
     if (!$words) return [];
     $where = $title = [];
     foreach ($words as $w) {
         $like = '%' . $wpdb->esc_like($w) . '%';
-        $where[] = $wpdb->prepare(
-            "(p.post_title LIKE %s OR p.post_excerpt LIKE %s OR p.post_content LIKE %s
-              OR EXISTS (SELECT 1 FROM $wpdb->postmeta m WHERE m.post_id = p.ID
-                         AND m.meta_key IN ('_rti_sources','_rti_subtitle','_rti_topic') AND m.meta_value LIKE %s))",
-            $like, $like, $like, $like
-        );
+        $where[] = $wpdb->prepare('m.meta_value LIKE %s', $like);
         $title[] = $wpdb->prepare('(p.post_title LIKE %s)', $like);
     }
-    $ids = $wpdb->get_col(
-        "SELECT p.ID FROM $wpdb->posts p
-         WHERE p.post_type IN ('entry','post') AND p.post_status = 'publish' AND p.post_password = '' AND " . implode(' AND ', $where) . "
-         ORDER BY (" . implode(' + ', $title) . ") DESC, p.post_type ASC, p.menu_order ASC, p.post_date DESC LIMIT 100"
-    );
-    return array_map('get_post', $ids);
+    return array_map('get_post', $wpdb->get_col(
+        "SELECT p.ID FROM $wpdb->posts p JOIN $wpdb->postmeta m ON m.post_id = p.ID AND m.meta_key = '_rti_search'
+         WHERE p.post_type IN ('entry','post') AND p.post_status = 'publish' AND p.post_password = '' AND " . implode(' AND ', $where) . '
+         ORDER BY (' . implode(' + ', $title) . ') DESC, p.post_type ASC, p.menu_order ASC, p.post_date DESC LIMIT 100'
+    ));
 }
 
 /** A short passage around the first match, with the matched words marked. */
 function rti_search_snippet(WP_Post $post, string $q): string {
-    $words = preg_split('/\s+/u', trim($q), -1, PREG_SPLIT_NO_EMPTY);
-    $texts = [preg_replace('/\s*\[\d+\]/', '', html_entity_decode(wp_strip_all_tags(preg_replace('/<\/(p|h\d|li)>/', ' ', strip_shortcodes(excerpt_remove_blocks($post->post_content) ?: $post->post_content))), ENT_QUOTES))];
-    foreach (rti_sources($post->ID) as $s) $texts[] = "Source: {$s['title']}. {$s['supports']}";
-    $texts[] = $post->post_excerpt;
-    $text = $texts[0];
-    $at = false;
-    foreach ($texts as $candidate) {
-        $at = mb_stripos($candidate, $words[0]);
-        if ($at !== false) { $text = $candidate; break; }
-    }
-    $text = trim(preg_replace('/\s+/u', ' ', $text));
-    $at = (int) mb_stripos($text, $words[0]);
-    $from = max(0, $at - 90);
-    $cut = mb_substr($text, $from, 240);
-    if ($from > 0) $cut = '… ' . preg_replace('/^\S*\s/u', '', $cut);
+    $words = rti_search_words($q);
+    $text = preg_replace('/\s+/u', ' ', get_post_meta($post->ID, '_rti_search', true));
+    // The title is already shown above the passage, so look past it when the word appears again.
+    $title_end = mb_strlen($post->post_title);
+    $at = mb_stripos($text, $words[0], min($title_end, mb_strlen($text)));
+    $from = $at === false ? $title_end : max($title_end, $at - 90);
+    $cut = trim(mb_substr($text, $from, 240));
+    if ($from > $title_end) $cut = '… ' . preg_replace('/^\S*\s/u', '', $cut);
     if ($from + 240 < mb_strlen($text)) $cut = preg_replace('/\s\S*$/u', '', $cut) . ' …';
-    $pattern = '/(' . implode('|', array_map(fn($w) => preg_quote(esc_html($w), '/'), $words)) . ')/iu';
-    return preg_replace($pattern, '<mark>$1</mark>', esc_html($cut));
+    $pattern = '/(' . implode('|', array_map(fn($w) => preg_quote($w, '/'), $words)) . ')/iu';
+    $html = '';
+    foreach (preg_split($pattern, $cut, -1, PREG_SPLIT_DELIM_CAPTURE) as $i => $piece) {
+        $html .= $i % 2 ? '<mark>' . esc_html($piece) . '</mark>' : esc_html($piece);
+    }
+    return $html;
 }
 
 // WordPress's own ?s= search goes to the same page.
