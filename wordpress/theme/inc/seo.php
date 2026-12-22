@@ -16,7 +16,7 @@ add_filter('document_title_parts', function (array $parts): array {
 /** Description for the current page. */
 function rti_description(): string {
     $entries = fn() => (int) wp_count_posts('entry')->publish;
-    if (is_front_page()) return 'Reverse the Inversion — The record reconsidered. A structured archive of alternative historical accounts.';
+    if (is_front_page()) return 'Reverse the Inversion — The record reconsidered. Almost everything you KNOW is a LIE';
     if (is_post_type_archive('entry')) return "All {$entries()} entries of the Reverse the Inversion archive. Alternative historical accounts in structured entries.";
     if (is_tax('entry_theme')) return rti_plural(get_queried_object()->count, 'Reverse the Inversion entry', 'Reverse the Inversion entries') . ' on ' . mb_strtolower(get_queried_object()->name) . '.';
     if (is_home()) return 'The Reverse the Inversion blog.';
@@ -24,18 +24,18 @@ function rti_description(): string {
     return get_bloginfo('description');
 }
 
-/** Share picture: [url, width, height]. Featured image, then the entry's own card, then the site card. */
+/** Share picture: [url, width, height, alt]. Featured image, then the entry's own card, then the site card (always, for the home page). */
 function rti_share_image(): array {
-    if (is_singular()) {
+    if (is_singular() && !is_front_page()) {
         $post = get_queried_object();
         if ($img = get_the_post_thumbnail_url($post, 'full')) {
             $meta = wp_get_attachment_metadata(get_post_thumbnail_id($post));
-            return [$img, $meta['width'] ?? 0, $meta['height'] ?? 0];
+            return [$img, $meta['width'] ?? 0, $meta['height'] ?? 0, get_the_title()];
         }
         $card = "/og/{$post->post_name}.png";
-        if ($post->post_type === 'entry' && file_exists(ABSPATH . $card)) return [home_url($card), 1200, 630];
+        if ($post->post_type === 'entry' && file_exists(ABSPATH . $card)) return [home_url($card), 1200, 630, get_the_title()];
     }
-    return [home_url('/og.png'), 1200, 630];
+    return [home_url('/og.png'), 1200, 630, 'Reverse the Inversion. A glass prism above its inverted gold outline. Everything you were taught. The record reconsidered.'];
 }
 
 function rti_canonical(): string {
@@ -46,7 +46,7 @@ add_action('wp_head', function () {
     if (is_404()) return;
     $title = wp_get_document_title();
     $desc = rti_description();
-    [$img, $w, $h] = rti_share_image();
+    [$img, $w, $h, $alt] = rti_share_image();
     $url = rti_canonical();
     if (!is_singular()) printf("<link rel=\"canonical\" href=\"%s\">\n", esc_url($url));
     printf("<meta name=\"description\" content=\"%s\">\n", esc_attr($desc));
@@ -55,7 +55,7 @@ add_action('wp_head', function () {
         'og:site_name' => get_bloginfo('name'),
         'og:title' => $title, 'og:description' => $desc, 'og:url' => $url, 'og:image' => $img,
         'og:image:width' => $w, 'og:image:height' => $h,
-        'og:image:alt' => is_singular() ? get_the_title() : 'Reverse the Inversion — everything you were taught. The record reconsidered.',
+        'og:image:alt' => $alt,
     ];
     if (is_singular('post')) $og['article:published_time'] = get_the_date('c');
     foreach (array_filter($og) as $k => $v) printf("<meta property=\"%s\" content=\"%s\">\n", $k, esc_attr($v));

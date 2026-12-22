@@ -4,13 +4,15 @@ $groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); ?>
 <section class="hero wide">
+  <?php // The poster is the Home page's featured image: Pages > Home > Featured image.
+  the_post_thumbnail('full', ['class' => 'poster hero-rise', 'loading' => 'eager', 'fetchpriority' => 'high', 'sizes' => '(max-width: 600px) 100vw, 540px']); ?>
   <h1 aria-label="Reverse the Inversion">
     <span class="hero-top hero-rise" aria-hidden="true">REVERSE THE</span>
     <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
   </h1>
   <div class="gold-rule" aria-hidden="true"></div>
   <p class="hero-line hero-rise">Everything you were taught. The record reconsidered.</p>
-  <p class="hero-sub hero-rise">A structured archive of alternative accounts.</p>
+  <p class="hero-sub hero-rise">Almost everything you KNOW is a LIE</p>
 </section>
 
 <div class="home-body band wide">

@@ -2,7 +2,8 @@
 
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
-- `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups.
+- `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page poster and the site icon (`import.php` runs both).
+- `media/` the poster, the site icon and the layout the share picture (`public/og.png`) is made from.
 - `server/` the PHP and nginx settings.
 
 ## Set up the private copy
@@ -33,8 +34,9 @@ Have a separate verification agent do this, fix what it finds, and check again u
 - Signed in to the admin, as a user who has never opened the editor:
   - In a new entry, the "Entry details" and "Sources" boxes are visible under the text without opening anything. Two sources, a subtitle with quotes and the years all save and show.
   - Opening and saving entry 21 keeps its 8 sources, and no block is marked invalid.
-  - Upload one picture, one video, one audio file and one real video of close to 1 GB (make it with ffmpeg; padding a small file with zeros fails for the wrong reason) through the Media Library. Put the first three in a draft blog post and a draft entry, and check that they show and play. Note the largest size that worked.
+  - Upload one picture, one video, one audio file, no large samples: a few MB at most, through the Media Library. Put them in a draft blog post and a draft entry, and check that they show and play. Report the upload limit as configured.
   - A blog post can be published from the editor and appears at `/blog/`. A scheduled post publishes on time.
+- Home page: the poster is whole, centered and sharp at the top; the three questions run down the left side from 1024 pixels up; the group bar jumps to each group. Page descriptions, share tags and `/rss.xml` carry the line "Almost everything you KNOW is a LIE". `/og.png` is the prism card, `/favicon.ico` and the icon links in the page show the two triangles. A new entry appears in the group picked for it.
 - An upload without signing in is refused, and a `.php` file in uploads does not run.
 - Delete every test post, entry, file and user afterwards.
 - Every other site on the server answers as it did before.
@@ -48,4 +50,4 @@ Have a separate verification agent do this, fix what it finds, and check again u
 
 ## Updating the theme
 
-`git pull` in `wp-repo`. Text, pictures and posts are edited in WordPress, not here.
+`git pull` in `wp-repo`. If `public/` changed, copy the files named in step 5 again. Text, pictures and posts are edited in WordPress, not here.

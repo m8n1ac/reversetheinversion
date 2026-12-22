@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="22" fill="#0a0a0a"/>
-  <rect x="7" y="7" width="114" height="114" rx="17" fill="none" stroke="#c8a45a" stroke-opacity="0.45" stroke-width="3"/>
-  <!-- inverted triangle above, upright triangle below: the inversion, reversed -->
-  <path d="M34 26 H94 L64 58 Z" fill="none" stroke="#c8a45a" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M64 70 L94 102 H34 Z" fill="#c8a45a"/>
+  <!-- The prism and, below it, its inverted outline -->
+  <rect width="128" height="128" fill="#0a0a0a"/>
+  <path d="M64 6 L104 56 H24 Z" fill="#e8e4dc"/>
+  <path d="M30 69 H98 L64 112 Z" fill="none" stroke="#c8a45a" stroke-width="10" stroke-linejoin="miter"/>
 </svg>

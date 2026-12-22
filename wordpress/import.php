@@ -54,13 +54,14 @@ foreach ([
 // ── Settings ──
 foreach ([
     'blogname' => 'Reverse the Inversion',
-    'blogdescription' => 'A structured archive of alternative historical accounts. The record reconsidered.',
     'show_on_front' => 'page', 'page_on_front' => $pages['home'], 'page_for_posts' => $pages['blog'],
     'category_base' => 'blog/category', 'tag_base' => 'blog/tag',
     'default_comment_status' => 'closed', 'default_ping_status' => 'closed', 'default_pingback_flag' => '',
     'rss_use_excerpt' => 1, 'timezone_string' => 'America/Phoenix', 'users_can_register' => 0,
     'permalink_structure' => '/blog/%postname%/',
 ] as $option => $value) update_option($option, $value);
+
+require __DIR__ . '/set-home.php';
 
 // WordPress's sample post, page and comment.
 foreach (['hello-world' => 'post', 'sample-page' => 'page', 'privacy-policy' => 'page'] as $slug => $type) {
