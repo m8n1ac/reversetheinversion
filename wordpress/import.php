@@ -24,6 +24,8 @@ foreach ($data['entries'] as $e) {
     rti_import_entry($e, sprintf('%s 08:%02d:00', $day, $e['n']));
 }
 
+require __DIR__ . '/set-groups.php';
+
 // ── Pages ──
 $q = fn(string $key, string $label, string $text) => "<!-- wp:group {\"className\":\"q q-$key\"} -->\n<div class=\"wp-block-group q q-$key\"><!-- wp:heading {\"level\":3,\"className\":\"q-label\"} -->\n<h3 class=\"wp-block-heading q-label\">$label</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>$text</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->";
 $about = implode("\n\n", [

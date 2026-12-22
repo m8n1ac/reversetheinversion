@@ -117,6 +117,23 @@ function rti_themes(int $id): array {
     return wp_get_object_terms($id, 'entry_theme', ['orderby' => 'term_id']);
 }
 
+/** The theme an entry is grouped under on the home page: the one chosen for it, or else its first theme. */
+function rti_main_theme(int $id): ?WP_Term {
+    $themes = rti_themes($id);
+    $chosen = (int) rti_meta($id, 'main_theme');
+    foreach ($themes as $t) if ($t->term_id === $chosen) return $t;
+    return $themes[0] ?? null;
+}
+
+/** Entries grouped by main theme, in theme order: [[WP_Term|null, entries], …]. Entries with no theme come last. */
+function rti_groups(array $entries): array {
+    $groups = [];
+    foreach (get_terms(['taxonomy' => 'entry_theme', 'orderby' => 'term_id']) as $t) $groups[$t->term_id] = [$t, []];
+    $groups[0] = [null, []];
+    foreach ($entries as $e) $groups[rti_main_theme($e->ID)?->term_id ?? 0][1][] = $e;
+    return array_values(array_filter($groups, fn($g) => $g[1]));
+}
+
 /** Up to three other entries sharing the most themes, nearest number first on ties. */
 function rti_related(WP_Post $entry): array {
     $mine = wp_get_object_terms($entry->ID, 'entry_theme', ['fields' => 'ids']);

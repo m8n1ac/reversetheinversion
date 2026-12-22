@@ -27,6 +27,11 @@ function rti_details_box(WP_Post $post): void {
             $key, $label, $is_year ? 'number' : 'text', esc_attr(rti_meta($post->ID, $key)), $is_year ? 'small-text' : 'large-text', $help
         );
     }
+    $options = '<option value="0">The first theme ticked</option>';
+    foreach (get_terms(['taxonomy' => 'entry_theme', 'hide_empty' => false, 'orderby' => 'term_id']) as $t) {
+        $options .= sprintf('<option value="%d"%s>%s</option>', $t->term_id, selected((int) rti_meta($post->ID, 'main_theme'), $t->term_id, false), esc_html($t->name));
+    }
+    printf('<tr><th><label for="rti_main_theme">Home page group</label></th><td><select id="rti_main_theme" name="rti_main_theme">%s</select><p class="description">Each entry shows once on the home page, under this theme. The line under a group\'s heading is the theme\'s Description, in Entries &rarr; Themes.</p></td></tr>', $options);
     echo '</table><p class="description">The summary on cards and in search engines is the Excerpt, in the Entry panel on the right. Set a featured image there to use as the share picture.</p>';
 }
 
@@ -83,6 +88,9 @@ add_action('save_post_entry', function (int $post_id) {
         $value = sanitize_text_field(wp_unslash($_POST["rti_$key"] ?? ''));
         update_post_meta($post_id, "_rti_$key", wp_slash($value));
     }
+    $main = absint($_POST['rti_main_theme'] ?? 0);
+    update_post_meta($post_id, '_rti_main_theme', $main);
+    if ($main) wp_set_object_terms($post_id, $main, 'entry_theme', true); // the group is always one of its themes
     update_post_meta($post_id, '_rti_sources', wp_slash(rti_clean_sources(wp_unslash($_POST['rti_sources'] ?? []))));
 });
 

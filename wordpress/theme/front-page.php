@@ -1,5 +1,6 @@
 <?php
 $entries = rti_entries();
+$groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); ?>
 <section class="hero wide">
@@ -24,17 +25,30 @@ get_header(); ?>
 
   <section aria-labelledby="archive-title">
     <h2 id="archive-title" class="band-title">The Archive <span>/</span> <?php echo count($entries); ?> entries</h2>
-    <div class="cards">
-      <?php foreach ($entries as $e) : ?>
+    <nav class="group-nav" aria-label="Jump to a group">
+      <ul class="chips">
+        <?php foreach ($groups as [$theme, $list]) : ?>
+          <li><a class="chip chip-lg" href="#group-<?php echo $theme->slug ?? 'more'; ?>"><?php echo esc_html($theme->name ?? 'More entries'); ?> <span><?php echo count($list); ?></span></a></li>
+        <?php endforeach; ?>
+      </ul>
+    </nav>
+    <?php foreach ($groups as [$theme, $list]) : ?>
+    <section class="group" id="group-<?php echo $theme->slug ?? 'more'; ?>">
+      <h3 class="group-title"><?php echo esc_html($theme->name ?? 'More entries'); ?></h3>
+      <?php if ($theme?->description) : ?><p class="group-line"><?php echo esc_html($theme->description); ?></p><?php endif; ?>
+      <div class="cards">
+      <?php foreach ($list as $e) : ?>
         <a class="card" href="<?php echo esc_url(get_permalink($e)); ?>">
           <span class="num"><?php echo rti_pad($e->menu_order); ?></span>
-          <h3><?php echo esc_html(get_the_title($e)); ?></h3>
+          <h4><?php echo esc_html(get_the_title($e)); ?></h4>
           <p class="topic"><?php echo esc_html(rti_meta($e->ID, 'topic')); ?></p>
           <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
           <span class="more">Examine <span>&rarr;</span></span>
         </a>
       <?php endforeach; ?>
-    </div>
+      </div>
+    </section>
+    <?php endforeach; ?>
   </section>
 </div>
 <?php get_footer();

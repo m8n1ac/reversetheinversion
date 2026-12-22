@@ -52,6 +52,7 @@ function rti_import_entry(array $e, string $date): int {
     }
     $set = wp_set_object_terms($id, array_map(fn($slug) => get_term_by('slug', $slug, 'entry_theme')->term_id, $e['themes']), 'entry_theme');
     if (is_wp_error($set)) WP_CLI::error($set);
+    update_post_meta($id, '_rti_main_theme', get_term_by('slug', $e['main_theme'] ?? $e['themes'][0], 'entry_theme')->term_id);
     foreach (['subtitle' => $e['subtitle'], 'topic' => $e['topic'], 'year_start' => (string) $e['years'][0], 'year_end' => (string) $e['years'][1]] as $k => $v) {
         update_post_meta($id, "_rti_$k", wp_slash($v));
     }

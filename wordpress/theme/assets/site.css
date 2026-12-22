@@ -151,10 +151,24 @@ p.hero-rise { animation-delay: .25s; }
   .framework { position: sticky; top: max(6rem, calc(50vh - 13rem)); align-self: start; margin-bottom: 0; }
 }
 @media (min-width: 1700px) { .home-body .cards { grid-template-columns: repeat(3, 1fr); } }
+.group { padding-top: 2.5rem; scroll-margin-top: .5rem; }
+.group + .group { margin-top: 1.5rem; }
+.group-title { font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem); }
+.group-line { margin: .375rem 0 1.5rem; color: var(--muted); font-style: italic; }
+/* The jump bar stays under the header; on small screens it slides sideways in one row. */
+.group-nav { position: sticky; top: 4rem; z-index: 40; background: var(--bg); padding-block: .75rem; margin-top: -1.25rem; border-bottom: 1px solid var(--border); }
+.admin-bar .group-nav { top: calc(4rem + 32px); }
+.group-nav .chip { white-space: nowrap; }
+.group-nav .chip[aria-current] { color: var(--gold); border-color: var(--gold); }
+@media (max-width: 1023.98px) {
+  .group-nav { margin-inline: calc(-1 * var(--gutter)); }
+  .group-nav .chips { flex-wrap: nowrap; overflow-x: auto; padding-inline: var(--gutter); scrollbar-width: none; }
+}
+@media (min-width: 1024px) { .group { scroll-margin-top: 2.5rem; } .group-nav .chip { padding: .3125rem .625rem; } }
 .card { background: var(--surface); border: 1px solid var(--border); padding: 1.625rem; }
 .card { display: flex; flex-direction: column; transition: transform .2s, border-color .2s; }
 .card:hover { color: inherit; border-color: var(--gold); transform: translateY(-4px); }
-.card h3 { margin-top: .75rem; font-size: 1.1875rem; }
+.card h4 { margin-top: .75rem; font-size: 1.1875rem; }
 .card .blurb { margin-top: .75rem; flex: 1; font-size: .9375rem; }
 .more { margin-top: 1.25rem; font-size: .8125rem; text-transform: uppercase; letter-spacing: .2em; color: var(--muted); }
 .card:hover .more { color: var(--gold); }
