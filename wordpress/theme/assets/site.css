@@ -135,9 +135,12 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .hero-top { display: block; color: var(--muted); font-size: clamp(.875rem, .5rem + 1.6vw, 1.75rem); letter-spacing: .5em; }
 .hero-word { display: block; width: fit-content; margin-top: 1.25rem; font-size: clamp(2.3rem, 10.8vw, 6.25rem); letter-spacing: .18em; margin-right: -.18em; transform-origin: 50% 55%; animation: flip-upright 1.5s cubic-bezier(.65, 0, .25, 1) .25s both; }
 .hero-art {
-  width: min(84vw, 30rem); margin: 0 calc(-1 * var(--gutter)) clamp(-2.5rem, (27rem - 100vw) * .3, 0rem) auto; mix-blend-mode: screen; animation: art-in 1.6s ease-out both;
+  width: min(84vw, 30rem); margin: 0 calc(-1 * var(--gutter)) clamp(-2.5rem, (27rem - 100vw) * .3, 0rem) auto; mix-blend-mode: screen;
   mask: linear-gradient(90deg, transparent 8%, #000 26%, #000 90%, transparent), linear-gradient(#000 88%, transparent); mask-composite: intersect;
 }
+/* The picture turns inside its frame, which holds the blending and the fade still: on the turning picture itself
+   they made browsers drop strips of it for a frame. The axis is halfway between the two tips, so the triangles trade places. */
+.hero-art img { width: 100%; --depth: 2400px; transform-origin: 50% 53%; animation: flip-upright 1.5s cubic-bezier(.65, 0, .25, 1) .25s both; }
 [data-theme='light'] .hero-art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: multiply; }
 .hero { padding-bottom: 3.5rem; overflow-x: clip; }
 @media (min-width: 1024px), (min-width: 700px) and (max-height: 640px) {
@@ -145,15 +148,15 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   /* Both sizes follow the window width, so the picture never runs behind the headline. */
   .hero-word { font-size: clamp(2.25rem, 9.36vw - 2.4rem, 5.75rem); }
   .hero-art { position: absolute; top: 0; right: 0; height: min(100%, 49vw); width: auto; margin: 0; }
+  .hero-art img { width: auto; height: 100%; }
 }
 .hero-rise { animation: rise .8s cubic-bezier(.22, 1, .36, 1) both; }
-@keyframes art-in { from { opacity: 0; } }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
-/* "INVERSION" arrives upside down and turns upright: the inversion, reversed. */
+/* "INVERSION" and the prism arrive upside down and turn upright together: the inversion, reversed. */
 @keyframes flip-upright {
-  0% { transform: perspective(900px) rotateX(180deg); opacity: 0; }
-  30% { transform: perspective(900px) rotateX(180deg); opacity: 1; }
-  100% { transform: perspective(900px) rotateX(0); opacity: 1; }
+  0% { transform: perspective(var(--depth, 900px)) rotateX(180deg); opacity: 0; }
+  30% { transform: perspective(var(--depth, 900px)) rotateX(180deg); opacity: 1; }
+  100% { transform: perspective(var(--depth, 900px)) rotateX(0); opacity: 1; }
 }
 .band { padding-block: 4.5rem; position: relative; }
 .band::before { content: ''; position: absolute; inset: 0 var(--gutter) auto; border-top: 1px solid var(--border); }
