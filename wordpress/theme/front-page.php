@@ -4,6 +4,10 @@ $groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); ?>
 <section class="hero wide">
+  <nav class="hero-sites" aria-label="Linked sites">
+    <a href="https://firmament.reversetheinversion.com/">Firmament <span aria-hidden="true">&rarr;</span></a>
+    <a href="https://covenant.reversetheinversion.com/">Covenant <span aria-hidden="true">&rarr;</span></a>
+  </nav>
   <div class="hero-art">
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
     the_post_thumbnail('full', ['loading' => 'eager', 'fetchpriority' => 'high', 'decoding' => 'sync', 'sizes' => '(max-width: 1023px) 80vw, 45rem']); echo "\n"; ?>
