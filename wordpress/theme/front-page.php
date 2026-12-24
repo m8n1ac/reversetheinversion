@@ -13,6 +13,7 @@ get_header(); ?>
     <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
   </h1>
 </section>
+<script>document.querySelector('.hero').classList.add('go')</script>
 
 <div class="home-body band wide">
   <section class="framework" aria-labelledby="framework-title">

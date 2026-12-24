@@ -150,8 +150,11 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   .hero-art { position: absolute; top: 0; right: 0; height: min(100%, 49vw); width: auto; margin: 0; }
   .hero-art img { width: auto; height: 100%; }
 }
-/* Both wait until the whole hero has arrived, so on a slow connection they still start turning in the same frame. */
-.hero:not(:has(+ *)) :is(.hero-art img, .hero-word) { animation: none; visibility: hidden; }
+/* Both wait for the class that the script right after the hero adds, so they start turning in the same frame
+   however the page arrives. Without scripts nothing waits. */
+@media (scripting: enabled) {
+  .hero:not(.go) :is(.hero-art img, .hero-word) { animation: none; visibility: hidden; }
+}
 .hero-rise { animation: rise .8s cubic-bezier(.22, 1, .36, 1) both; }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
 /* "INVERSION" and the prism arrive upside down and turn upright together: the inversion, reversed. */
