@@ -4,7 +4,7 @@
   <div class="wide">
     <p>reversetheinversion.com</p>
     <ul>
-      <?php foreach (RTI_NAV + ['/rss.xml' => 'RSS'] as $path => $label) : ?>
+      <?php foreach (RTI_NAV + RTI_FOOT_NAV as $path => $label) : ?>
         <li><a href="<?php echo $path; ?>"><?php echo $label; ?></a></li>
       <?php endforeach; ?>
     </ul>

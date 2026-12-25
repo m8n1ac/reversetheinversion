@@ -14,7 +14,7 @@
   <nav class="site-nav wide" aria-label="Main">
     <a href="/" class="wordmark" aria-label="Reverse the Inversion — home">REVERSE THE <b>INV<span>ERS</span>ION</b></a>
     <ul class="nav-links" id="site-menu">
-      <?php foreach (array_diff_key(RTI_NAV, ['/tags/' => '']) as $path => $label) : $on = rti_nav_active($path); // Themes is in the footer ?>
+      <?php foreach (RTI_NAV as $path => $label) : $on = rti_nav_active($path); ?>
         <li><a href="<?php echo $path; ?>"<?php if ($on) echo ' aria-current="page"'; ?>><?php echo $label; ?></a></li>
       <?php endforeach; ?>
     </ul>

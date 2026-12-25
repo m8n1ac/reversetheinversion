@@ -2,14 +2,18 @@
 /** Small helpers shared by the templates. */
 defined('ABSPATH') || exit;
 
+// The menu bar, in this order. The footer lists the same links and then RTI_FOOT_NAV.
 const RTI_NAV = [
-    '/episodes/' => 'Archive',
-    '/blog/'     => 'Blog',
-    '/tags/'     => 'Themes',
     '/timeline/' => 'Timeline',
     '/sources/'  => 'Sources',
+    '/episodes/' => 'Archive',
+    '/blog/'     => 'Blog',
     '/search/'   => 'Search',
-    '/about/'    => 'About',
+];
+const RTI_FOOT_NAV = [
+    '/tags/'   => 'Themes',
+    '/about/'  => 'About',
+    '/rss.xml' => 'RSS',
 ];
 
 function rti_pad(int $n): string {
