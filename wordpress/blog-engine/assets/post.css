@@ -1,0 +1,17 @@
+/* The end of a blog engine post, in the theme's own colors. */
+.content .rtib-end { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--border); }
+.content .rtib-end .band-title { margin: 0 0 2rem; font-size: .8125rem; }
+.content .rtib-end :is(ol, ul) { list-style: none; padding: 0; }
+.content .rtib-end li { margin: 0; }
+.content .rtib-end li p { margin-top: .5rem; }
+.rtib-weighed { display: grid; gap: 1.75rem; font-size: 1rem; line-height: 1.65; }
+.rtib-weighed li { display: grid; gap: .625rem; justify-items: start; }
+@media (min-width: 640px) { .rtib-weighed li { grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.25rem; } }
+.content .rtib-weighed .rtib-claim { margin: 0; font-weight: 700; }
+.rtib-weighed .rtib-claim + p { color: var(--muted); }
+.rtib-standing { font-family: var(--mono); font-size: .75rem; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; border: 1px solid currentColor; padding: .125rem .5rem; color: var(--muted); align-self: start; }
+.rtib-documented { color: var(--truth); }
+.rtib-disputed { color: var(--gold); }
+.rtib-false { color: var(--why); }
+.content .source-list { font-size: 1rem; line-height: 1.6; }
+.content .rtib-archive { margin-top: 3rem; font-style: italic; }

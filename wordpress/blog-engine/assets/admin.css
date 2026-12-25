@@ -1,0 +1,55 @@
+/* Blog engine screens. */
+.rtib { max-width: 1500px; }
+.rtib h1 { font-size: 24px; line-height: 1.25; }
+.rtib-lede { max-width: 70ch; font-size: 14px; }
+.rtib .button { min-height: 36px; }
+.rtib :focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.rtib-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0; }
+.rtib-tabs a { padding: 9px 13px; border: 1px solid #c3c4c7; background: #fff; border-radius: 4px; text-decoration: none; color: #1d2327; }
+.rtib-tabs a span { color: #50575e; margin-left: 3px; }
+.rtib-tabs a[aria-current] { background: #1d2327; border-color: #1d2327; color: #fff; }
+.rtib-tabs a[aria-current] span { color: #dcdcde; }
+.rtib-tools { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
+.rtib-inline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rtib-add { margin: 14px 0; max-width: 640px; }
+.rtib summary { cursor: pointer; padding: 6px 0; }
+.rtib-form label { display: block; margin-bottom: 10px; font-weight: 600; }
+.rtib-inline label { margin: 0; }
+.rtib-form label :is(input, textarea, select) { display: block; margin-top: 5px; font-weight: 400; max-width: 100%; }
+.rtib-inline label select { display: inline-block; margin: 0 0 0 6px; }
+.rtib-empty { padding: 28px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; max-width: 1000px; box-sizing: border-box; }
+.rtib-list { display: grid; gap: 10px; max-width: 1000px; }
+.rtib-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; margin: 0; padding: 18px 20px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; }
+.rtib-list li > div:first-child { flex: 1 1 380px; min-width: 0; }
+.rtib-list h2 { margin: 0 0 4px; font-size: 16px; line-height: 1.35; }
+.rtib-list h2 a { text-decoration: none; }
+.rtib-list p { margin: 6px 0 0; max-width: 75ch; }
+.rtib-facts { color: #50575e; }
+.rtib-note { color: #8a4b00; }
+.rtib-row-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.rtib-bar { display: flex; gap: 4px; margin: 14px 0; padding: 0; list-style: none; max-width: 760px; }
+.rtib-bar li { flex: 1 1 0; margin: 0; padding: 8px 4px 0; border-top: 4px solid #c3c4c7; color: #50575e; font-size: 13px; }
+.rtib-bar .past { border-color: #8a6d2f; }
+.rtib-bar [aria-current] { border-color: #8a6d2f; color: #1d2327; font-weight: 700; }
+.rtib-off { font-weight: 700; }
+.rtib-review { display: grid; gap: 24px; margin-top: 18px; }
+@media (min-width: 1200px) { .rtib-review { grid-template-columns: minmax(0, 1fr) 360px; grid-template-rows: auto 1fr; } .rtib-side { grid-column: 2; grid-row: 1 / span 2; } }
+.rtib-review > div { min-width: 0; }
+.rtib-side { display: grid; gap: 14px; align-content: start; }
+.rtib-box { padding: 16px 18px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; overflow-wrap: anywhere; }
+.rtib-box h2 { margin: 0 0 10px; font-size: 15px; }
+.rtib-box ul { list-style: disc; padding-left: 18px; }
+.rtib-box .rtib-form + .rtib-form { margin-top: 16px; }
+.rtib-ready { border-color: #2f6b44; }
+.rtib-hold { border-color: #b26200; }
+.rtib-failed { margin-top: 14px; padding-top: 14px; border-top: 1px solid #dcdcde; }
+.rtib-preview { width: 100%; height: 78vh; min-height: 480px; border: 1px solid #c3c4c7; border-radius: 6px; background: #0a0a0a; }
+.rtib-h { margin-top: 32px; }
+.rtib-claims details { background: #fff; border: 1px solid #dcdcde; margin-bottom: -1px; padding: 4px 14px; overflow-wrap: anywhere; }
+.rtib-claims blockquote { margin: 6px 0; padding-left: 14px; border-left: 3px solid #8a6d2f; font-style: italic; }
+.rtib-mark { display: inline-block; padding: 1px 7px; border-radius: 3px; font-size: 12px; background: #e5f2ea; color: #1f5133; }
+.rtib-mark.bad { background: #fbe9e7; color: #8a1f11; }
+.rtib-mark.kept { background: #fcf3dc; color: #6b4e00; }
+.rtib-sources li { margin-bottom: 9px; overflow-wrap: anywhere; }
+.rtib-log time { color: #50575e; }
+@media (max-width: 782px) { .rtib-bar li { font-size: 12px; } .rtib .button { min-height: 42px; } .rtib-row-actions, .rtib-row-actions .rtib-form { width: 100%; } .rtib-row-actions .button { width: 100%; text-align: center; } .rtib-preview { height: 70vh; } }
