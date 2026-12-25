@@ -5,8 +5,8 @@ $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); ?>
 <section class="hero wide">
   <nav class="hero-sites" aria-label="Linked sites">
-    <a href="https://firmament.reversetheinversion.com/">Firmament <span aria-hidden="true">&rarr;</span></a>
-    <a href="https://covenant.reversetheinversion.com/">Covenant <span aria-hidden="true">&rarr;</span></a>
+    <a class="to-firmament" href="https://firmament.reversetheinversion.com/"><svg viewBox="0 0 32 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 17Q16 -10 30 17M1 17h30"/></svg> Firmament <span aria-hidden="true">&rarr;</span></a>
+    <a class="to-covenant" href="https://covenant.reversetheinversion.com/">Covenant <span aria-hidden="true">&rarr;</span></a>
   </nav>
   <div class="hero-art">
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
@@ -18,6 +18,35 @@ get_header(); ?>
   </h1>
 </section>
 <script>document.querySelector('.hero').classList.add('go')</script>
+
+<?php // The two linked sites, each in its own words and colours. The drawing is Plate I of the Firmament site, without its labels and windows. ?>
+<div class="sites wide">
+  <a class="site-panel firmament" href="https://firmament.reversetheinversion.com/" aria-labelledby="firmament-title">
+    <div class="site-text">
+      <p class="site-kicker">An enquiry into the form of the world</p>
+      <h2 id="firmament-title">The Firmament</h2>
+      <p class="site-line">Genesis describes a solid expanse hammered out above the earth, with water held above it, and a world below set on foundations so that it should not be moved. We think it means what it says.</p>
+      <span class="site-enter">Enter The Firmament <span aria-hidden="true">&rarr;</span></span>
+    </div>
+    <svg class="site-art" viewBox="78 40 1316 730" fill="none" stroke="#a3a9b8" stroke-width="3" aria-hidden="true">
+      <path d="M84 92Q736 10 1388 92M84 120Q736 38 1388 120M84 149Q736 67 1388 149"/>
+      <path d="M125 658Q290 682 450 658T776 658T1100 658T1347 654M125 695Q290 719 450 695T776 695T1100 695T1347 691"/>
+      <path d="M247 760H1225M308 612V760M736 612V760M1164 612V760" stroke-width="6"/>
+      <path d="M125 612H1347" stroke="#e8ebf2" stroke-width="6"/>
+      <path d="M125 612Q736 130 1347 612" stroke="#d8b05a" stroke-width="8"/>
+      <circle cx="614" cy="308" r="27" stroke="#f0d28c" stroke-width="4"/><circle cx="614" cy="308" r="9" fill="#f0d28c" stroke="none"/>
+      <circle cx="899" cy="361" r="20" stroke-width="4"/>
+    </svg>
+  </a>
+  <a class="site-panel covenant" href="https://covenant.reversetheinversion.com/" aria-labelledby="covenant-title">
+    <div class="site-text">
+      <p class="site-kicker">A Theological Rebuttal to Modern Dispensationalism</p>
+      <h2 id="covenant-title">The Covenant Fulfilled</h2>
+      <p class="site-line">A comprehensive theological rebuttal to modern dispensationalist claims on Israel’s ongoing election</p>
+    </div>
+    <span class="site-enter">Enter The Covenant <span aria-hidden="true">&rarr;</span></span>
+  </a>
+</div>
 
 <div class="home-body band wide">
   <section class="framework" aria-labelledby="framework-title">
