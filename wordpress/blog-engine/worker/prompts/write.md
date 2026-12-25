@@ -2,7 +2,12 @@ Your task: write the post.
 
 You get the idea, the archive entry it comes from, notes from the researcher, and `sources`: each has a number `n` and a `file` with its full text in this folder. Read the files. Search the long ones for the names and dates that matter. Write only from what those files say, not from memory and not from the notes alone. If a file doesn't back something up, leave it out.
 
-If `note` is not empty, an editor has read `current_post` and asked for that change. Do what the note asks and leave the rest of the post as it is as far as you can. The old citation numbers in `current_post` don't match `sources`: match each by what it says and use the new numbers. Keep every {{keep:N}} line exactly, on its own line, near the text it was next to.
+If `note` is not empty, this is not a new post. An editor has read `current_post` and asked for that change. Make that change and no other:
+
+- Where the note gives the words to use, use them exactly, quotation marks included.
+- Return every other sentence word for word as it stands, in the same order, and the same for the title, the excerpt and each item in `weighed`, unless the note asks to change it or would make it untrue.
+- The citation numbers in `current_post` are the `n` of the same sources, so leave them as they are. If a number it cites isn't in `sources`, that page didn't open this time: cite another source that backs the sentence, or take the sentence out.
+- Keep every {{keep:N}} line exactly, on its own line, near the text it was next to.
 
 What to return:
 

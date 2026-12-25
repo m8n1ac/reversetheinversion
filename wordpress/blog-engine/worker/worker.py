@@ -181,7 +181,7 @@ def research(job, folder):
     """Finds sources and downloads them. Returns the ones that opened, as {n: source}, with their text in sources/n.txt."""
     store = folder / "sources"
     opened, failed, seen, n = {}, [], set(), 0
-    # On a rewrite, the post's current sources stay available, along with the archive entry's.
+    # On a rewrite, the post's own sources come first, so each keeps the number the post cites it by. The archive entry's follow.
     given = job["sources"] + job["entry"]["sources"]
     findings = ""
     for attempt in range(3):
@@ -210,7 +210,8 @@ def research(job, folder):
 
 
 def brief(job):
-    return {k: job[k] for k in ("title", "brief", "note")} | {"entry": job["entry"], "current_post": job["body"]}
+    current = {k: job[k] for k in ("title", "excerpt", "body", "weighed")} if job["body"] else None
+    return {k: job[k] for k in ("title", "brief", "note")} | {"entry": job["entry"], "current_post": current}
 
 
 CITE = re.compile(r"\[(\d+)\]")
@@ -361,7 +362,7 @@ def write_and_check(job, folder):
                 return post | {"sources": sources, "check": result}
             # The writer works with the download numbers, so the failures are handed back in those.
             failed = [{"sentence": CITE.sub(lambda m: f"[{order[int(m[1]) - 1]}]", c["sentence"]), "verdict": c["verdict"], "note": re.sub(r"\bsource (\d+)", lambda m: f"source {order[int(m[1]) - 1]}" if 0 < int(m[1]) <= len(order) else m[0], c["note"], flags=re.I)} for c in failed]
-        draft = tidy(claude("repair.md", {"post": draft, "failed_sentences": failed, "problems": problems, "sources": listing}, POST, WRITING_MODEL, read, folder))
+        draft = tidy(claude("repair.md", {"note": job["note"], "post": draft, "failed_sentences": failed, "problems": problems, "sources": listing}, POST, WRITING_MODEL, read, folder))
 
 
 def main():
