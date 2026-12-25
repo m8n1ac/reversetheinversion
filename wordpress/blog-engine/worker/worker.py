@@ -74,7 +74,8 @@ KIND = {"type": "string", "enum": ["primary", "official", "court", "legislative"
 IDEAS = obj(ideas=arr(obj(entry_id=INT, title=STR, brief=STR)))
 RESEARCH = obj(sources=arr(obj(title=STR, url=STR, kind=KIND, supports=STR, side={"type": "string", "enum": ["for", "against", "context"]})), findings=STR)
 STANDING = {"type": "string", "enum": ["documented", "disputed", "unproven", "false"]}
-POST = obj(title=STR, excerpt=STR, body=STR, weighed=arr(obj(claim=STR, standing=STANDING, why=STR), minItems=3))
+POST = obj(title=STR, excerpt=STR, body=STR, weighed=arr(obj(claim=STR, standing=STANDING, why=STR), minItems=3),
+           source_lines=arr(obj(n=INT, title=STR, supports=STR)))
 CHECK = obj(
     answers=arr(obj(id=INT, verdict={"type": "string", "enum": ["supported", "unsupported", "uncited", "unmarked", "no_claim"]}, passages=arr(obj(source=INT, quote=STR)), note=STR)),
     not_allowed=arr(STR),
@@ -229,7 +230,8 @@ def tidy(post):
     """Citations in one form, and none where the site shows none."""
     bare = lambda t: re.sub(r"\s+", " ", CITE.sub("", separate(t))).strip()
     return {"title": bare(post["title"]), "excerpt": bare(post["excerpt"]), "body": separate(post["body"]),
-            "weighed": [{"claim": bare(w["claim"]), "standing": w["standing"], "why": separate(w["why"])} for w in post["weighed"]]}
+            "weighed": [{"claim": bare(w["claim"]), "standing": w["standing"], "why": separate(w["why"])} for w in post["weighed"]],
+            "source_lines": post["source_lines"]}
 
 
 def renumber(post, opened):
@@ -237,7 +239,9 @@ def renumber(post, opened):
     order = cites("\n".join([post["body"], *(w["why"] for w in post["weighed"])]))
     new = {old: i + 1 for i, old in enumerate(order)}
     swap = lambda t: CITE.sub(lambda m: f"[{new[int(m[1])]}]", t)
-    return post | {"body": swap(post["body"]), "weighed": [w | {"why": swap(w["why"])} for w in post["weighed"]]}, [opened[n] for n in order], order
+    lines = {s["n"]: {"title": s["title"], "supports": s["supports"]} for s in post["source_lines"]}
+    sources = [opened[n] | lines.get(n, {}) for n in order]
+    return {"title": post["title"], "excerpt": post["excerpt"], "body": swap(post["body"]), "weighed": [w | {"why": swap(w["why"])} for w in post["weighed"]]}, sources, order
 
 
 ABBREVIATION = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Gen|Col|Capt|Lt|Sgt|Adm|Cmdr|Sen|Rep|Gov|Pres|St|Rev|Hon|Brig|Maj|Fr|Jr|Sr|No|Nos|Vol|Sec|Secs|Fig|Figs|Pt|Pts|Sess|Cong|Doc|Ex|Exh|Art|Bros|al|vs|pp|p|ch|cf|ca|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z])\.$")
@@ -343,7 +347,7 @@ def write_and_check(job, folder):
     draft = tidy(claude("write.md", {**brief(job), "research_notes": findings, "sources": listing, "entry_links": job["links"]}, POST, WRITING_MODEL, read, folder))
     for attempt in range(SOFTEN_ROUNDS + 1):
         last = attempt == SOFTEN_ROUNDS
-        unknown = [n for n in cites(json.dumps(draft)) if n not in opened]
+        unknown = [n for n in cites("\n".join([draft["body"], *(w["why"] for w in draft["weighed"])])) if n not in opened]
         if unknown:
             if last:
                 raise JobError(f"The draft kept citing sources that don't exist: {unknown}")
