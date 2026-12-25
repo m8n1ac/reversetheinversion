@@ -4,10 +4,6 @@ $groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); ?>
 <section class="hero wide">
-  <nav class="hero-sites" aria-label="Linked sites">
-    <a class="to-firmament" href="https://firmament.reversetheinversion.com/"><svg viewBox="0 0 32 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 17Q16 -10 30 17M1 17h30"/></svg> Firmament <span aria-hidden="true">&rarr;</span></a>
-    <a class="to-covenant" href="https://covenant.reversetheinversion.com/">Covenant <span aria-hidden="true">&rarr;</span></a>
-  </nav>
   <div class="hero-art">
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
     the_post_thumbnail('full', ['loading' => 'eager', 'fetchpriority' => 'high', 'decoding' => 'sync', 'sizes' => '(max-width: 1023px) 80vw, 45rem']); echo "\n"; ?>
@@ -19,7 +15,7 @@ get_header(); ?>
 </section>
 <script>document.querySelector('.hero').classList.add('go')</script>
 
-<?php // The two linked sites, each in its own words and colours. The drawing is Plate I of the Firmament site, without its labels and windows. ?>
+<?php // The two linked sites, each in its own words and colours: Firmament here, Covenant at the bottom. The drawing is Plate I of the Firmament site, without its labels and windows. ?>
 <div class="sites wide">
   <a class="site-panel firmament" href="https://firmament.reversetheinversion.com/" aria-labelledby="firmament-title">
     <div class="site-text">
@@ -37,14 +33,6 @@ get_header(); ?>
       <circle cx="614" cy="308" r="27" stroke="#f0d28c" stroke-width="4"/><circle cx="614" cy="308" r="9" fill="#f0d28c" stroke="none"/>
       <circle cx="899" cy="361" r="20" stroke-width="4"/>
     </svg>
-  </a>
-  <a class="site-panel covenant" href="https://covenant.reversetheinversion.com/" aria-labelledby="covenant-title">
-    <div class="site-text">
-      <p class="site-kicker">A Theological Rebuttal to Modern Dispensationalism</p>
-      <h2 id="covenant-title">The Covenant Fulfilled</h2>
-      <p class="site-line">A comprehensive theological rebuttal to modern dispensationalist claims on Israel’s ongoing election</p>
-    </div>
-    <span class="site-enter">Enter The Covenant <span aria-hidden="true">&rarr;</span></span>
   </a>
 </div>
 
@@ -85,5 +73,16 @@ get_header(); ?>
     </section>
     <?php endforeach; ?>
   </section>
+</div>
+
+<div class="sites wide">
+  <a class="site-panel covenant" href="https://covenant.reversetheinversion.com/" aria-labelledby="covenant-title">
+    <div class="site-text">
+      <p class="site-kicker">A Theological Rebuttal to Modern Dispensationalism</p>
+      <h2 id="covenant-title">The Covenant Fulfilled</h2>
+      <p class="site-line">A comprehensive theological rebuttal to modern dispensationalist claims on Israel’s ongoing election</p>
+    </div>
+    <span class="site-enter">Enter The Covenant <span aria-hidden="true">&rarr;</span></span>
+  </a>
 </div>
 <?php get_footer();
