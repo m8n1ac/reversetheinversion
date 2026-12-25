@@ -18,7 +18,7 @@ const RTIB_STAGES = [
     'retired'   => 'Retired',
 ];
 const RTIB_STANDINGS = ['documented' => 'Documented', 'disputed' => 'Disputed', 'unproven' => 'Unproven', 'false' => 'False'];
-const RTIB_CAP = 'publish_posts';
+const RTIB_CAP = 'manage_options'; // approving is the owner's alone
 
 function rtib_stage(int $id): string {
     return (string) get_post_meta($id, '_rtib_stage', true);
@@ -63,6 +63,17 @@ function rtib_kept_count(int $id): int {
     return count(array_filter(rtib_get($id, 'check')['claims'] ?? [], fn($c) => $c['verdict'] !== 'supported' && isset($kept[md5($c['sentence'])])));
 }
 
+/** True while a job for this post is waiting or running. */
+function rtib_is_busy(int $id): bool {
+    return in_array(rtib_get($id, 'job')['state'] ?? '', ['queued', 'running'], true);
+}
+
+/** True while the engine is replacing the text, when a hand edit would be lost. */
+function rtib_is_rewriting(int $id): bool {
+    $job = rtib_get($id, 'job');
+    return ($job['state'] ?? '') === 'running' && $job['kind'] !== 'check';
+}
+
 /** Why a post can't be approved yet. Empty means it can. */
 function rtib_blockers(int $id): array {
     $p = get_post($id);
@@ -85,10 +96,11 @@ function rtib_settle(int $id): void {
     if (!rtib_blockers($id)) rtib_move($id, 'review', 'Passed every check and moved to In review');
 }
 
-/** Approves exactly this version, to publish now or at $when. */
-function rtib_approve(int $id, ?DateTimeImmutable $when): void {
+/** Approves the version the reviewer had on screen ($seen is its rtib_hash), to publish now or at $when. */
+function rtib_approve(int $id, string $seen, ?DateTimeImmutable $when): void {
     if (!current_user_can(RTIB_CAP)) throw new RuntimeException('Only a signed-in editor can approve a post.');
     if (rtib_stage($id) !== 'review') throw new RuntimeException('Only a post in review can be approved.');
+    if (!hash_equals(rtib_hash($id), $seen)) throw new RuntimeException('Not approved: the post changed after you opened it. This is the new version.');
     if ($b = rtib_blockers($id)) throw new RuntimeException('Not approved: ' . implode(' ', $b));
     $now = current_datetime();
     $later = $when && $when > $now;
@@ -114,7 +126,7 @@ function rtib_is_approved(int $id): bool {
 // The guard: an engine post goes live, or on the schedule, only with an approval for the version in the database.
 add_filter('wp_insert_post_data', function (array $data, array $postarr) {
     $id = (int) ($postarr['ID'] ?? 0);
-    if (!$id || $data['post_type'] !== 'post' || !rtib_stage($id)) return $data;
+    if (!$id || !rtib_stage($id)) return $data;
     $now = get_post($id);
     $approved = rtib_is_approved($id) && wp_unslash($data['post_content']) === $now->post_content && wp_unslash($data['post_title']) === $now->post_title;
     if (in_array($data['post_status'], ['publish', 'future', 'private'], true) && $now->post_status !== 'publish' && !$approved) $data['post_status'] = 'draft';
@@ -125,7 +137,7 @@ add_filter('wp_insert_post_data', function (array $data, array $postarr) {
 add_filter('rest_pre_insert_post', function ($prepared, WP_REST_Request $request) {
     $id = (int) ($prepared->ID ?? 0);
     if (!$id || !rtib_stage($id)) return $prepared;
-    if (rtib_get($id, 'job') && rtib_get($id, 'job')['state'] === 'running') return new WP_Error('rtib_busy', 'The blog engine is working on this post. Edit it once it’s back.', ['status' => 409]);
+    if (rtib_is_rewriting($id)) return new WP_Error('rtib_busy', 'The blog engine is rewriting this post. Edit it once it’s back.', ['status' => 409]);
     $now = get_post_status($id);
     if (in_array($prepared->post_status ?? $now, ['publish', 'future', 'private'], true) && $now !== 'publish' && ($prepared->post_status ?? $now) !== $now) {
         return new WP_Error('rtib_approve', 'Save your changes here, then approve the post on the Blog engine screen.', ['status' => 409]);
@@ -136,25 +148,34 @@ add_filter('rest_pre_insert_post', function ($prepared, WP_REST_Request $request
 // A scheduled post whose approval no longer matches doesn't go out.
 add_action('publish_future_post', function (int $id) {
     if (rtib_stage($id) && !rtib_is_approved($id)) {
-        rtib_unpublish($id);
         rtib_move($id, 'draft', 'Taken off the schedule: it changed after it was approved');
+        rtib_unpublish($id);
         rtib_queue($id, 'check');
     }
 }, 1);
 
+// The stage follows what WordPress does to the post.
 add_action('transition_post_status', function (string $new, string $old, WP_Post $post) {
-    if ($post->post_type !== 'post' || $new !== 'publish' || $old === 'publish' || !rtib_stage($post->ID)) return;
-    if (rtib_is_approved($post->ID)) { rtib_move($post->ID, 'published', 'Published'); return; }
-    rtib_move($post->ID, 'draft', 'Taken straight back down: something other than an approval tried to publish it');
-    rtib_unpublish($post->ID);
+    $id = $post->ID;
+    $stage = rtib_stage($id);
+    if (!$stage || $new === $old) return;
+    if ($new === 'publish' && rtib_is_approved($id)) rtib_move($id, 'published', 'Published');
+    elseif ($new === 'publish') {
+        rtib_move($id, 'draft', 'Taken straight back down: something other than an approval tried to publish it');
+        rtib_unpublish($id);
+    } elseif ($stage === 'published' || ($stage === 'approved' && $new !== 'future')) {
+        rtib_move($id, 'draft', $stage === 'published' ? 'Taken off the site in WordPress' : 'Taken off the schedule in WordPress');
+        delete_post_meta($id, '_rtib_approval');
+        rtib_settle($id);
+    }
 }, 10, 3);
 
 // An edit in the WordPress editor makes a new version, so the check runs again. A live post stays live meanwhile.
 add_action('wp_after_insert_post', function (int $id, WP_Post $post) {
-    if (defined('RTIB_ENGINE_SAVE') || $post->post_type !== 'post' || wp_is_post_revision($id) || !current_user_can(RTIB_CAP)) return;
+    if (defined('RTIB_ENGINE_SAVE') || wp_is_post_revision($id) || (defined('DOING_AUTOSAVE') && DOING_AUTOSAVE)) return;
     $stage = rtib_stage($id);
     $check = rtib_get($id, 'check');
-    if (!in_array($stage, ['draft', 'review', 'approved', 'published'], true) || !$check || rtib_get($id, 'job') || $check['hash'] === rtib_hash($id)) return;
+    if (!in_array($stage, ['draft', 'review', 'approved', 'published'], true) || !$check || rtib_is_busy($id) || $check['hash'] === rtib_hash($id)) return;
     rtib_log($id, 'Edited by hand; the claims check runs again');
     rtib_queue($id, 'check');
     if ($stage !== 'published') {
@@ -168,6 +189,16 @@ add_filter('display_post_states', function (array $states, WP_Post $post) {
     $stage = rtib_stage($post->ID);
     return $stage && $stage !== 'published' ? ['rtib' => 'Blog engine: ' . RTIB_STAGES[$stage]] : $states;
 }, 10, 2);
+
+// An engine draft has no Publish button in the WordPress editor; approval has one place.
+add_action('enqueue_block_editor_assets', function () {
+    $id = (int) ($GLOBALS['post']->ID ?? 0);
+    if (!$id || !rtib_stage($id) || get_post_status($id) !== 'draft') return;
+    wp_register_style('rtib-editor', false);
+    wp_enqueue_style('rtib-editor');
+    wp_add_inline_style('rtib-editor', '.editor-post-publish-panel__toggle, .editor-post-publish-button__button { display: none !important; }');
+    wp_add_inline_script('wp-editor', sprintf("wp.domReady(() => wp.data.dispatch('core/notices').createInfoNotice('Save your changes here. You approve the post on the Blog engine screen.', { isDismissible: false, actions: [{ label: 'Go there', url: %s }] }));", wp_json_encode(admin_url("admin.php?page=rti-blog&post=$id"))));
+});
 
 /** Engine posts in a stage, newest change first; ideas oldest first, the order they're drafted in. */
 function rtib_posts(string $stage, int $limit = -1): array {

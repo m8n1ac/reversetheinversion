@@ -1,18 +1,24 @@
 Your task: check a post that someone else wrote. Assume it has mistakes. You approve nothing and rewrite nothing.
 
-The post is in post.md. Each source's full text is in this folder as 1.txt, 2.txt and so on, numbered as the post cites them. A missing file is a source that didn't open: nothing that rests on it alone is supported. Read the files, and search them, for every sentence. Use only these files, never your memory.
+`pieces` is the whole post, cut into numbered pieces. `sources` are the documents it cites: the full text of source 1 is in 1.txt in this folder, and so on. A missing file is a source that didn't open; it supports nothing. For every piece, search and read the files. Use only these files, never your memory.
 
-Return in `claims` one item for every sentence in the summary, the body and the weighed claims that carries a citation, and one for every sentence that states a checkable fact without one. Copy `sentence` exactly from the post, whole, with its citation marks. `sources` holds the numbers it cites.
+Return in `answers` exactly one answer for every piece, with its `id`.
 
 `verdict`:
 
-- `supported`: the cited source really says this, in substance and in every particular: names, dates, figures, who said it, how certain it was. Quotations match word for word.
-- `unsupported`: the source says something else, says less, is only an opinion presented as a fact, or doesn't mention it.
-- `uncited`: a checkable statement about the world with no citation of its own. Common knowledge that nobody would dispute, the post's own reasoning, and a sentence that only introduces the next one are not claims: leave them out.
-- `unmarked`: the claim is disputed, unproven or false according to these sources, and the sentence presents it as settled. Also use it for a weighed claim whose standing is wrong.
+- `supported`: every source the piece cites backs it, in substance and in every particular: names, dates, figures, who said it, how certain it was. If two sources are cited, each must back at least part of the piece, and together all of it.
+- `unsupported`: a cited source says something else, says less, is only an opinion presented as a fact, or doesn't mention it.
+- `uncited`: a body sentence states a checkable fact about the world and cites nothing.
+- `unmarked`: the claim is disputed, unproven or false according to these sources, and the piece presents it as settled.
+- `no_claim`: nothing to check. Use it for the post's own reasoning, for common knowledge nobody would dispute, for a sentence that only leads into the next one, and for a heading or a title that states no fact. Never use it for a piece that cites a source.
 
-`quote`: for `supported`, the passage that proves it, 8 to 60 words, copied character for character from the source's file. A program looks it up in the file, so don't tidy it, shorten it or join separate passages. If two passages are needed, put " ... " between them. For the other verdicts, the nearest passage, or nothing.
+The parts differ:
 
-`note`: for a failed claim, one plain sentence that says what is wrong and what the source does support. Empty for supported ones.
+- `title`, `summary` and `heading` never carry citations on the site. Judge what they say against all the sources, and never answer `uncited`.
+- `weighed claim` gives a claim, the standing the post assigns to it (documented, disputed, unproven or false) and the reason. Judge the standing and the reason, not the claim: a false claim marked false, with a source that shows it, is `supported`. A wrong standing is `unmarked`.
 
-`not_allowed`: anything that breaks the house rules on the Holocaust, on blaming a people or faith, on living people, or on medical advice. One plain sentence each. Usually empty.
+`passages`: for `supported`, at least one passage from each cited source (from any source, for a title, summary or heading). `quote` is 6 to 60 words copied character for character from that source's file. A program looks it up there, so don't tidy it, shorten it or fix its spelling. To join two places in one source, put " ... " between them. For other verdicts, the nearest passage, or none.
+
+`note`: for a piece that fails, one plain sentence on what is wrong and what the source does support. Otherwise empty.
+
+`not_allowed`: anything in the post that breaks the house rules on the Holocaust, on blaming a people or faith, on living people, or on medical advice. One plain sentence each. Usually empty.

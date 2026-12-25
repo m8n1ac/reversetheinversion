@@ -9,7 +9,7 @@ approving and publishing happen in WordPress, by a signed-in person.
 RTI_WP    the wp-cli command for the site, for example: sudo -u rti-wp wp --path=/var/www/.../wordpress
 RTI_WORK  a folder for the downloaded sources, one subfolder per post
 """
-import html.parser, http.client, ipaddress, json, os, pathlib, re, shlex, shutil, socket, subprocess, sys, unicodedata, urllib.error, urllib.request
+import gzip, html.parser, http.client, ipaddress, json, os, pathlib, re, shlex, shutil, socket, subprocess, sys, time, unicodedata, urllib.error, urllib.request, zlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 WP = shlex.split(os.environ["RTI_WP"])
@@ -21,6 +21,7 @@ CHECKING_MODEL = "opus"
 MIN_SOURCES = 10        # downloads that must succeed before anything is written
 SOFTEN_ROUNDS = 2       # times the writer may repair what the check failed
 MAX_BYTES = 40_000_000
+MAX_SECONDS = 180
 BROWSER = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
 
 
@@ -75,7 +76,7 @@ RESEARCH = obj(sources=arr(obj(title=STR, url=STR, kind=KIND, supports=STR, side
 STANDING = {"type": "string", "enum": ["documented", "disputed", "unproven", "false"]}
 POST = obj(title=STR, excerpt=STR, body=STR, weighed=arr(obj(claim=STR, standing=STANDING, why=STR), minItems=3))
 CHECK = obj(
-    claims=arr(obj(sentence=STR, sources=arr(INT), verdict={"type": "string", "enum": ["supported", "unsupported", "uncited", "unmarked"]}, quote=STR, note=STR)),
+    answers=arr(obj(id=INT, verdict={"type": "string", "enum": ["supported", "unsupported", "uncited", "unmarked", "no_claim"]}, passages=arr(obj(source=INT, quote=STR)), note=STR)),
     not_allowed=arr(STR),
 )
 
@@ -94,7 +95,7 @@ def public_only(host, *args, **kw):
 
 
 class PageText(html.parser.HTMLParser):
-    SKIP = {"script", "style", "noscript", "svg", "template", "head"}
+    SKIP = {"script", "style", "noscript", "svg", "template", "title"}
     BREAK = {"p", "div", "br", "li", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "blockquote", "section", "article", "pre"}
 
     def __init__(self):
@@ -120,18 +121,30 @@ def download(url, path):
     """Saves the full text of a source. Returns '' or the reason it can't be used."""
     if not re.match(r"https?://", url):
         return "The link isn't a web address"
-    request = urllib.request.Request(url, headers={"User-Agent": BROWSER, "Accept": "text/html,application/pdf,*/*;q=0.8", "Accept-Language": "en"})
+    request = urllib.request.Request(url, headers={"User-Agent": BROWSER, "Accept": "text/html,application/pdf,*/*;q=0.8", "Accept-Language": "en", "Accept-Encoding": "identity"})
+    raw, deadline = b"", time.monotonic() + MAX_SECONDS
     try:
         with urllib.request.urlopen(request, timeout=60) as r:
-            raw, kind, charset = r.read(MAX_BYTES + 1), r.headers.get_content_type(), r.headers.get_content_charset() or "utf-8"
+            while len(raw) <= MAX_BYTES and (chunk := r.read1(1 << 20)):
+                raw += chunk
+                if time.monotonic() > deadline:
+                    return "The page is too slow to download"
+            kind, charset, packed = r.headers.get_content_type(), r.headers.get_content_charset() or "utf-8", r.headers.get("Content-Encoding", "identity")
+        if packed == "gzip":
+            raw = gzip.decompress(raw)
+        elif packed != "identity":
+            return f"The page is sent in a form that can't be read ({packed})"
     except urllib.error.HTTPError as e:
         return f"The page answers with error {e.code}"
-    except (OSError, ValueError, http.client.HTTPException) as e:
+    except (OSError, ValueError, EOFError, zlib.error, http.client.HTTPException) as e:
         return f"The page doesn't open ({str(e)[:80]})"
     if len(raw) > MAX_BYTES:
         return "The file is too large to read"
     if raw[:1024].lstrip().startswith(b"%PDF"):
-        run = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", "-", "-"], input=raw, capture_output=True, timeout=300)
+        try:
+            run = subprocess.run(["pdftotext", "-enc", "UTF-8", "-", "-"], input=raw, capture_output=True, timeout=300)
+        except subprocess.TimeoutExpired:
+            return "The PDF takes too long to read"
         text = run.stdout.decode("utf-8", "replace")
     elif kind.startswith("text/") or "xml" in kind:
         text = raw.decode(charset if charset_known(charset) else "utf-8", "replace")
@@ -200,88 +213,148 @@ def brief(job):
 
 
 CITE = re.compile(r"\[(\d+)\]")
+KEEP = re.compile(r"^\{\{keep:(\d+)\}\}$", re.M)
+
+
+def cites(text):
+    return list(dict.fromkeys(int(n) for n in CITE.findall(text)))
+
+
+def separate(text):
+    """[1, 2] becomes [1][2]."""
+    return re.sub(r"\[(\d+(?:\s*,\s*\d+)+)\]", lambda m: "".join(f"[{n.strip()}]" for n in m[1].split(",")), text)
+
+
+def tidy(post):
+    """Citations in one form, and none where the site shows none."""
+    bare = lambda t: re.sub(r"\s+", " ", CITE.sub("", separate(t))).strip()
+    return {"title": bare(post["title"]), "excerpt": bare(post["excerpt"]), "body": separate(post["body"]),
+            "weighed": [{"claim": bare(w["claim"]), "standing": w["standing"], "why": separate(w["why"])} for w in post["weighed"]]}
 
 
 def renumber(post, opened):
     """Numbers the sources in the order the post first cites them and drops the ones it doesn't use."""
-    everything = "\n".join([post["body"], *(w["why"] for w in post["weighed"])])
-    order = list(dict.fromkeys(int(m) for m in CITE.findall(everything)))
-    unknown = [n for n in order if n not in opened]
-    if unknown:
-        raise JobError(f"The draft cites sources that don't exist: {unknown}")
+    order = cites("\n".join([post["body"], *(w["why"] for w in post["weighed"])]))
     new = {old: i + 1 for i, old in enumerate(order)}
     swap = lambda t: CITE.sub(lambda m: f"[{new[int(m[1])]}]", t)
-    renumbered = post | {"body": swap(post["body"]), "excerpt": CITE.sub("", post["excerpt"]).strip(), "weighed": [w | {"claim": CITE.sub("", w["claim"]).strip(), "why": swap(w["why"])} for w in post["weighed"]]}
-    return renumbered, [opened[n] for n in order], order
+    return post | {"body": swap(post["body"]), "weighed": [w | {"why": swap(w["why"])} for w in post["weighed"]]}, [opened[n] for n in order], order
 
 
-def sentences(text):
-    """The post's sentences, so that none with a citation escapes the check."""
-    lines = [re.sub(r"^(#+|>|-) +", "", l) for l in text.split("\n") if not l.startswith("#")]
-    return [s.strip() for l in lines for s in re.split(r"(?<=[.!?”\"])(?<!\b[A-Z]\.)((?:\[\d+\])*)\s+(?=[“\"A-Z])", l) if s and s.strip()]
+ABBREVIATION = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Gen|Col|Maj|Capt|Lt|Sgt|Adm|Cmdr|Sen|Rep|Gov|Pres|St|Jr|Sr|No|Nos|Vol|vs|pp|p|ch|cf|ca|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z])\.$")
 
 
-def check(title, excerpt, body, weighed, sources, folder, files=None):
-    """The separate check. A second Claude, which didn't write the post, reads it against each source's full text; then every quote it relies on is looked up there.
+def split_sentences(line):
+    """Cuts a line after a sentence's own closing marks and citations. When in doubt it doesn't cut, and the two are judged as one."""
+    out, start = [], 0
+    for m in re.finditer(r"[.!?][\"”’')\]]*(?:\s?\[\d+\])*\s+(?=[^a-z\s])", line):
+        if ABBREVIATION.search(line[start:m.start() + 1]):
+            continue
+        out.append(line[start:m.end()].strip())
+        start = m.end()
+    return [s for s in [*out, line[start:].strip()] if s]
+
+
+def split_post(title, excerpt, body, weighed):
+    """Every piece of the post that can make a claim, numbered. No piece can go missing: the check must answer for each one."""
+    pieces = [("title", title), *(("summary", s) for s in split_sentences(excerpt))]
+    for line in body.split("\n"):
+        text = re.sub(r"^(?:#{2,3}|>|[-*])\s+", "", line.strip())
+        if text:
+            pieces += [("heading", text)] if line.startswith("#") else [("body", s) for s in split_sentences(text)]
+    pieces += [("weighed claim", f"Claim: {w['claim']} Standing given: {w['standing']}. Because: {w['why']}") for w in weighed]
+    return [{"id": i, "part": part, "text": text, "cites": cites(text)} for i, (part, text) in enumerate(pieces, 1)]
+
+
+def quoted(text):
+    """Quotations of five words or more in a sentence of the post."""
+    found = re.findall(r"“([^”]+)”|\"([^\"]+)\"", text)
+    parts = [p for pair in found for p in re.split(r"\s*(?:\[[^\]]*\]|\.\.\.|…)\s*", pair[0] or pair[1])]
+    return [p for p in parts if len(p.split()) >= 5]
+
+
+def judge(piece, said, texts):
+    """The program's own verdict on what the check answered: (verdict, note)."""
+    if said is None:
+        return "unsupported", "The check gave no answer for this sentence."
+    verdict, note = said["verdict"], said["note"]
+    must_cite = piece["part"] in ("body", "weighed claim")
+    if verdict == "no_claim" and piece["cites"]:
+        verdict, note = "unsupported", "The check didn't say whether the source supports this."
+    if verdict == "supported" and must_cite and not piece["cites"]:
+        verdict, note = "uncited", "It states a fact without a citation."
+    if verdict == "supported":
+        proven = set()
+        for p in said["passages"]:
+            parts = [q for q in re.split(r"\s*(?:\[\.\.\.\]|\.\.\.|…)\s*", p["quote"]) if q.strip()]
+            if len(p["quote"].split()) >= 6 and parts and all(plain(q) in texts.get(p["source"], "") for q in parts):
+                proven.add(p["source"])
+        missing = [n for n in piece["cites"] if n not in proven]
+        if missing or not proven:
+            which = ", ".join(f"source {n}" for n in missing) or "a source"
+            verdict, note = "unsupported", f"The check found no matching passage in {which}, word for word."
+    if verdict in ("supported", "no_claim"):
+        for q in quoted(piece["text"]):
+            if not any(plain(q) in texts.get(n, "") for n in piece["cites"] or texts):
+                return "unsupported", f"The quotation “{q[:80]}” isn't in the cited source, word for word."
+    return verdict, note
+
+
+def check(title, excerpt, body, weighed, kept_text, sources, folder, files=None):
+    """The separate check. A second Claude, which didn't write the post, reads every piece of it against each source's full text; then judge() looks up what it relied on.
     files are texts downloaded minutes ago, in the order of sources; without them each source is downloaded again."""
-    texts, results = {}, []
+    texts, opened = {}, []
     for n, s in enumerate(sources, 1):
         path = folder / "check" / f"{n}.txt"
         problem = "" if files else download(s["url"], path)
         if files:
             shutil.copy(files[n - 1], path)
-        results.append({"n": n, "ok": not problem, "note": problem})
+        opened.append({"n": n, "ok": not problem, "note": problem})
         texts[n] = "" if problem else plain(path.read_text())
-    whole = "\n\n".join([excerpt, body, *(f"{w['claim']} ({w['standing']}). {w['why']}" for w in weighed)])
-    (folder / "check" / "post.md").write_text(f"# {title}\n\n{whole}\n")
-    data = {"title": title, "summary": excerpt, "body": body, "claims_weighed": weighed, "sources": [{"n": i, "file": f"{i}.txt", "title": s["title"], "url": s["url"]} for i, s in enumerate(sources, 1)]}
+    body = KEEP.sub(lambda m: kept_text.get(m[1], ""), body)
+    pieces = split_post(title, excerpt, body, weighed)
+    data = {"pieces": pieces, "sources": [{"n": i, "file": f"{i}.txt", "title": s["title"], "url": s["url"]} for i, s in enumerate(sources, 1)]}
     said = claude("check.md", data, CHECK, CHECKING_MODEL, ["Read", "Grep", "Glob"], folder / "check")
 
-    claims, covered = [], ""
-    post_text = plain(CITE.sub("", whole))
-    for c in said["claims"]:
-        bare = plain(CITE.sub("", c["sentence"]))
-        if not bare or bare not in post_text:
-            continue  # not a sentence of this post
-        covered += bare + "|"
-        c["sentence"] = re.sub(r"^(#+|>|-) +|\*", "", c["sentence"])
-        if c["verdict"] == "supported":
-            quotes = [q for q in re.split(r"\s*(?:\[?\.\.\.\]?|…)\s*", c["quote"]) if len(plain(q)) >= 12]
-            missing = not quotes or not all(any(plain(q) in texts.get(n, "") for n in c["sources"]) for q in quotes)
-            if missing:
-                c |= {"verdict": "unsupported", "note": "The passage the check relied on isn't in the source, word for word."}
-        claims.append(c)
-    for s in sentences(whole):
-        bare = plain(CITE.sub("", s))
-        if CITE.search(s) and bare and not any(bare in done or done in bare for done in covered.split("|") if done):
-            claims.append({"sentence": s, "sources": [int(n) for n in CITE.findall(s)], "verdict": "unsupported", "quote": "", "note": "The check skipped this sentence."})
+    answers = {a["id"]: a for a in said["answers"]}
+    claims = []
+    for piece in pieces:
+        answer = answers.get(piece["id"])
+        verdict, note = judge(piece, answer, texts)
+        if verdict != "no_claim":
+            claims.append({"sentence": re.sub(r"\*", "", piece["text"]), "verdict": verdict, "note": note if verdict != "supported" else "", "passages": answer["passages"] if answer else []})
 
     problems = [f"Not allowed on the site: {x}" for x in said["not_allowed"]]
-    cited = {int(n) for n in CITE.findall(whole)}
-    problems += [f"It cites source {n}, which isn't in the list." for n in sorted(cited - set(range(1, len(sources) + 1)))]
+    everything = "\n".join(p["text"] for p in pieces)
+    problems += [f"It cites source {n}, which isn't in the list." for n in cites(everything) if n not in texts]
+    if separate(everything) != everything:
+        problems.append("Citations of two sources are written [1][2], not [1, 2].")
     if not re.search(r"^## .*disput", body, re.M | re.I):
         problems.append("The section on where it is disputed is missing.")
-    return {"claims": claims, "sources": results, "problems": problems}
-
-
-def failures(result):
-    return [c for c in result["claims"] if c["verdict"] != "supported"], result["problems"]
+    return {"claims": claims, "sources": opened, "problems": problems}
 
 
 def write_and_check(job, folder):
     opened, findings = research(job, folder)
     listing = [{"n": n, "file": f"sources/{n}.txt"} | s for n, s in opened.items()]
-    draft = claude("write.md", {**brief(job), "research_notes": findings, "sources": listing, "entry_links": job["links"]}, POST, WRITING_MODEL, ["Read", "Grep", "Glob"], folder)
+    read = ["Read", "Grep", "Glob"]
+    draft = tidy(claude("write.md", {**brief(job), "research_notes": findings, "sources": listing, "entry_links": job["links"]}, POST, WRITING_MODEL, read, folder))
     for attempt in range(SOFTEN_ROUNDS + 1):
-        post, sources, order = renumber(draft, opened)
-        result = check(post["title"], post["excerpt"], post["body"], post["weighed"], sources, folder, [folder / "sources" / f"{n}.txt" for n in order])
-        claims, problems = failures(result)
-        print(f"  check {attempt + 1}: {len(result['claims'])} claims, {len(claims)} failed, {len(problems)} problems", flush=True)
-        if not (claims or problems) or attempt == SOFTEN_ROUNDS:
-            return post | {"sources": sources, "check": result}
-        # The writer works with the download numbers, so the failures are handed back in those.
-        back = [c | {"sources": [order[n - 1] for n in c["sources"] if 0 < n <= len(order)], "sentence": CITE.sub(lambda m: f"[{order[int(m[1]) - 1]}]", c["sentence"])} for c in claims]
-        draft = claude("repair.md", {"post": draft, "failed_sentences": back, "problems": problems, "sources": listing}, POST, WRITING_MODEL, ["Read", "Grep", "Glob"], folder)
+        last = attempt == SOFTEN_ROUNDS
+        unknown = [n for n in cites(json.dumps(draft)) if n not in opened]
+        if unknown:
+            if last:
+                raise JobError(f"The draft kept citing sources that don't exist: {unknown}")
+            failed, problems = [], [f"It cites source {n}, which doesn't exist." for n in unknown]
+        else:
+            post, sources, order = renumber(draft, opened)
+            result = check(post["title"], post["excerpt"], post["body"], post["weighed"], job["kept_text"], sources, folder, [folder / "sources" / f"{n}.txt" for n in order])
+            failed, problems = [c for c in result["claims"] if c["verdict"] != "supported"], result["problems"]
+            print(f"  check {attempt + 1}: {len(result['claims'])} claims, {len(failed)} failed, {len(problems)} problems", flush=True)
+            if last or not (failed or problems):
+                return post | {"sources": sources, "check": result}
+            # The writer works with the download numbers, so the failures are handed back in those.
+            failed = [{"sentence": CITE.sub(lambda m: f"[{order[int(m[1]) - 1]}]", c["sentence"]), "verdict": c["verdict"], "note": re.sub(r"\bsource (\d+)", lambda m: f"source {order[int(m[1]) - 1]}" if 0 < int(m[1]) <= len(order) else m[0], c["note"], flags=re.I)} for c in failed]
+        draft = tidy(claude("repair.md", {"post": draft, "failed_sentences": failed, "problems": problems, "sources": listing}, POST, WRITING_MODEL, read, folder))
 
 
 def main():
@@ -294,7 +367,7 @@ def main():
         WORK.mkdir(parents=True, exist_ok=True)
         try:
             print(wp("save", "ideas", stdin=json.dumps(claude("ideas.md", job, IDEAS, RESEARCH_MODEL, [""], WORK))), end="")
-        except (JobError, OSError, subprocess.TimeoutExpired) as e:
+        except Exception as e:
             wp("fail", "ideas", stdin=str(e)[:300])
             sys.exit(f"  stopped: {e}")
         return
@@ -306,11 +379,11 @@ def main():
         (folder / sub).mkdir(parents=True)
     try:
         if job["kind"] == "check":
-            result = {"check": check(job["title"], job["excerpt"], job["body"], job["weighed"], job["sources"], folder)}
+            result = {"check": check(job["title"], job["excerpt"], job["body"], job["weighed"], job["kept_text"], job["sources"], folder)}
         else:
             result = write_and_check(job, folder)
         print(wp("save", str(job["id"]), stdin=json.dumps(result)), end="")
-    except (JobError, OSError, subprocess.TimeoutExpired, KeyError) as e:
+    except Exception as e:  # whatever went wrong, the review screen says so
         why = str(e) if isinstance(e, JobError) else f"{type(e).__name__}: {str(e)[:200]}"
         print(f"  stopped: {why}", file=sys.stderr)
         wp("fail", str(job["id"]), stdin=why)

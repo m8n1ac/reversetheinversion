@@ -11,7 +11,7 @@ What to return:
 - `body`: 1,300 to 1,900 words of marked text. `## ` for headings, `### ` for subheadings, a blank line between paragraphs, `> ` for a quotation, `- ` for a list, *italic*, **bold**. No title in the body.
 - `weighed`: the post's four to seven main claims, each with its `standing`: documented, disputed, unproven or false. `why` is one or two sentences with citations. Include the popular claims on this subject that are disputed or false, not only the ones that hold.
 
-How to cite: put the source's number in square brackets at the end of the sentence, before the full stop, like [3]. With two sources write [3][7]. Every sentence that states a fact, date, figure or quotation carries its own citation, even when the next sentence uses the same source. Your own reasoning needs none, and has to read as reasoning. Quote exactly, inside quotation marks. Use at least 10 different sources.
+How to cite: put the source's number in square brackets at the end of the sentence, before the full stop, like [3]. With two sources write [3][7]. Every sentence that states a fact, date, figure or quotation carries its own citation, even when the next sentence uses the same source. Your own reasoning needs none, and has to read as reasoning. Cite a source only on a sentence it backs: a checker opens every one. Quote exactly, inside quotation marks, with ... where you leave words out. Use at least 10 different sources.
 
 How to build it:
 

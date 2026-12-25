@@ -18,7 +18,7 @@ function rtib_url(array $args = []): string {
 
 // ── Actions ──
 
-const RTIB_ACTIONS = ['start', 'approve', 'revise', 'reject', 'retire', 'restore', 'keep', 'retry', 'unschedule', 'ideas', 'add', 'pace'];
+const RTIB_ACTIONS = ['start', 'approve', 'revise', 'reject', 'retire', 'restore', 'keep', 'retry', 'check', 'unschedule', 'ideas', 'add', 'pace'];
 
 add_action('admin_post_rtib', 'rtib_handle');
 
@@ -59,18 +59,18 @@ function rtib_do(string $do, int $id, string $note): array {
             $date = $when === '' ? null : (DateTimeImmutable::createFromFormat('Y-m-d\TH:i', $when, wp_timezone()) ?: throw new RuntimeException('That date can’t be read.'));
             if (isset($_POST['schedule']) && !$date) throw new RuntimeException('Pick the date and time to publish.');
             if ($date && $date <= current_datetime()) throw new RuntimeException('That time has passed. Pick a later one, or publish now.');
-            rtib_approve($id, isset($_POST['schedule']) ? $date : null);
+            rtib_approve($id, sanitize_key($_POST['seen'] ?? ''), isset($_POST['schedule']) ? $date : null);
             return [rtib_stage($id) === 'published' ? 'Published. It’s live on the blog.' : 'Approved and scheduled.', ['post' => $id]];
         case 'revise':
             $need('draft', 'review', 'approved');
             $idle();
             if ($note === '') throw new RuntimeException('Say what should change.');
-            rtib_unpublish($id);
             rtib_move($id, 'draft', "Changes asked for: $note");
+            rtib_unpublish($id);
             rtib_queue($id, 'revise', $note);
             return ['The engine is rewriting it to your note. It comes back to In review once it passes the checks.', ['post' => $id]];
         case 'keep':
-            $need('draft', 'review');
+            $need('draft', 'review', 'published');
             if ($note === '') throw new RuntimeException('Give a reason for keeping the sentence.');
             $claim = rtib_get($id, 'check')['claims'][absint($_POST['claim'] ?? 0)] ?? throw new RuntimeException('That sentence isn’t in the latest check.');
             rtib_set($id, 'kept', [md5($claim['sentence']) => $note] + rtib_get($id, 'kept'));
@@ -79,8 +79,8 @@ function rtib_do(string $do, int $id, string $note): array {
             return ['Kept, with your reason on record.', ['post' => $id]];
         case 'unschedule':
             $need('approved');
-            rtib_unpublish($id);
             rtib_move($id, 'review', 'Taken off the schedule');
+            rtib_unpublish($id);
             return ['It’s off the schedule and back in review.', ['post' => $id]];
         case 'reject':
             $need('idea', 'draft', 'review');
@@ -105,6 +105,12 @@ function rtib_do(string $do, int $id, string $note): array {
             if (($job['state'] ?? '') !== 'failed') throw new RuntimeException('There’s nothing to retry.');
             rtib_queue($id, $job['kind'], $job['note'] ?? '');
             return ['Queued again.', ['post' => $id]];
+        case 'check':
+            $need('draft', 'review', 'published');
+            $idle();
+            if ($stage === 'review') rtib_move($id, 'draft', 'Checking it again');
+            rtib_queue($id, 'check');
+            return ['The claims check is running again.', ['post' => $id]];
         case 'ideas':
             update_option('rtib_ideas_wanted', 1, false);
             return ['The engine is looking through the archive for new ideas.', ['stage' => 'idea']];
@@ -236,13 +242,15 @@ function rtib_decision_box(WP_Post $p, string $stage, bool $written): void {
     $id = $p->ID;
     $job = rtib_get($id, 'job');
     $note = fn(string $label, bool $required) => sprintf('<label>%s<textarea name="note" rows="3" class="widefat"%s></textarea></label>', esc_html($label), $required ? ' required' : '');
-    $blockers = in_array($stage, ['draft', 'review'], true) ? rtib_blockers($id) : [];
-    if ($job && $job['state'] !== 'failed') printf('<div class="rtib-box"><h2>%s</h2><p>It comes back to In review once every check passes. Reload to see where it is.</p></div>', esc_html(rtib_job_line($id)));
+    $live = $stage === 'published';
+    $seen = '<input type="hidden" name="seen" value="' . rtib_hash($id) . '">';
+    $blockers = in_array($stage, ['draft', 'review', 'published'], true) ? rtib_blockers($id) : [];
+    if ($job && $job['state'] !== 'failed') printf('<div class="rtib-box"><h2>%s</h2><p>%s Reload to see where it is.</p></div>', esc_html(rtib_job_line($id)), $live ? 'The post stays live meanwhile.' : 'It comes back to In review once every check passes.');
     elseif ($blockers) {
-        echo '<div class="rtib-box rtib-hold"><h2>Not ready to approve</h2><ul>';
+        echo '<div class="rtib-box rtib-hold"><h2>' . ($live ? 'Live, but the check found something' : 'Not ready to approve') . '</h2><ul>';
         foreach ($blockers as $b) printf('<li>%s</li>', esc_html($b));
         echo '</ul>';
-        if ($job) echo rtib_form('retry', $id, rtib_button('Try again', true));
+        echo $job ? rtib_form('retry', $id, rtib_button('Try again', true)) : rtib_form('check', $id, rtib_button('Check it again'));
         foreach ($job ? [] : rtib_failed_claims($id) as $i => $c) {
             printf('<div class="rtib-failed"><p>“%s”</p><p class="description">%s</p>%s</div>', esc_html($c['sentence']), esc_html($c['note']),
                 rtib_form('keep', $id, "<input type=\"hidden\" name=\"claim\" value=\"$i\">" . '<label>Keep it anyway, because<input type="text" name="note" class="widefat" required></label>' . rtib_button('Keep')));
@@ -252,8 +260,8 @@ function rtib_decision_box(WP_Post $p, string $stage, bool $written): void {
     if ($stage === 'idea') echo '<div class="rtib-box"><h2>Start this one</h2>' . rtib_form('start', $id, rtib_button('Research and write', true)) . '</div>';
     if ($stage === 'review' && !$blockers) {
         echo '<div class="rtib-box rtib-ready"><h2>Ready for your decision</h2><p>Every source opened, and every claim was found in the source it cites' . (($n = rtib_kept_count($id)) ? ', apart from ' . rti_plural($n, 'sentence', 'sentences') . ' you kept.' : '.') . '</p>';
-        echo rtib_form('approve', $id, rtib_button('Approve and publish now', true));
-        echo rtib_form('approve', $id, '<input type="hidden" name="schedule" value="1"><label>Or publish at (' . esc_html(wp_timezone_string()) . ' time)<input type="datetime-local" name="when" required></label>' . rtib_button('Approve and schedule')) . '</div>';
+        echo rtib_form('approve', $id, $seen . rtib_button('Approve and publish now', true));
+        echo rtib_form('approve', $id, $seen . '<input type="hidden" name="schedule" value="1"><label>Or publish at (' . esc_html(wp_timezone_string()) . ' time)<input type="datetime-local" name="when" required></label>' . rtib_button('Approve and schedule')) . '</div>';
     }
     if ($stage === 'approved') echo '<div class="rtib-box"><h2>Publishes ' . esc_html(get_the_date('M j, Y, g:i A', $p)) . '</h2>' . rtib_form('unschedule', $id, rtib_button('Take off the schedule')) . '</div>';
     if ($written && in_array($stage, ['draft', 'review', 'approved'], true) && !($job && $job['state'] !== 'failed')) {
@@ -279,9 +287,13 @@ function rtib_check_tables(int $id): void {
     foreach ($check['claims'] as $c) {
         $reason = $kept[md5($c['sentence'])] ?? '';
         $ok = $c['verdict'] === 'supported';
-        $links = implode(' ', array_map(fn($n) => isset($sources[$n - 1]) ? sprintf('<a href="%s" target="_blank" rel="noopener noreferrer">Source %d: %s</a>', esc_url($sources[$n - 1]['url']), $n, esc_html($sources[$n - 1]['title'])) : "Source $n", $c['sources']));
-        printf('<details%s><summary><span class="rtib-mark %s">%s</span> %s</summary>%s<p>%s</p>%s</details>', $ok || $reason ? '' : ' open', $ok ? 'ok' : ($reason ? 'kept' : 'bad'), $ok ? 'Supported' : ($reason ? 'Kept' : 'Failed'), esc_html($c['sentence']),
-            $c['quote'] ? '<blockquote>' . esc_html($c['quote']) . '</blockquote>' : '', $links, $reason ? '<p>Your reason: ' . esc_html($reason) . '</p>' : ($c['note'] ? '<p>' . esc_html($c['note']) . '</p>' : ''));
+        $proof = '';
+        foreach ($c['passages'] as $q) {
+            $src = $sources[$q['source'] - 1] ?? null;
+            $proof .= '<blockquote>' . esc_html($q['quote']) . '</blockquote>' . ($src ? sprintf('<p><a href="%s" target="_blank" rel="noopener noreferrer">Source %d: %s</a></p>', esc_url($src['url']), $q['source'], esc_html($src['title'])) : '');
+        }
+        printf('<details%s><summary><span class="rtib-mark %s">%s</span> %s</summary>%s%s</details>', $ok || $reason ? '' : ' open', $ok ? 'ok' : ($reason ? 'kept' : 'bad'), $ok ? 'Supported' : ($reason ? 'Kept' : 'Failed'), esc_html($c['sentence']),
+            $proof, $reason ? '<p>Your reason: ' . esc_html($reason) . '</p>' : ($c['note'] ? '<p>' . esc_html($c['note']) . '</p>' : ''));
     }
     echo '</div>';
     printf('<h2 class="rtib-h">Sources opened (%d)</h2><ol class="rtib-sources">', count($sources));

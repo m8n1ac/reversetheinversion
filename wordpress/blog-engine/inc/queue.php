@@ -10,7 +10,6 @@ const RTIB_DEFAULT_PACE = 1;
 const RTIB_WAITING_CAP = 3;   // no new automatic drafts while this many wait for a decision
 const RTIB_MIN_IDEAS = 5;     // new ideas are found when fewer are left
 const RTIB_IDEA_BATCH = 6;
-const RTIB_STALE = 3 * HOUR_IN_SECONDS;
 
 function rtib_pace(): int {
     return (int) get_option('rtib_pace', RTIB_DEFAULT_PACE);
@@ -36,9 +35,8 @@ function rtib_with_job(string $state): array {
 
 /** The next job for the worker, marked as running, or null. */
 function rtib_next_job(): ?array {
-    foreach (rtib_with_job('running') as $p) {
-        if (rtib_get($p->ID, 'job')['at'] < time() - RTIB_STALE) rtib_fail($p->ID, 'It ran for more than three hours.');
-    }
+    // Only one worker runs at a time, so a job still marked as running belongs to one that died.
+    foreach (rtib_with_job('running') as $p) rtib_fail($p->ID, 'The worker stopped before it finished.');
     $queued = rtib_with_job('queued');
     if (!$queued) rtib_autodraft();
     $queued = $queued ?: rtib_with_job('queued');
@@ -74,6 +72,7 @@ function rtib_job_payload(int $id, array $job): array {
     return [
         'id' => $id, 'kind' => $job['kind'], 'note' => $job['note'] ?? '',
         'title' => html_entity_decode($p->post_title), 'excerpt' => $p->post_excerpt, 'body' => rtib_to_text($p->post_content),
+        'kept_text' => (object) rtib_kept_text($p->post_content),
         'brief' => (string) get_post_meta($id, '_rtib_brief', true),
         'sources' => rti_sources($id), 'weighed' => rtib_get($id, 'weighed'),
         'entry' => rtib_entry_digest($entry) + ['text' => rtib_entry_text($entry), 'sources' => rti_sources($entry->ID)],
@@ -122,7 +121,7 @@ function rtib_save_ideas(array $ideas): int {
     $taken = array_map($key, rtib_taken_titles());
     $added = 0;
     foreach ($ideas as $i) {
-        if (in_array($key($i['title']), $taken, true)) continue;
+        if (in_array($key($i['title']), $taken, true) || get_post_type((int) $i['entry_id']) !== 'entry') continue;
         rtib_add_idea($i['title'], (int) $i['entry_id'], $i['brief'], 'Suggested from the archive');
         $taken[] = $key($i['title']);
         $added++;
@@ -134,14 +133,21 @@ function rtib_save_ideas(array $ideas): int {
 function rtib_save_result(int $id, array $r): void {
     $job = rtib_get($id, 'job');
     if (($job['state'] ?? '') !== 'running') throw new RuntimeException("Post $id has no running job.");
-    if ($job['hash'] !== rtib_hash($id)) throw new RuntimeException("Post $id changed while the engine worked on it.");
+    if ($job['hash'] !== rtib_hash($id)) {
+        if ($job['kind'] !== 'check') throw new RuntimeException("Post $id changed while the engine rewrote it.");
+        rtib_queue($id, 'check'); // edited meanwhile: the new version gets its own check
+        return;
+    }
     if ($job['kind'] !== 'check') {
+        $content = rtib_to_blocks($r['body'], get_post($id)->post_content);
         define('RTIB_ENGINE_SAVE', true);
+        kses_remove_filters(); // the text is escaped above, and kept blocks are the editor's own
+        delete_post_meta($id, '_rtib_kept'); // reasons given for the old text don't carry over
         update_post_meta($id, '_rti_sources', wp_slash(rti_clean_sources(array_map(fn($s) => ['also' => ''] + $s, $r['sources']))));
         rtib_set($id, 'weighed', $r['weighed']);
         $result = wp_update_post(wp_slash([
-            'ID' => $id, 'post_title' => htmlspecialchars($r['title'], ENT_NOQUOTES), 'post_excerpt' => $r['excerpt'],
-            'post_name' => sanitize_title($r['title']), 'post_content' => rtib_to_blocks($r['body'], get_post($id)->post_content),
+            'ID' => $id, 'post_title' => htmlspecialchars($r['title'], ENT_NOQUOTES), 'post_excerpt' => sanitize_text_field($r['excerpt']),
+            'post_name' => wp_unique_post_slug(sanitize_title($r['title']), $id, 'publish', 'post', 0), 'post_content' => $content,
         ]), true);
         if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
     }
