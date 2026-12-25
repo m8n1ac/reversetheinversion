@@ -26,6 +26,15 @@ function rtib_start(int $id, string $why): void {
     rtib_queue($id, 'write');
 }
 
+/** Sends a written post back to the engine with a note. */
+function rtib_request_changes(int $id, string $note): void {
+    if (!in_array(rtib_stage($id), ['draft', 'review', 'approved'], true) || rtib_is_busy($id)) throw new RuntimeException('This post can’t be sent back right now.');
+    if ($note === '') throw new RuntimeException('Say what should change.');
+    rtib_move($id, 'draft', "Changes asked for: $note");
+    rtib_unpublish($id);
+    rtib_queue($id, 'revise', $note);
+}
+
 function rtib_with_job(string $state): array {
     return array_values(array_filter(
         get_posts(['post_type' => 'post', 'post_status' => 'any', 'numberposts' => -1, 'meta_key' => '_rtib_job', 'orderby' => 'ID', 'order' => 'ASC']),
@@ -49,7 +58,6 @@ function rtib_next_job(): ?array {
     $wanted = get_option('rtib_ideas_wanted');
     $low = rtib_pace() > 0 && count(rtib_posts('idea')) < RTIB_MIN_IDEAS && get_option('rtib_ideas_tried', 0) < time() - DAY_IN_SECONDS;
     if (!$wanted && !$low) return null;
-    delete_option('rtib_ideas_wanted');
     delete_option('rtib_ideas_error');
     update_option('rtib_ideas_tried', time(), false);
     return ['kind' => 'ideas', 'count' => RTIB_IDEA_BATCH, 'entries' => rtib_archive_digest(), 'taken' => rtib_taken_titles()];
@@ -117,6 +125,7 @@ function rtib_add_idea(string $title, int $entry_id, string $brief, string $why)
 
 /** Takes the worker's ideas, skipping any title already used. */
 function rtib_save_ideas(array $ideas): int {
+    delete_option('rtib_ideas_wanted');
     $key = fn($t) => sanitize_title($t);
     $taken = array_map($key, rtib_taken_titles());
     $added = 0;

@@ -64,10 +64,7 @@ function rtib_do(string $do, int $id, string $note): array {
         case 'revise':
             $need('draft', 'review', 'approved');
             $idle();
-            if ($note === '') throw new RuntimeException('Say what should change.');
-            rtib_move($id, 'draft', "Changes asked for: $note");
-            rtib_unpublish($id);
-            rtib_queue($id, 'revise', $note);
+            rtib_request_changes($id, $note);
             return ['The engine is rewriting it to your note. It comes back to In review once it passes the checks.', ['post' => $id]];
         case 'keep':
             $need('draft', 'review', 'published');
@@ -90,6 +87,7 @@ function rtib_do(string $do, int $id, string $note): array {
             return ['Rejected. The engine won’t suggest it again.', ['stage' => $stage]];
         case 'retire':
             $need('published');
+            $idle();
             if ($note === '') throw new RuntimeException('Give a reason for retiring it.');
             rtib_move($id, 'retired', "Retired: $note");
             rtib_unpublish($id);
@@ -247,10 +245,11 @@ function rtib_decision_box(WP_Post $p, string $stage, bool $written): void {
     $blockers = in_array($stage, ['draft', 'review', 'published'], true) ? rtib_blockers($id) : [];
     if ($job && $job['state'] !== 'failed') printf('<div class="rtib-box"><h2>%s</h2><p>%s Reload to see where it is.</p></div>', esc_html(rtib_job_line($id)), $live ? 'The post stays live meanwhile.' : 'It comes back to In review once every check passes.');
     elseif ($blockers) {
-        echo '<div class="rtib-box rtib-hold"><h2>' . ($live ? 'Live, but the check found something' : 'Not ready to approve') . '</h2><ul>';
+        echo '<div class="rtib-box rtib-hold"><h2>' . ($live ? ($job ? 'Live, but the check didn’t finish' : 'Live, but the check found something') : 'Not ready to approve') . '</h2><ul>';
         foreach ($blockers as $b) printf('<li>%s</li>', esc_html($b));
         echo '</ul>';
-        echo $job ? rtib_form('retry', $id, rtib_button('Try again', true)) : rtib_form('check', $id, rtib_button('Check it again'));
+        if ($job) echo rtib_form('retry', $id, rtib_button('Try again', true));
+        if (!$job || $job['kind'] === 'revise') echo rtib_form('check', $id, rtib_button($job ? 'Go back to the version before' : 'Check it again'));
         foreach ($job ? [] : rtib_failed_claims($id) as $i => $c) {
             printf('<div class="rtib-failed"><p>“%s”</p><p class="description">%s</p>%s</div>', esc_html($c['sentence']), esc_html($c['note']),
                 rtib_form('keep', $id, "<input type=\"hidden\" name=\"claim\" value=\"$i\">" . '<label>Keep it anyway, because<input type="text" name="note" class="widefat" required></label>' . rtib_button('Keep')));

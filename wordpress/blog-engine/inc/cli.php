@@ -25,12 +25,21 @@ WP_CLI::add_command('rti-blog', new class {
     /** Records that a job stopped. Reads the reason from standard input. */
     public function fail(array $args): void {
         $why = trim(file_get_contents('php://stdin'));
-        $args[0] === 'ideas' ? update_option('rtib_ideas_error', $why, false) : rtib_fail((int) $args[0], $why);
+        if ($args[0] === 'ideas') {
+            delete_option('rtib_ideas_wanted');
+            update_option('rtib_ideas_error', $why, false);
+        } else rtib_fail((int) $args[0], $why);
     }
 
-    /** Asks for new ideas, or starts an idea: wp rti-blog ask ideas | wp rti-blog ask <id> */
+    /** Asks for new ideas, starts an idea, or sends a draft back: wp rti-blog ask ideas | ask <id> | ask <id> "<what to change>" */
     public function ask(array $args): void {
-        $args[0] === 'ideas' ? update_option('rtib_ideas_wanted', 1, false) : rtib_start((int) $args[0], 'Research started');
+        try {
+            if ($args[0] === 'ideas') update_option('rtib_ideas_wanted', 1, false);
+            elseif (isset($args[1])) rtib_request_changes((int) $args[0], $args[1]);
+            else rtib_start((int) $args[0], 'Research started');
+        } catch (RuntimeException $e) {
+            WP_CLI::error($e->getMessage());
+        }
         WP_CLI::success('Queued.');
     }
 

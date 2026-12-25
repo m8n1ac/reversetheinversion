@@ -240,14 +240,16 @@ def renumber(post, opened):
     return post | {"body": swap(post["body"]), "weighed": [w | {"why": swap(w["why"])} for w in post["weighed"]]}, [opened[n] for n in order], order
 
 
-ABBREVIATION = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Gen|Col|Maj|Capt|Lt|Sgt|Adm|Cmdr|Sen|Rep|Gov|Pres|St|Jr|Sr|No|Nos|Vol|vs|pp|p|ch|cf|ca|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z])\.$")
+ABBREVIATION = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Gen|Col|Capt|Lt|Sgt|Adm|Cmdr|Sen|Rep|Gov|Pres|St|Rev|Hon|Brig|Maj|Fr|Jr|Sr|No|Nos|Vol|Sec|Secs|Fig|Figs|Pt|Pts|Sess|Cong|Doc|Ex|Exh|Art|Bros|al|vs|pp|p|ch|cf|ca|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z])\.$")
 
 
 def split_sentences(line):
     """Cuts a line after a sentence's own closing marks and citations. When in doubt it doesn't cut, and the two are judged as one."""
     out, start = [], 0
-    for m in re.finditer(r"[.!?][\"”’')\]]*(?:\s?\[\d+\])*\s+(?=[^a-z\s])", line):
-        if ABBREVIATION.search(line[start:m.start() + 1]):
+    for m in re.finditer(r"(?<!\.\.)[.!?][\"”’')\]]*(?:\s?\[\d+\])*\s+(?!\[\d+\])(?=[^a-z\s])", line):
+        so_far = line[start:m.end()]
+        inside_quotation = so_far.count('"') % 2 or so_far.count("“") > so_far.count("”")
+        if inside_quotation or ABBREVIATION.search(line[start:m.start() + 1]):
             continue
         out.append(line[start:m.end()].strip())
         start = m.end()
@@ -260,7 +262,8 @@ def split_post(title, excerpt, body, weighed):
     for line in body.split("\n"):
         text = re.sub(r"^(?:#{2,3}|>|[-*])\s+", "", line.strip())
         if text:
-            pieces += [("heading", text)] if line.startswith("#") else [("body", s) for s in split_sentences(text)]
+            whole = line.lstrip().startswith((">", "#"))  # a heading or a quotation is judged in one piece
+            pieces += [("heading" if line.startswith("#") else "body", s) for s in ([text] if whole else split_sentences(text))]
     pieces += [("weighed claim", f"Claim: {w['claim']} Standing given: {w['standing']}. Because: {w['why']}") for w in weighed]
     return [{"id": i, "part": part, "text": text, "cites": cites(text)} for i, (part, text) in enumerate(pieces, 1)]
 
@@ -293,7 +296,7 @@ def judge(piece, said, texts):
             which = ", ".join(f"source {n}" for n in missing) or "a source"
             verdict, note = "unsupported", f"The check found no matching passage in {which}, word for word."
     if verdict in ("supported", "no_claim"):
-        for q in quoted(piece["text"]):
+        for q in quoted(piece["text"].partition(" Because: ")[2] if piece["part"] == "weighed claim" else piece["text"]):
             if not any(plain(q) in texts.get(n, "") for n in piece["cites"] or texts):
                 return "unsupported", f"The quotation “{q[:80]}” isn't in the cited source, word for word."
     return verdict, note

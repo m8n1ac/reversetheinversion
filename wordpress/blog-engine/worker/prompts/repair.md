@@ -7,6 +7,6 @@ For each failed sentence, open the source and do the first of these that is hone
 3. Soften it: attribute it, or say in the sentence that it is disputed, unproven or false.
 4. Take it out, and mend the text around it.
 
-An `uncited` sentence needs a citation, or has to go. The title, the summary, headings and the claims in `weighed` carry no citations: reword those so that the sources back them. In a `weighed` item that failed, correct the standing or the reason. When a citation is one of several and doesn't back its sentence, remove that citation. Never argue with the checker by leaving a sentence as it was, unless you add the source that proves it.
+An `uncited` sentence needs a citation, or has to go. The title, the summary, headings and the claims in `weighed` carry no citations: reword those so that the sources back them. Each `why` in `weighed` does carry citations. In a `weighed` item that failed, correct the standing or the reason. When a citation is one of several and doesn't back its sentence, remove that citation. Never argue with the checker by leaving a sentence as it was, unless you add the source that proves it.
 
 Change nothing else. Return the whole post in the same form: `title`, `excerpt`, `body`, `weighed`. The rules it was written under still hold: 1,300 to 1,900 words, a citation in square brackets in every sentence that states a fact, a section with "disputed" in its heading, no dashes as punctuation, and every {{keep:N}} line left in place.
