@@ -175,10 +175,8 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   30% { transform: perspective(var(--depth, 900px)) rotateX(180deg); opacity: 1; }
   100% { transform: perspective(var(--depth, 900px)) rotateX(0); opacity: 1; }
 }
-/* The two linked sites as panels in their own colours: Firmament, the big one, under the hero, Covenant after the archive.
-   Firmament stays night blue in both themes. */
+/* The Covenant site's panel at the end of the home page, in its own colours. */
 @font-face { font-family: 'Cormorant Garamond'; src: url(cormorant-garamond-500.woff2) format('woff2'); font-weight: 500; font-display: swap; }
-.sites:has(.firmament) { padding-bottom: 4rem; }
 .site-panel { display: grid; align-items: center; gap: 1.75rem; padding: clamp(1.5rem, 4vw, 3.5rem); border: 2px solid var(--edge); color: var(--ink); background: var(--ground); transition: box-shadow .25s, border-color .25s; }
 .site-panel:hover { color: var(--ink); box-shadow: 0 0 0 2px var(--edge); }
 .site-panel h2 { font: 500 1rem/1 'Cormorant Garamond', var(--serif); color: var(--title); }
@@ -187,15 +185,12 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .site-enter { display: inline-flex; align-items: center; justify-content: center; gap: .75em; min-height: 3.5rem; padding: .75rem 1.5rem; font-family: var(--mono); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; text-align: center; background: var(--button); color: var(--on-button); }
 .site-enter span { transition: translate .25s; }
 .site-panel:hover .site-enter span { translate: .3em; }
-.firmament { --edge: #d8b05a; --title: #e0b85f; --ink: #d9dce6; --button: #d8b05a; --on-button: #070b16; --ground: radial-gradient(ellipse 90% 80% at 70% 0, #24305c, #0d1430 60%, #080c1c); }
-.firmament h2 { font-size: clamp(3rem, 14.5vw, 5.75rem); margin-block: .75rem 1.25rem; }
-.firmament .site-enter { margin-top: 1.75rem; font-size: 1.0625rem; }
 .covenant { --edge: #a8492c; --title: #e9dfc6; --ink: #cfc8b8; --button: #8f3a1f; --on-button: #fbf6ea; --ground: #17110e; }
 [data-theme='light'] .covenant { --edge: #8f3a1f; --title: #1f1b14; --ink: #4a4436; --ground: #fbf6e8; }
 .covenant h2 { font-size: clamp(2rem, 8vw, 3rem); margin-block: .5rem .75rem; }
 .covenant { padding-block: clamp(1.5rem, 3vw, 2.25rem); }
-@media (max-width: 767.98px) { .firmament .site-art { order: -1; width: 100%; max-width: 30rem; margin-inline: auto; } .site-panel .site-enter { width: 100%; padding-inline: .5rem; font-size: clamp(.8125rem, 4vw, 1rem); letter-spacing: .04em; } }
-@media (min-width: 768px) { .covenant { grid-template-columns: 1fr auto; } .firmament { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 4vw, 3rem); } .firmament h2 { font-size: clamp(4rem, 6.6vw, 5.4rem); } }
+@media (max-width: 767.98px) { .site-panel .site-enter { width: 100%; padding-inline: .5rem; font-size: clamp(.8125rem, 4vw, 1rem); letter-spacing: .04em; } }
+@media (min-width: 768px) { .covenant { grid-template-columns: 1fr auto; } }
 .band { padding-block: 4.5rem; position: relative; }
 .band::before { content: ''; position: absolute; inset: 0 var(--gutter) auto; border-top: 1px solid var(--border); }
 .band .band-title { margin-bottom: 2.5rem; }
