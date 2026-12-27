@@ -1,0 +1,394 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In August 1953 Iran's prime minister, Mohammad Mosaddeq, was overthrown in a coup that American and British intelligence had planned."
+  },
+  {
+   "id": "c4",
+   "text": "In March 1951 Iran's parliament, the Majlis, \"unanimously approved\" nationalization of the oil industry"
+  },
+  {
+   "id": "c5",
+   "text": "The American ambassador, Henry Grady, had reported that \"the likelihood of the Majlis demanding nationalization of the Anglo-Iranian Oil Company (AIOC) was high\""
+  },
+  {
+   "id": "c6",
+   "text": "Mosaddeq became prime minister in April 1951"
+  },
+  {
+   "id": "c8",
+   "text": "In August 1951 the CIA approved TPBEDAMN, a propaganda and political-action program"
+  },
+  {
+   "id": "c10",
+   "text": "A CIA chronology initialed by Director Allen Dulles dates the authorization to July 11, 1953"
+  },
+  {
+   "id": "c12",
+   "text": "Nationalization took control of Iran's oil from a British company."
+  },
+  {
+   "id": "c13",
+   "text": "it joined the United States in planning a change of government"
+  },
+  {
+   "id": "c14",
+   "text": "The CIA's own later history presented the motive as strategic, the risk of leaving Iran \"open to Soviet aggression\""
+  },
+  {
+   "id": "c15",
+   "text": "on August 5, 1954, the new government announced an agreement under which Iran's oil would be sold to an international consortium for 25 years"
+  },
+  {
+   "id": "c16",
+   "text": "In March 1954 Wilber finished a classified history, \"Overthrow of Premier Mossadeq of Iran, November 1952-August 1953\""
+  },
+  {
+   "id": "c17",
+   "text": "It became public only when James Risen of The New York Times reported it in 2000"
+  },
+  {
+   "id": "c18",
+   "text": "General Fazlollah Zahedi and his colleagues received \"at least $50,000\" before the coup"
+  },
+  {
+   "id": "c21",
+   "text": "Congress responded with a law requiring that the series be \"a thorough, accurate, and reliable documentary record\""
+  },
+  {
+   "id": "c23",
+   "text": "it was released in June 2017"
+  },
+  {
+   "id": "c25",
+   "text": "On August 19, 2013, the coup's sixtieth anniversary, the Archive published The Battle for Iran, an internal CIA history from the mid-1970s"
+  },
+  {
+   "id": "c26",
+   "text": "Its text states that the coup \"was carried out under CIA direction\" and \"as an act of U.S. foreign policy\""
+  }
+ ],
+ "items": [
+  {
+   "id": "29-01",
+   "claim_id": "c1",
+   "place_after": "In August 1953 Iran's prime minister, Mohammad Mosaddeq, was overthrown",
+   "type": "video",
+   "title": "Tehran after the coup, Italian newsreel",
+   "caption": "An Italian newsreel dated August 28, 1953 shows soldiers and tanks in Tehran, Mosaddeq's destroyed house, and General Zahedi with his aides. Narration in Italian. It shows the coup's aftermath, not who planned it.",
+   "creator": "Istituto Luce (La Settimana Incom no. 984)",
+   "date": "August 28, 1953",
+   "source_url": "https://www.youtube.com/watch?v=N9gxbheVdH8",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/N9gxbheVdH8",
+   "delivery": "embed",
+   "credit_line": "La Settimana Incom no. 984, August 28, 1953. Archivio Luce Cinecittà.",
+   "alt": "Black and white newsreel of tanks and soldiers in Tehran in August 1953"
+  },
+  {
+   "id": "29-02",
+   "claim_id": "c1",
+   "place_after": "In August 1953 Iran's prime minister, Mohammad Mosaddeq, was overthrown",
+   "type": "image",
+   "title": "Tanks in Ferdowsi Square, August 19, 1953",
+   "caption": "Tanks in Ferdowsi Square, Tehran, on August 19, 1953, the day Mosaddeq was overthrown.",
+   "creator": "Stephen Langlie",
+   "date": "August 19, 1953",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1953_Iranian_coup_d%27%C3%A9tat_by_Stephen_Langlie_(1).png",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Stephen Langlie, August 19, 1953. Middle East Centre Archive, St Antony's College, Oxford, GB165-0351-2.1.19.",
+   "alt": "Tanks in a Tehran square in August 1953"
+  },
+  {
+   "id": "29-03",
+   "claim_id": "c1",
+   "place_after": "In August 1953 Iran's prime minister, Mohammad Mosaddeq, was overthrown",
+   "type": "video",
+   "title": "President Obama in Cairo, June 4, 2009",
+   "caption": "In this 2009 speech at Cairo University, President Barack Obama said the United States \"played a role in the overthrow of a democratically elected Iranian government.\"",
+   "creator": "The White House",
+   "date": "June 4, 2009",
+   "source_url": "https://www.youtube.com/watch?v=NaxZPiiKyMw",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/NaxZPiiKyMw",
+   "delivery": "embed",
+   "credit_line": "The White House, June 4, 2009.",
+   "alt": "President Barack Obama speaking at Cairo University"
+  },
+  {
+   "id": "29-04",
+   "claim_id": "c25",
+   "place_after": "On August 19, 2013, the coup's sixtieth anniversary, the Archive",
+   "type": "document",
+   "title": "CIA Confirms Role in 1953 Iran Coup",
+   "caption": "The National Security Archive's 2013 posting of CIA and British records. It presents what is \"believed to be\" the CIA's first formal acknowledgement of its role, names Donald Wilber and Norman Darbyshire as planners, and reports British efforts to remove \"very embarrassing\" information.",
+   "creator": "National Security Archive",
+   "date": "August 19, 2013",
+   "source_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Security Archive, Electronic Briefing Book 435.",
+   "alt": "National Security Archive web page on the 1953 Iran coup"
+  },
+  {
+   "id": "29-05",
+   "claim_id": "c4",
+   "place_after": "In March 1951 Iran's parliament, the Majlis",
+   "type": "document",
+   "title": "Acheson to the embassy in Tehran, March 17, 1951",
+   "caption": "A State Department telegram of March 17, 1951. The editors' note records that the Majlis \"unanimously approved\" the oil commission's nationalization resolution.",
+   "creator": "US Department of State",
+   "date": "March 17, 1951",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1952-54v10/d9",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, 1952-1954, Volume X, Document 9.",
+   "alt": "State Department web page with a 1951 telegram on Iranian oil"
+  },
+  {
+   "id": "29-06",
+   "claim_id": "c5",
+   "place_after": "In March 1951 Iran's parliament, the Majlis",
+   "type": "image",
+   "title": "Mosaddeq and Henry F. Grady",
+   "caption": "Henry F. Grady greets Prime Minister Mosaddeq at the National Press Club in Washington during the prime minister's 1951 visit. Grady had been the American ambassador in Tehran.",
+   "creator": "US Department of State",
+   "date": "circa 1951",
+   "source_url": "https://www.trumanlibrary.gov/photograph-records/66-8020",
+   "file_url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/66/66-8020.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Department of State, circa 1951. Harry S. Truman Library & Museum, 66-8020. Public domain.",
+   "alt": "Henry Grady greeting Mohammad Mosaddeq in Washington"
+  },
+  {
+   "id": "29-07",
+   "claim_id": "c5",
+   "place_after": "In March 1951 Iran's parliament, the Majlis",
+   "type": "document",
+   "title": "Grady's warning, March 8, 1951",
+   "caption": "The State Department's editors summarize Ambassador Grady's telegram of March 8, 1951, which predicted a high likelihood that the Majlis would demand nationalization.",
+   "creator": "US Department of State",
+   "date": "March 8, 1951 telegram; published 2017",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1951-54Iran/d2",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, Iran, 1951-1954, Document 2.",
+   "alt": "State Department web page with an editorial note on Iran in 1951"
+  },
+  {
+   "id": "29-08",
+   "claim_id": "c6",
+   "place_after": "In March 1951 Iran's parliament, the Majlis",
+   "type": "image",
+   "title": "Mosaddeq at the UN Security Council, 1951",
+   "caption": "Prime Minister Mosaddeq addresses the United Nations Security Council in New York, about October 1951.",
+   "creator": "US Department of State",
+   "date": "circa October 1951",
+   "source_url": "https://www.trumanlibrary.gov/photograph-records/66-7999",
+   "file_url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/66/66-7999.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Department of State, circa October 1951. Harry S. Truman Library & Museum, 66-7999. Public domain.",
+   "alt": "Mohammad Mosaddeq speaking at the United Nations Security Council"
+  },
+  {
+   "id": "29-09",
+   "claim_id": "c8",
+   "place_after": "Covert pressure came before the coup.",
+   "type": "document",
+   "title": "The CIA's TPBEDAMN operation",
+   "caption": "Historian Mark Gasiorowski describes newly released records on TPBEDAMN, an anti-communist propaganda and political action operation whose proposal was approved in August 1951.",
+   "creator": "Mark Gasiorowski",
+   "date": "2017",
+   "source_url": "https://www.wilsoncenter.org/blog-post/the-cias-tpbedamn-and-stay-behind-operations-iran",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Mark Gasiorowski, Wilson Center.",
+   "alt": "Wilson Center article on CIA operations in Iran"
+  },
+  {
+   "id": "29-10",
+   "claim_id": "c10",
+   "place_after": "The record of who authorized it is incomplete.",
+   "type": "document",
+   "title": "Who authorized TPAJAX?",
+   "caption": "The State Department's editors describe a CIA chronology, initialed by Allen Dulles, that dates authorization to July 11, 1953. They state: \"No written authorization from the President has been found.\"",
+   "creator": "US Department of State",
+   "date": "Published 2017",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1951-54Iran/d225",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, Iran, 1951-1954, Document 225.",
+   "alt": "State Department web page with an editorial note on Operation TPAJAX"
+  },
+  {
+   "id": "29-11",
+   "claim_id": "c12",
+   "place_after": "Nationalization took control of Iran's oil from a British company.",
+   "type": "video",
+   "title": "Oil Men Return From Abadan (1951)",
+   "caption": "Unused 1951 British Pathé footage. Workers from the British-owned Anglo-Iranian Oil Company's Abadan site are interviewed at London Airport after the takeover. Several doubt that Iranians can run the refinery without British engineers.",
+   "creator": "British Pathé",
+   "date": "1951",
+   "source_url": "https://www.youtube.com/watch?v=6iisvxI8eco",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/6iisvxI8eco",
+   "delivery": "embed",
+   "credit_line": "British Pathé, 1951.",
+   "alt": "Black and white 1951 film of oil workers interviewed at London Airport"
+  },
+  {
+   "id": "29-12",
+   "claim_id": "c13",
+   "place_after": "Nationalization took control of Iran's oil from a British company.",
+   "type": "document",
+   "title": "British Proposal to Organize a Coup d'etat in Iran",
+   "caption": "A State Department memorandum of December 3, 1952, titled \"British Proposal to Organize a Coup d'etat in Iran.\" It records a meeting where British diplomats raised the idea with skeptical American officials.",
+   "creator": "US Department of State",
+   "date": "December 3, 1952",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Memorandum_of_Conversation_for_%22British_Proposal_to_Organize_a_Coup_d%27etat_in_Iran%22.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Memorandum_of_Conversation_for_%22British_Proposal_to_Organize_a_Coup_d%27etat_in_Iran%22.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Department of State, December 3, 1952. National Archives, RG 59, via National Security Archive. Public domain.",
+   "alt": "Typed 1952 State Department memorandum on a British proposal for a coup in Iran"
+  },
+  {
+   "id": "29-13",
+   "claim_id": "c14",
+   "place_after": "Nationalization took control of Iran's oil from a British company.",
+   "type": "document",
+   "title": "The Battle for Iran, covert action section",
+   "caption": "The covert action section of the CIA's internal history explains the American motive as the risk of leaving Iran \"open to Soviet aggression.\"",
+   "creator": "CIA History Staff",
+   "date": "Undated, circa mid-1970s; released 2014",
+   "source_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB476/docs/Doc%201%20(b)%20-%20Battle%20for%20Iran%20-%202014%20release%20-%20pages%2026-80.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "CIA, The Battle for Iran, circa mid-1970s, 2014 release. National Security Archive.",
+   "alt": "Scanned pages of a declassified CIA history"
+  },
+  {
+   "id": "29-14",
+   "claim_id": "c15",
+   "place_after": "Nationalization took control of Iran's oil from a British company.",
+   "type": "document",
+   "title": "The oil consortium agreement, August 5, 1954",
+   "caption": "The joint statement issued in Tehran on August 5, 1954. Iran's national oil company would sell oil to an international consortium for 25 years, with possible extensions.",
+   "creator": "US Department of State",
+   "date": "August 5, 1954",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1951-54IranEd2/d373",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, Iran, 1951-1954, Second Edition, Document 373.",
+   "alt": "State Department web page on the 1954 Iranian oil agreement"
+  },
+  {
+   "id": "29-15",
+   "claim_id": "c16",
+   "place_after": "In March 1954 Wilber finished a classified history",
+   "type": "document",
+   "title": "Cover of the Wilber history",
+   "caption": "The title page of the CIA's internal history, \"Overthrow of Premier Mossadeq of Iran,\" written by Dr. Donald N. Wilber in March 1954.",
+   "creator": "Donald N. Wilber, CIA",
+   "date": "March 1954",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clandestine_Services_History,_Overthrow_of_Premier_Mossadeq_of_Iran_-_Cover_Sheet.pdf?page=1",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Clandestine_Services_History%2C_Overthrow_of_Premier_Mossadeq_of_Iran_-_Cover_Sheet.pdf/page1-960px-Clandestine_Services_History%2C_Overthrow_of_Premier_Mossadeq_of_Iran_-_Cover_Sheet.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Donald N. Wilber, CIA, March 1954. Via Wikimedia Commons. Public domain.",
+   "alt": "Typed title page of a CIA history of the overthrow of Premier Mossadeq"
+  },
+  {
+   "id": "29-16",
+   "claim_id": "c17",
+   "place_after": "In March 1954 Wilber finished a classified history",
+   "type": "document",
+   "title": "The CIA refuses to release the history, 1999",
+   "caption": "In this 1999 court declaration, the CIA said only one line of a 200-page history of the coup could be released: \"Headquarters spent a day featured by depression and despair.\"",
+   "creator": "Central Intelligence Agency (declaration of William H. McNair)",
+   "date": "August 13, 1999",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CIA%27s_argument_for_not_declassifying_Wilber_document_in_August_1999,_releasing_only_one_sentence.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/CIA%27s_argument_for_not_declassifying_Wilber_document_in_August_1999%2C_releasing_only_one_sentence.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "CIA declaration, August 1999. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed court declaration page in which the CIA withholds a 200-page history"
+  },
+  {
+   "id": "29-17",
+   "claim_id": "c18",
+   "place_after": "In March 1954 Wilber finished a classified history",
+   "type": "document",
+   "title": "The Secret CIA History of the Iran Coup",
+   "caption": "The Wilber history with historian Mark Gasiorowski's comments. He cites \"at least $50,000\" given to Zahedi and his colleagues, and says the CIA's agents bombed a cleric's home, probably meaning Iranians working in a CIA network.",
+   "creator": "National Security Archive; Mark Gasiorowski",
+   "date": "November 29, 2000",
+   "source_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB28/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Security Archive, Electronic Briefing Book 28.",
+   "alt": "National Security Archive web page on the CIA history of the Iran coup"
+  },
+  {
+   "id": "29-18",
+   "claim_id": "c21",
+   "place_after": "The 1989 official volume left out the coup entirely.",
+   "type": "document",
+   "title": "Preface to the 2017 Iran volume",
+   "caption": "The State Department's own preface says the 1989 volume did not document the CIA's role, quotes the 1991 law requiring a \"thorough, accurate, and reliable\" record, and dates the declassification review from 2004 to 2014.",
+   "creator": "US Department of State",
+   "date": "2017",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1951-54Iran/preface",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, Iran, 1951-1954, Preface.",
+   "alt": "State Department web page with the preface to its Iran volume"
+  },
+  {
+   "id": "29-19",
+   "claim_id": "c23",
+   "place_after": "The 1989 official volume left out the coup entirely.",
+   "type": "document",
+   "title": "State Department finally releases its updated history",
+   "caption": "The National Security Archive's June 2017 posting on the new volume. It says the 1989 edition \"made not a single reference\" to American and British actions, and quotes Malcolm Byrne calling the delay \"mind-boggling.\"",
+   "creator": "National Security Archive",
+   "date": "June 15, 2017",
+   "source_url": "https://nsarchive.gwu.edu/briefing-book/iran/2017-06-15/iran-1953-state-department-finally-releases-updated-official-history",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Security Archive, June 15, 2017.",
+   "alt": "National Security Archive web page on the 2017 State Department volume"
+  },
+  {
+   "id": "29-20",
+   "claim_id": "c26",
+   "place_after": "On August 19, 2013, the coup's sixtieth anniversary, the Archive",
+   "type": "document",
+   "title": "\"Carried out under CIA direction\"",
+   "caption": "Page 26 of the CIA's internal history, from the 2014 release. It says the coup \"was carried out under CIA direction as an act of U.S. foreign policy, conceived and approved at the highest levels of government.\"",
+   "creator": "CIA History Staff",
+   "date": "Undated, circa mid-1970s; released 2014",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Battle_for_Iran_-_2014_release_-_pages_26-80.pdf?page=1",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Battle_for_Iran_-_2014_release_-_pages_26-80.pdf/page1-960px-The_Battle_for_Iran_-_2014_release_-_pages_26-80.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "CIA, The Battle for Iran, circa mid-1970s, page 26. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed CIA page marked Secret, headed Covert Action, the Genesis of TPAJAX"
+  }
+ ]
+}

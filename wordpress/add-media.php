@@ -41,8 +41,11 @@ function rti_media_file(array $item, int $post_id): int {
     if ($known) return $known[0];
     $tmp = download_url($item['file_url'], 120);
     if (is_wp_error($tmp)) WP_CLI::error("{$item['id']}: " . $tmp->get_error_message());
+    $whole = fn($limit) => $item['type'] === 'document' ? false : $limit; // a tall page shrunk to WordPress's limit can't be read
+    add_filter('big_image_size_threshold', $whole);
     $name = sanitize_file_name(urldecode(basename(wp_parse_url($item['file_url'], PHP_URL_PATH))));
     $id = media_handle_sideload(['name' => $name, 'tmp_name' => $tmp], $post_id, $item['title']);
+    remove_filter('big_image_size_threshold', $whole);
     if (is_wp_error($id)) WP_CLI::error("{$item['id']}: " . $id->get_error_message());
     update_post_meta($id, '_rti_media_file', wp_slash($item['file_url']));
     update_post_meta($id, '_wp_attachment_image_alt', wp_slash($item['alt']));
@@ -139,7 +142,7 @@ foreach ($slugs as $slug) {
             'kind' => $item['type'], 'side' => $side, 'embed' => $item['delivery'] === 'embed' ? $item['embed_url'] : '',
             'title' => $item['title'], 'caption' => $item['caption'], 'creator' => $item['creator'],
             'date' => $item['date'] === 'Not stated' ? '' : $item['date'], 'credit' => $item['credit_line'],
-            'source' => $item['source_url'], 'alt' => $item['alt'], 'claim' => $claim, 'ref' => $item['id'],
+            'source' => $item['source_url'], 'alt' => $item['alt'], 'claim' => $claim, 'ref' => $item['id'], 'preview' => $item['preview'] ?? '',
         ]),
     ];
     [$beside, $more] = rti_arrange($blocks, $places);

@@ -1,0 +1,283 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "From 1932 to 1972 the United States Public Health Service observed hundreds of Black men in Macon County, Alabama, to record the course of syphilis left untreated"
+  },
+  {
+   "id": "c2",
+   "text": "enrolling \"600 Black men – 399 with syphilis, 201 who did not have the disease\""
+  },
+  {
+   "id": "c3",
+   "text": "Researchers told the men they were being treated for \"bad blood\""
+  },
+  {
+   "id": "c5",
+   "text": "The CDC states that \"researchers did not collect informed consent from participants\""
+  },
+  {
+   "id": "c7",
+   "text": "\"Penicillin therapy should have been made available to the participants in this study not later than 1953\" and judged the study \"ethically unjustified in 1932\""
+  },
+  {
+   "id": "c8",
+   "text": "According to the Associated Press, by the time the study was exposed at least seven men had died directly of syphilis and another 154 of heart disease"
+  },
+  {
+   "id": "c12",
+   "text": "The study went on until an AP story by Jean Heller ran on July 25, 1972"
+  },
+  {
+   "id": "c13",
+   "text": "An advisory panel called it \"ethically unjustified\" and advised stopping it in October 1972"
+  },
+  {
+   "id": "c14",
+   "text": "In 1973 Senator Edward Kennedy's health subcommittee held hearings on human experimentation"
+  },
+  {
+   "id": "c15",
+   "text": "\"most often by the poor, the minority groups and the institutionalized\""
+  },
+  {
+   "id": "c16",
+   "text": "Pollard said that after 25 years in the study he had received $25 and a certificate"
+  },
+  {
+   "id": "c18",
+   "text": "the National Research Act of July 12, 1974 created the national commission on human subjects"
+  },
+  {
+   "id": "c19",
+   "text": "On May 16, 1997, with five survivors present, President Clinton said: \"The United States Government did something that was wrong, deeply, profoundly, morally wrong\""
+  }
+ ],
+ "items": [
+  {
+   "id": "24-01",
+   "claim_id": "c1",
+   "place_after": "From 1932 to 1972 the United States Public Health Service observed",
+   "type": "document",
+   "title": "1969 count of the men in the study",
+   "caption": "A Public Health Service table dated February 4, 1969 counts 625 men in the study: 443 classed as syphilitic and 182 as controls. By then 373 were known to be dead. Its totals differ from the 600 men the CDC gives for the start of the study.",
+   "creator": "US Public Health Service (Dr. B. C. Brown)",
+   "date": "February 4, 1969",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tuskegee-syphilis-experiment_table-subjects.gif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tuskegee-syphilis-experiment_table-subjects.gif",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Public Health Service, February 4, 1969. National Archives, NAID 281642. Public domain.",
+   "alt": "Typed table of case numbers from the Tuskegee study"
+  },
+  {
+   "id": "24-02",
+   "claim_id": "c3",
+   "place_after": "In 1932 the Public Health Service, working with the Tuskegee Institute,",
+   "type": "document",
+   "title": "Letter calling the men to a special examination",
+   "caption": "An undated form letter, filed with a letter of April 21, 1933, speaks of treatment for \"bad blood\" and tells the men this is their \"last chance\" for a second examination and \"special free treatment.\" It also promises meals and a bed if they stay overnight.",
+   "creator": "Macon County Health Department",
+   "date": "Undated, attached to a letter of April 21, 1933",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tuskegeeletter.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Tuskegeeletter.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Macon County Health Department, circa 1933. Records of the US Public Health Service, Record Group 90. Public domain.",
+   "alt": "Typed form letter to study participants headed Macon County Health Department"
+  },
+  {
+   "id": "24-03",
+   "claim_id": "c2",
+   "place_after": "In 1932 the Public Health Service, working with the Tuskegee Institute,",
+   "type": "document",
+   "title": "CDC timeline of the study",
+   "caption": "The CDC's own timeline gives the 600 men enrolled in 1932, what they were offered, penicillin's arrival by 1943, the panel's advice in October 1972, the $10 million settlement and the death of the last participant in January 2004.",
+   "creator": "Centers for Disease Control and Prevention",
+   "date": "Not stated",
+   "source_url": "https://cdc.gov/tuskegee/about/timeline.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Centers for Disease Control and Prevention.",
+   "alt": "CDC web page with a timeline of the Tuskegee study"
+  },
+  {
+   "id": "24-04",
+   "claim_id": "c5",
+   "place_after": "In 1932 the Public Health Service, working with the Tuskegee Institute,",
+   "type": "document",
+   "title": "CDC account of the study",
+   "caption": "The CDC states that researchers did not collect informed consent, and that some women contracted syphilis from men in the study's syphilitic group as a result of the lack of treatment.",
+   "creator": "Centers for Disease Control and Prevention",
+   "date": "Not stated",
+   "source_url": "https://www.cdc.gov/tuskegee/about/index.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Centers for Disease Control and Prevention.",
+   "alt": "CDC web page describing the Tuskegee study"
+  },
+  {
+   "id": "24-05",
+   "claim_id": "c7",
+   "place_after": "By 1943 \"penicillin was the treatment of choice for syphilis,\" yet",
+   "type": "document",
+   "title": "Final report of the advisory panel",
+   "caption": "The government's advisory panel concluded that the study was \"ethically unjustified in 1932\" and that penicillin should have been made available to the men \"not later than 1953.\" Both findings are in its Report on Charge I.",
+   "creator": "Tuskegee Syphilis Study Ad Hoc Advisory Panel",
+   "date": "April 24, 1973",
+   "source_url": "https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/report1.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Tuskegee Syphilis Study Ad Hoc Advisory Panel, 1973. Copy held by LSU Law Center.",
+   "alt": "Report of the federal panel that reviewed the Tuskegee study"
+  },
+  {
+   "id": "24-06",
+   "claim_id": "c8",
+   "place_after": "The men and their families bore the cost. According to",
+   "type": "document",
+   "title": "How the AP broke the story",
+   "caption": "The Associated Press's 2022 account of its own 1972 story reports at least seven deaths directly from syphilis and 154 from heart disease. It also tells how Peter Buxtun learned of the study in 1966, objected twice and was told to tend to his own work.",
+   "creator": "Allen G. Breed, Associated Press",
+   "date": "July 25, 2022",
+   "source_url": "https://www.nbcwashington.com/news/national-international/50-years-ago-the-tuskegee-syphilis-study-was-exposed-how-a-reporter-broke-the-story/3115420/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Allen G. Breed, Associated Press, July 25, 2022, via NBC Washington.",
+   "alt": "News article on the reporter who exposed the Tuskegee study"
+  },
+  {
+   "id": "24-08",
+   "claim_id": "c12",
+   "place_after": "The government already knew. In 1966 Peter Buxtun, a Public Health",
+   "type": "video",
+   "title": "Associated Press: fifty years later",
+   "caption": "An Associated Press video titled \"Fifty years later, syphilis study still haunts America.\" The AP's own story by Jean Heller exposed the study on July 25, 1972.",
+   "creator": "Associated Press",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=O6omG9BKk-s",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/O6omG9BKk-s",
+   "delivery": "embed",
+   "credit_line": "Associated Press, YouTube.",
+   "alt": "Associated Press video about the Tuskegee syphilis study fifty years later"
+  },
+  {
+   "id": "24-09",
+   "claim_id": "c13",
+   "place_after": "The government already knew. In 1966 Peter Buxtun, a Public Health",
+   "type": "document",
+   "title": "The memo ending the study",
+   "caption": "On November 16, 1972, Assistant Secretary for Health Merlin K. DuVal told the Center for Disease Control that the study \"must be terminated,\" as the advisory panel had recommended. The order came almost four months after the AP story.",
+   "creator": "Merlin K. DuVal, Assistant Secretary for Health",
+   "date": "November 16, 1972",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tuskegee-syphilis-study_termination-memo.gif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tuskegee-syphilis-study_termination-memo.gif",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Assistant Secretary for Health, November 16, 1972. National Archives, NAID 650716. Public domain.",
+   "alt": "Typed 1972 memorandum ordering the end of the Tuskegee study"
+  },
+  {
+   "id": "24-10",
+   "claim_id": "c16",
+   "place_after": "In 1973 Senator Edward Kennedy's health subcommittee held hearings on human",
+   "type": "document",
+   "title": "Certificate for 25 years in the study",
+   "caption": "A 1958 example of the certificate the Public Health Service gave to participants. It thanks the man for \"25 years of active participation in the Tuskegee medical research study.\" It does not mention syphilis.",
+   "creator": "US Public Health Service",
+   "date": "1958",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tuskegee-syphilis-experiment_thank-you-letter.gif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Tuskegee-syphilis-experiment_thank-you-letter.gif",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Public Health Service, 1958. National Archives, NAID 649413. Public domain.",
+   "alt": "Public Health Service certificate thanking a participant for 25 years in the study"
+  },
+  {
+   "id": "24-11",
+   "claim_id": "c14",
+   "place_after": "In 1973 Senator Edward Kennedy's health subcommittee held hearings on human",
+   "type": "document",
+   "title": "Newspaper report of the survivors' testimony",
+   "caption": "The Evening Star and Daily News of March 9, 1973 reports the testimony of survivors Charlie Pollard and Lester Scott. They had been told they had \"bad blood.\" Pollard said he was given $25 and a certificate after 25 years in the study.",
+   "creator": "Judith Randal, Star-News",
+   "date": "March 9, 1973",
+   "source_url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-2934097RX222-leaf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Judith Randal, The Evening Star and Daily News, March 9, 1973. National Library of Medicine.",
+   "alt": "Text of a 1973 newspaper article on the Tuskegee survivors' testimony"
+  },
+  {
+   "id": "24-12",
+   "claim_id": "c15",
+   "place_after": "In 1973 Senator Edward Kennedy's health subcommittee held hearings on human",
+   "type": "document",
+   "title": "Senator Kennedy's opening statement",
+   "caption": "In his opening statement of March 7, 1973, at a session on medical experimentation on prisoners, Senator Edward Kennedy said the risks were borne \"most often by the poor, the minority groups and the institutionalized.\"",
+   "creator": "Senator Edward M. Kennedy",
+   "date": "March 7, 1973",
+   "source_url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-2934097RX337-leaf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senator Edward M. Kennedy, March 7, 1973. National Library of Medicine.",
+   "alt": "Text of Senator Kennedy's 1973 opening statement"
+  },
+  {
+   "id": "24-13",
+   "claim_id": "c18",
+   "place_after": "A class-action suit ended in",
+   "type": "document",
+   "title": "The Belmont Report",
+   "caption": "The Belmont Report records that the National Research Act, signed on July 12, 1974, created the commission that wrote it. It cites the Tuskegee study as an example of injustice in research.",
+   "creator": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research",
+   "date": "April 18, 1979",
+   "source_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Commission for the Protection of Human Subjects. US Department of Health and Human Services.",
+   "alt": "Web page with the text of the Belmont Report"
+  },
+  {
+   "id": "24-14",
+   "claim_id": "c19",
+   "place_after": "A class-action suit ended in",
+   "type": "video",
+   "title": "The presidential apology",
+   "caption": "Tuskegee University's video of the presidential apology for the study. President Clinton gave it on May 16, 1997.",
+   "creator": "Tuskegee University",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=l1A-YP24QwA",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/l1A-YP24QwA",
+   "delivery": "embed",
+   "credit_line": "Tuskegee University, YouTube.",
+   "alt": "Video of President Clinton's apology for the Tuskegee study",
+   "preview": "plain"
+  },
+  {
+   "id": "24-15",
+   "claim_id": "c19",
+   "place_after": "A class-action suit ended in",
+   "type": "document",
+   "title": "Official text of the apology",
+   "caption": "The official text of President Clinton's remarks. He calls the study \"so clearly racist,\" says the government did something \"deeply, profoundly, morally wrong,\" and names five survivors present, out of eight then living.",
+   "creator": "President William J. Clinton",
+   "date": "May 16, 1997",
+   "source_url": "https://www.govinfo.gov/content/pkg/PPP-1997-book1/html/PPP-1997-book1-doc-pg607.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Public Papers of the Presidents, 1997, Book I. US Government Publishing Office.",
+   "alt": "Official transcript of President Clinton's 1997 apology"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In July 1990 Judge Felice Casson, investigating a 1972 massacre, asked Prime Minister Giulio Andreotti for access to the intelligence archives and was granted it"
+  },
+  {
+   "id": "c3",
+   "text": "on October 24 Andreotti addressed the Chamber of Deputies"
+  },
+  {
+   "id": "c4",
+   "text": "Gladio had been formally created on November 26, 1956, by an agreement between the military intelligence service SIFAR and the CIA"
+  },
+  {
+   "id": "c5",
+   "text": "Admiral Fulvio Martini put its strength at 622 members and 139 arms and explosives caches; when the caches were gathered up in 1972, ten were found empty"
+  },
+  {
+   "id": "c6",
+   "text": "The figure of 622 was disputed inside the parliamentary commission itself, where one member noted that another document gave 640"
+  },
+  {
+   "id": "c7",
+   "text": "On November 22, 1990, the European Parliament adopted its Resolution on the Gladio affair"
+  },
+  {
+   "id": "c8",
+   "text": "It protested against United States military personnel at SHAPE and in NATO who, it said, had encouraged such structures, and called on governments to dismantle all clandestine military and paramilitary networks"
+  },
+  {
+   "id": "c11",
+   "text": "In November 1990 a Swiss parliamentary commission of inquiry confirmed the existence of a secret cadre organisation, P-26"
+  },
+  {
+   "id": "c12",
+   "text": "which cost about 54.3 million francs between 1979 and 1990"
+  },
+  {
+   "id": "c13",
+   "text": "numbered about 400 men and women, and trained notably in Britain"
+  },
+  {
+   "id": "c14",
+   "text": "A report by the magistrate Cornu, written in 1991 and withheld until 2018"
+  },
+  {
+   "id": "c17",
+   "text": "Belgium's Senate created a commission of inquiry in December 1990"
+  },
+  {
+   "id": "c19",
+   "text": "Colonel Detrembleur, head of section SDRA 11, said he was \"bound by NATO confidentiality,\" and the commission dropped that line of inquiry"
+  },
+  {
+   "id": "c20",
+   "text": "In 1972 a car bomb at Peteano killed three policemen, and the judges investigating it came upon Gladio"
+  }
+ ],
+ "items": [
+  {
+   "id": "25-01",
+   "claim_id": "c1",
+   "place_after": "In July 1990 Judge Felice Casson, investigating a 1972 massacre",
+   "type": "image",
+   "title": "Giulio Andreotti at the White House, 1973",
+   "caption": "Giulio Andreotti, with President Nixon, at his White House arrival ceremony on April 17, 1973. He was again Prime Minister in 1990, when Judge Casson asked for access to the intelligence archives.",
+   "creator": "White House Photo Office",
+   "date": "April 17, 1973",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Giulio_Andreotti.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/President_Richard_Nixon_and_Giulio_Andreotti.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "White House Photo Office, April 17, 1973. National Archives. Public domain.",
+   "alt": "Giulio Andreotti with President Richard Nixon at a 1973 White House ceremony"
+  },
+  {
+   "id": "25-02",
+   "claim_id": "c3",
+   "place_after": "In July 1990 Judge Felice Casson, investigating a 1972 massacre",
+   "type": "document",
+   "title": "Chamber of Deputies record, October 24, 1990",
+   "caption": "The Chamber of Deputies' own record of sitting 537, October 24, 1990. Its index lists Prime Minister Andreotti speaking at page 71555, under questions on the discovery of Aldo Moro's writings. In Italian.",
+   "creator": "Camera dei deputati",
+   "date": "October 24, 1990",
+   "source_url": "https://legislature.camera.it/_dati/leg10/lavori/stenografici/sed0537/sed0537.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Camera dei deputati, X Legislatura, sitting 537, October 24, 1990.",
+   "alt": "Italian parliamentary record of October 24, 1990"
+  },
+  {
+   "id": "25-19",
+   "claim_id": "c4",
+   "place_after": "In July 1990 Judge Felice Casson, investigating a 1972 massacre",
+   "type": "document",
+   "title": "Italian parliamentary paper on SIFAR and Gladio",
+   "caption": "A document of Italy's 13th Parliament (1996 to 2001) on SIFAR and Gladio. A note on page 104 cites the accord of November 26, 1956, between the two services. Page 109 calls it the SIFAR-CIA accord but dates it November 28. In Italian.",
+   "creator": "Italian Parliament, 13th legislature",
+   "date": "1996 to 2001",
+   "source_url": "https://legislature.camera.it/_dati/leg13/lavori/doc/xxiii/064v01t02_RS/00000007.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senato della Repubblica and Camera dei deputati, XIII Legislatura.",
+   "alt": "Italian parliamentary document discussing SIFAR and Gladio"
+  },
+  {
+   "id": "25-04",
+   "claim_id": "c5",
+   "place_after": "Admiral Fulvio Martini put its strength at 622 members",
+   "type": "document",
+   "title": "TIME: Europe Nato's Secret Armies",
+   "caption": "TIME's report of November 26, 1990 gives Admiral Martini's figures of 622 members and 139 stockpiles, says a US Senate panel first disclosed the networks in 1976, and quotes former CIA officer Harry Rositzke.",
+   "creator": "Bruce W. Nelan",
+   "date": "November 26, 1990",
+   "source_url": "https://time.com/archive/6716527/europe-natos-secret-armies",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Bruce W. Nelan, TIME, November 26, 1990.",
+   "alt": "TIME magazine article on secret NATO armies"
+  },
+  {
+   "id": "25-05",
+   "claim_id": "c6",
+   "place_after": "Admiral Fulvio Martini put its strength at 622 members",
+   "type": "document",
+   "title": "Commission on terrorism, May 23, 1991",
+   "caption": "The Italian parliamentary commission's record of May 23, 1991. On page 330 Senator Macis asks whether the members numbered 622 or 640. Page 334 holds his logistical cover hypothesis, page 339 the statement that the file showed no subversive acts. In Italian.",
+   "creator": "Italian parliamentary commission of inquiry on terrorism",
+   "date": "May 23, 1991",
+   "source_url": "https://www.senato.it/documenti/repository/relazioni/archiviostorico/commissioni/X%20LEG_COMM.%20INCH.%20SUL%20TERRORISMO%20IN%20ITALIA/X_%20LEG_TERRORISMO_81_23.5.91.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Commissione parlamentare d'inchiesta sul terrorismo, May 23, 1991. Senato della Repubblica.",
+   "alt": "Italian parliamentary commission record from May 1991"
+  },
+  {
+   "id": "25-06",
+   "claim_id": "c7",
+   "place_after": "On November 22, 1990, the European Parliament adopted its Resolution",
+   "type": "document",
+   "title": "Resolution on the Gladio affair: official record",
+   "caption": "The European Union's official register entry for the \"Resolution on the Gladio affair,\" published in the Official Journal C 324 of December 24, 1990, page 201.",
+   "creator": "European Parliament",
+   "date": "December 24, 1990 (Official Journal)",
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:51990IP2021",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "European Parliament. Official Journal C 324, December 24, 1990, p. 201. EUR-Lex.",
+   "alt": "EUR-Lex register page for the Gladio resolution"
+  },
+  {
+   "id": "25-07",
+   "claim_id": "c8",
+   "place_after": "On November 22, 1990, the European Parliament adopted its Resolution",
+   "type": "document",
+   "title": "Text of the Gladio resolution",
+   "caption": "The resolution's text as reproduced by Statewatch, dated November 22, 1990. It protests the role of \"certain US military personnel at SHAPE and in NATO\" and calls on governments to \"dismantle all clandestine military and paramilitary networks.\"",
+   "creator": "European Parliament",
+   "date": "November 22, 1990",
+   "source_url": "https://statewatch.org/statewatch-database/gladio-resolution-of-the-european-parliament",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "European Parliament, November 22, 1990. Text reproduced by Statewatch.",
+   "alt": "Text of the 1990 European Parliament resolution on Gladio"
+  },
+  {
+   "id": "25-08",
+   "claim_id": "c11",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "document",
+   "title": "Swiss parliamentary inquiry report, 1990",
+   "caption": "The Swiss parliamentary commission of inquiry's report on the military department, dated November 17, 1990. Its contents list a section on \"Le Projet 26 (P-26)\" from page 201, covering staffing, weapons and financing. In French.",
+   "creator": "Commission d'enquête parlementaire (CEP DMF)",
+   "date": "November 17, 1990",
+   "source_url": "https://www.parlament.ch/centers/documents/fr/puk-emd-90-022-f.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Commission d'enquête parlementaire DMF, November 17, 1990. Swiss Parliament.",
+   "alt": "Swiss parliamentary inquiry report in French"
+  },
+  {
+   "id": "25-09",
+   "claim_id": "c11",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "image",
+   "title": "Efrem Cattelan, head of P-26",
+   "caption": "Efrem Cattelan, the Swiss officer who headed P-26, photographed on December 7, 1990.",
+   "creator": "Walter Rutishauser",
+   "date": "December 7, 1990",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Efrem_Cattelan.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Efrem_Cattelan.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Walter Rutishauser, 1990. Library Am Guisanplatz, Collection Rutishauser. CC BY-SA 4.0.",
+   "alt": "Photograph of Efrem Cattelan in December 1990"
+  },
+  {
+   "id": "25-11",
+   "claim_id": "c11",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "image",
+   "title": "P-26 radio set",
+   "caption": "A \"Phenix\" shortwave radio set made for stay-behind use, filed as P-26 equipment and photographed in the museum at Fort Reuenthal, Switzerland, on May 3, 2014.",
+   "creator": "Bunkerfunker",
+   "date": "May 3, 2014",
+   "source_url": "https://commons.wikimedia.org/wiki/File:P-26-Funkger%C3%A4t_IMG_1401.JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/P-26-Funkger%C3%A4t_IMG_1401.JPG",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bunkerfunker, 2014. Wikimedia Commons. CC BY-SA 3.0.",
+   "alt": "Radio set displayed in a Swiss fort museum"
+  },
+  {
+   "id": "25-12",
+   "claim_id": "c12",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "document",
+   "title": "Swiss National Museum: P-26 rooms and training papers",
+   "caption": "The Swiss National Museum's illustrated history shows P-26's operations room near Gstaad and its training papers. It gives a cost of about 54.3 million francs from 1979 to 1990, counts around 300 members who had taken at least one course by 1990, and says the membership list is sealed until 2041.",
+   "creator": "Swiss National Museum",
+   "date": "February 2020",
+   "source_url": "https://blog.nationalmuseum.ch/en/2020/02/secret-army-p-26-in-switzerland/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Swiss National Museum blog, February 2020.",
+   "alt": "Swiss National Museum article on the secret army P-26"
+  },
+  {
+   "id": "25-13",
+   "claim_id": "c13",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "document",
+   "title": "swissinfo on the P-26 report",
+   "caption": "swissinfo's report of April 26, 2018, with a photograph of a bunker used by P-26. It says 400 Swiss men and women took part and that exercises happened \"notably in Great Britain.\"",
+   "creator": "swissinfo",
+   "date": "April 26, 2018",
+   "source_url": "https://www.swissinfo.ch/eng/business/covert-ops_details-of-secret-cold-war-swiss-army-finally-revealed/44077164",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "swissinfo, April 26, 2018. Photograph: Keystone.",
+   "alt": "swissinfo article on the secret Swiss army"
+  },
+  {
+   "id": "25-14",
+   "claim_id": "c14",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "document",
+   "title": "The Cornu report",
+   "caption": "The public version of Pierre Cornu's inquiry into relations between P-26 and similar organizations abroad, dated August 5, 1991. The Swiss government released it, anonymized, on April 25, 2018. In French.",
+   "creator": "Pierre Cornu, investigating magistrate",
+   "date": "August 5, 1991",
+   "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/52170.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Pierre Cornu, August 5, 1991. Swiss Federal Administration.",
+   "alt": "Swiss government inquiry report on P-26"
+  },
+  {
+   "id": "25-15",
+   "claim_id": "c11",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry",
+   "type": "video",
+   "title": "Secret army in the mountain (SRF)",
+   "caption": "Swiss public television visits P-26's former underground headquarters near Gstaad with its former commander, Efrem Cattelan, who explains how members were trained. In German.",
+   "creator": "Schweizer Radio und Fernsehen",
+   "date": "Undated",
+   "source_url": "https://www.srf.ch/play/tv/schweiz-aktuell/video/geheimarmee-im-berg?urn=urn%3Asrf%3Avideo%3Ad6477408-0643-47df-9803-a03d579187ef",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "SRF, Schweiz aktuell, \"Geheimarmee im Berg.\"",
+   "alt": "Swiss television report from the P-26 bunker"
+  },
+  {
+   "id": "25-16",
+   "claim_id": "c17",
+   "place_after": "Belgium's Senate created a commission of inquiry in December 1990",
+   "type": "document",
+   "title": "Belgian Senate inquiry report, 1991",
+   "caption": "The Belgian Senate's inquiry report on the stay-behind network, number 1117-4, dated October 1, 1991. It records that the Senate voted for the inquiry on December 20, 1990, and describes SDRA VIII and STC/Mob. In French and Dutch.",
+   "creator": "Senators Erdman and Hasquin",
+   "date": "October 1, 1991",
+   "source_url": "https://senate.be/lexdocs/S0523/S05231297.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Belgian Senate, document 1117-4 (1990-1991), October 1, 1991.",
+   "alt": "Belgian Senate report on the stay-behind network"
+  },
+  {
+   "id": "25-17",
+   "claim_id": "c19",
+   "place_after": "Belgium's Senate created a commission of inquiry in December 1990",
+   "type": "document",
+   "title": "Statewatch on the Belgian inquiry",
+   "caption": "Statewatch's summary of the Belgian inquiry. It says Colonel Detrembleur declared himself \"bound by NATO confidentiality\" and that the commission \"dropped their investigations into the NATO connection.\"",
+   "creator": "Statewatch",
+   "date": "Undated",
+   "source_url": "https://www.statewatch.org/statewatch-database/belgian-parliamentary-commission-enquiry-into-gladio",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Statewatch database, Belgian parliamentary commission of enquiry into Gladio.",
+   "alt": "Statewatch summary of the Belgian Gladio inquiry"
+  },
+  {
+   "id": "25-18",
+   "claim_id": "c20",
+   "place_after": "In Italy the question was violence.",
+   "type": "video",
+   "title": "Felice Casson on the Peteano anniversary",
+   "caption": "Felice Casson, the former judge who investigated the Peteano bombing, at Gradisca on an anniversary of the attack. Video by the Trieste newspaper Il Piccolo. In Italian.",
+   "creator": "Il Piccolo",
+   "date": "Undated",
+   "source_url": "https://www.youtube.com/watch?v=Gdk_eDq9cxA",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Gdk_eDq9cxA",
+   "delivery": "embed",
+   "credit_line": "Il Piccolo, via YouTube.",
+   "alt": "Video of Felice Casson at a Peteano commemoration"
+  }
+ ]
+}
