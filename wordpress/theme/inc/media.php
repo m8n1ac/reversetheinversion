@@ -15,7 +15,7 @@ const RTI_MEDIA_KINDS = [
     'instagram_post' => 'Instagram post',
 ];
 
-const RTI_MEDIA_FIELDS = ['kind', 'side', 'embed', 'title', 'caption', 'creator', 'date', 'credit', 'source', 'alt', 'claim', 'ref'];
+const RTI_MEDIA_FIELDS = ['kind', 'side', 'embed', 'title', 'caption', 'creator', 'date', 'credit', 'source', 'alt', 'claim', 'ref', 'preview'];
 
 add_action('init', function () {
     $dir = get_template_directory();
@@ -64,7 +64,7 @@ function rti_media_figure(array $a): string {
             $player['type'], esc_attr($player['id']), esc_url($link), $title, esc_html($a['creator']));
     } elseif ($player) {
         $picture = $a['picture'] ? wp_get_attachment_image($a['picture'], 'medium_large', false, ['alt' => '', 'sizes' => RTI_MEDIA_SIZES])
-            : ($player['poster'] ? sprintf('<img src="%s" alt="" loading="lazy" decoding="async">', esc_url($player['poster'])) : "<span class=\"tile-title\">$title</span>");
+            : ($player['poster'] && $a['preview'] !== 'plain' ? sprintf('<img src="%s" alt="" loading="lazy" decoding="async">', esc_url($player['poster'])) : "<span class=\"tile-title\">$title</span>");
         $frame = sprintf('<a class="frame open film" href="%s" data-iframe="%s" aria-label="Play: %s" target="_blank" rel="noopener noreferrer">%s%s</a>',
             esc_url($link), esc_url($player['id']), $label, $picture, RTI_ICON_PLAY);
     } elseif ($a['picture']) {

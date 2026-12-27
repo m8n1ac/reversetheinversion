@@ -1,0 +1,342 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "On the evening of August 4, 1964, the President of the United States told the nation that North Vietnamese forces had attacked American destroyers on the open sea for the second time in three days"
+  },
+  {
+   "id": "c3",
+   "text": "The destroyer Maddox exchanged fire with three North Vietnamese torpedo boats"
+  },
+  {
+   "id": "c5",
+   "text": "a program of covert South Vietnamese commando raids on the North"
+  },
+  {
+   "id": "c6",
+   "text": "In heavy weather and at night, the Maddox and the Turner Joy reported torpedo attacks based on radar and sonar returns"
+  },
+  {
+   "id": "c8",
+   "text": "Captain John Herrick, commanding the destroyer group, cabled Washington within hours that freak weather effects on radar and overeager sonarmen accounted for many of the reports"
+  },
+  {
+   "id": "c9",
+   "text": "Pilot James Stockdale, overhead throughout, later stated plainly that there were no boats there"
+  },
+  {
+   "id": "c10",
+   "text": "concludes that no attack occurred on August 4"
+  },
+  {
+   "id": "c13",
+   "text": "The text of the resolution had been prepared by the administration months before the August incident, during the spring of 1964, and held pending a suitable occasion"
+  },
+  {
+   "id": "c15",
+   "text": "88 to 2 in the Senate"
+  },
+  {
+   "id": "c16",
+   "text": "Senators Wayne Morse and Ernest Gruening cast the only dissenting votes"
+  },
+  {
+   "id": "c19",
+   "text": "The resolution authorized the President to take all necessary measures to repel armed attack and prevent further aggression, without a declaration of war"
+  },
+  {
+   "id": "c23",
+   "text": "Secretary of Defense Robert McNamara conceded in 1995 that the August 4 attack had not happened"
+  }
+ ],
+ "items": [
+  {
+   "id": "20-01",
+   "claim_id": "c1",
+   "place_after": "On the evening of August 4, 1964, the President of the United",
+   "type": "video",
+   "title": "President Johnson's address, August 4, 1964",
+   "caption": "President Johnson's televised address on the night of August 4, 1964, reporting renewed attacks on US ships in the Gulf of Tonkin and announcing a military response. An NSA historian later concluded that the second attack did not happen.",
+   "creator": "White House",
+   "date": "August 4, 1964",
+   "source_url": "https://www.youtube.com/watch?v=dc9gJvpV8xo",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/dc9gJvpV8xo",
+   "delivery": "embed",
+   "credit_line": "LBJ Library, MP498, August 4, 1964.",
+   "alt": "Film of President Johnson speaking to the nation about the Gulf of Tonkin"
+  },
+  {
+   "id": "20-02",
+   "claim_id": "c1",
+   "place_after": "On the evening of August 4, 1964, the President of the United",
+   "type": "image",
+   "title": "Johnson's \"Midnight Address\"",
+   "caption": "President Johnson delivering his \"Midnight Address\" on the reported second Gulf of Tonkin incident from the Fish Room of the White House, August 4, 1964.",
+   "creator": "Cecil Stoughton",
+   "date": "August 4, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_Lyndon_B._Johnson%27s_%22Midnight_Address%22_on_the_2nd_Gulf_of_Tonkin_incident_in_Vietnam.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/President_Lyndon_B._Johnson%27s_%22Midnight_Address%22_on_the_2nd_Gulf_of_Tonkin_incident_in_Vietnam.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Cecil Stoughton, August 4, 1964. LBJ Library. Public domain.",
+   "alt": "President Johnson speaking to the nation at the White House in August 1964"
+  },
+  {
+   "id": "20-03",
+   "claim_id": "c3",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox exchanged",
+   "type": "image",
+   "title": "Three torpedo boats head for the Maddox",
+   "caption": "Three North Vietnamese motor torpedo boats speeding toward USS Maddox, photographed from the destroyer during the real engagement of August 2, 1964.",
+   "creator": "US Navy",
+   "date": "August 2, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tonkingunboats.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tonkingunboats.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Navy, NH 95611, August 2, 1964. Naval History and Heritage Command. Public domain.",
+   "alt": "Three distant torpedo boats trailing wakes across the sea"
+  },
+  {
+   "id": "20-04",
+   "claim_id": "c3",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox exchanged",
+   "type": "image",
+   "title": "A torpedo boat under fire",
+   "caption": "One of the three boats racing by USS Maddox on August 2, 1964, with what appears to be smoke from the destroyer's shells in its wake.",
+   "creator": "US Navy",
+   "date": "August 2, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:North_Vietnamese_P-4_under_fire_from_USS_Maddox_(2_August_1964).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/North_Vietnamese_P-4_under_fire_from_USS_Maddox_%282_August_1964%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Navy, USN 711524, August 2, 1964. Naval History and Heritage Command. Public domain.",
+   "alt": "A torpedo boat moving at speed with smoke behind it"
+  },
+  {
+   "id": "20-05",
+   "claim_id": "c3",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox exchanged",
+   "type": "image",
+   "title": "Navy track chart, August 2, 1964",
+   "caption": "Navy track chart of USS Maddox and three North Vietnamese torpedo boats during the action of August 2, 1964. It also shows attacks by aircraft from USS Ticonderoga. Prepared for the Navy's official history (1986).",
+   "creator": "US Navy",
+   "date": "1986",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Track_chart_of_the_U.S._Navy_destroyer_USS_Maddox_(DD-731)_and_three_North_Vietnamese_motor_torpedo_boats_on_2_August_1964.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Track_chart_of_the_U.S._Navy_destroyer_USS_Maddox_%28DD-731%29_and_three_North_Vietnamese_motor_torpedo_boats_on_2_August_1964.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Navy, NH 96349, 1986. Naval History and Heritage Command. Public domain.",
+   "alt": "Chart tracing the courses of a destroyer and three torpedo boats"
+  },
+  {
+   "id": "20-06",
+   "claim_id": "c5",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox exchanged",
+   "type": "audio",
+   "title": "McNamara and Johnson on the covert raids",
+   "caption": "White House recordings from August 3 and 4, 1964. In the first clip, the morning after the August 2 fight, McNamara tells Johnson they should explain \"this Op Plan 34-A, these covert operations,\" and says they had a bearing on it.",
+   "creator": "White House recordings; posted by the National Security Archive",
+   "date": "August 3 to 4, 1964",
+   "source_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/tapes.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "White House recordings, August 1964. National Security Archive, Briefing Book 132.",
+   "alt": "Web page listing recorded calls between President Johnson and Robert McNamara"
+  },
+  {
+   "id": "20-07",
+   "claim_id": "c6",
+   "place_after": "The engagement of August 4 was not real. In heavy weather",
+   "type": "document",
+   "title": "The Maddox group's final report, August 4",
+   "caption": "First page of the \"Attack on Desoto Final Sitrep\" cable. It lists radar contacts and a \"probable torpedo\" on sonar, and says that because of weather and limited visibility, air support was \"not successful in locating targets\" (spelling corrected).",
+   "creator": "Commander Task Group 72.1",
+   "date": "August 4, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cable_Regarding_the_Attack_on_the_USS_Maddox_in_the_Gulf_of_Tonkin_-_DPLA_-_8d4c053fc577dbe78124a3599ac5accc_(page_1).gif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cable_Regarding_the_Attack_on_the_USS_Maddox_in_the_Gulf_of_Tonkin_-_DPLA_-_8d4c053fc577dbe78124a3599ac5accc_%28page_1%29.gif",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Navy cable 042158Z, August 4, 1964. LBJ Library, National Archives. Public domain.",
+   "alt": "Typed secret cable with a timeline of the reported attack"
+  },
+  {
+   "id": "20-08",
+   "claim_id": "c8",
+   "place_after": "Captain John Herrick, commanding the destroyer group, cabled Washington within hours",
+   "type": "image",
+   "title": "Captain John J. Herrick aboard the Maddox",
+   "caption": "Captain John J. Herrick, left, with Commander Herbert L. Ogier aboard USS Maddox on August 13, 1964. Herrick cabled that freak weather and overeager sonarmen \"may have accounted for many reports.\" In a later message he said he was certain the original ambush was real.",
+   "creator": "PH3 White, US Navy",
+   "date": "August 13, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Captain_Herrick_and_Commander_Ogier_aboard_USS_Maddox_(DD-731)_in_August_1964.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Captain_Herrick_and_Commander_Ogier_aboard_USS_Maddox_%28DD-731%29_in_August_1964.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "PH3 White, US Navy, NH 97898, August 13, 1964. Naval History and Heritage Command. Public domain.",
+   "alt": "Two Navy officers aboard the destroyer USS Maddox"
+  },
+  {
+   "id": "20-09",
+   "claim_id": "c8",
+   "place_after": "Captain John Herrick, commanding the destroyer group, cabled Washington within hours",
+   "type": "document",
+   "title": "The Truth About Tonkin",
+   "caption": "The US Naval Institute's 2008 article quotes Herrick's doubting cable, his later message standing by the first ambush, and Stockdale's statement that \"there were no PT boats there.\"",
+   "creator": "Lt. Cmdr. Pat Paterson, US Navy",
+   "date": "February 2008",
+   "source_url": "https://m.usni.org/magazines/navalhistory/2008-02/truth-about-tonkin",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Pat Paterson, Naval History, February 2008. US Naval Institute.",
+   "alt": "Naval History magazine article about the Gulf of Tonkin"
+  },
+  {
+   "id": "20-10",
+   "claim_id": "c9",
+   "place_after": "Captain John Herrick, commanding the destroyer group, cabled Washington within hours",
+   "type": "image",
+   "title": "James Stockdale",
+   "caption": "Rear Admiral James B. Stockdale in a Navy portrait from about 1979. He flew over the destroyers on August 4, 1964, and later said there was \"nothing there but black water and American firepower.\"",
+   "creator": "US Navy",
+   "date": "circa 1979",
+   "source_url": "https://commons.wikimedia.org/wiki/File:James_Stockdale_Formal_Portrait.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/James_Stockdale_Formal_Portrait.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Navy, circa 1979. Wikimedia Commons. Public domain.",
+   "alt": "Portrait of James Stockdale in white dress uniform"
+  },
+  {
+   "id": "20-11",
+   "claim_id": "c10",
+   "place_after": "The National Security Agency’s internal history, written by Robert Hanyok",
+   "type": "document",
+   "title": "Robert Hanyok's study of the intercepts",
+   "caption": "NSA historian Robert Hanyok's article concludes \"no attack happened that night\" and that nearly 90 percent of the available intercepts were left out of what officials were given. He did not call it a conspiracy, and the views are marked as the author's own.",
+   "creator": "Robert J. Hanyok",
+   "date": "Released 2005",
+   "source_url": "https://media.defense.gov/2021/Jun/29/2002751691/-1/-1/0/SKUNKS.PDF",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Robert J. Hanyok, \"Skunks, Bogies, Silent Hounds, and the Flying Fish.\" National Security Agency.",
+   "alt": "Declassified article about signals intelligence in the Gulf of Tonkin"
+  },
+  {
+   "id": "20-12",
+   "claim_id": "c13",
+   "place_after": "The text of the resolution had been prepared by the administration",
+   "type": "document",
+   "title": "State Department draft resolution, May 1964",
+   "caption": "A draft congressional resolution from State Department files, kept with papers for a May 24, 1964, meeting. Its wording differs from the August text: it names South Vietnam and Laos and includes aid funding. A note on the agenda called them \"working papers, no official standing.\"",
+   "creator": "Department of State",
+   "date": "Undated; with papers for a May 24, 1964, meeting",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1964-68v01/d169",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, 1964 to 1968, vol. I, document 169.",
+   "alt": "Web page with the text of a May 1964 draft resolution"
+  },
+  {
+   "id": "20-13",
+   "claim_id": "c13",
+   "place_after": "The text of the resolution had been prepared by the administration",
+   "type": "document",
+   "title": "Senate historians on the Tonkin Gulf Resolution",
+   "caption": "The Senate Historical Office writes that the administration \"had drafted the resolution months before the reported attacks.\" It also says a Pentagon officer tipped off Senator Morse, who then asked in committee about covert operations.",
+   "creator": "Senate Historical Office",
+   "date": "Undated web article",
+   "source_url": "https://www.senate.gov/artandhistory/senate-stories/chairman-fulbright-and-the-tonkin-gulf-resolution.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Senate Historical Office, senate.gov.",
+   "alt": "Senate history web page about the Tonkin Gulf Resolution"
+  },
+  {
+   "id": "20-14",
+   "claim_id": "c15",
+   "place_after": "It passed on August 7, 1964 — three days after the",
+   "type": "document",
+   "title": "The Senate roll call, August 7, 1964",
+   "caption": "The Senate's own roll call tally sheet for the Tonkin Gulf Resolution, August 7, 1964. The vote was 88 to 2, with Wayne Morse and Ernest Gruening opposed.",
+   "creator": "US Senate",
+   "date": "August 7, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Senate_Roll_Call_Tally_Sheet_for_Tonkin_Gulf_Resolution_-_DPLA_-_cd4b1c5059397b197346e63ec3b10d2b_(page_1).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Senate_Roll_Call_Tally_Sheet_for_Tonkin_Gulf_Resolution_-_DPLA_-_cd4b1c5059397b197346e63ec3b10d2b_%28page_1%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Senate, August 7, 1964. National Archives, Center for Legislative Archives. Public domain.",
+   "alt": "Long printed list of senators marked with their votes"
+  },
+  {
+   "id": "20-15",
+   "claim_id": "c16",
+   "place_after": "It passed on August 7, 1964 — three days after the",
+   "type": "image",
+   "title": "Senator Wayne Morse",
+   "caption": "Senator Wayne Morse of Oregon, one of two senators who voted against the resolution. He called it \"a predated declaration of war.\"",
+   "creator": "United States Congress",
+   "date": "Undated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wayne_Morse.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wayne_Morse.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Senate Historical Office. Public domain.",
+   "alt": "Portrait of Senator Wayne Morse"
+  },
+  {
+   "id": "20-16",
+   "claim_id": "c19",
+   "place_after": "The resolution authorized the President to take all necessary measures",
+   "type": "document",
+   "title": "The Tonkin Gulf Resolution",
+   "caption": "The Tonkin Gulf Resolution, Public Law 88-408, signed August 10, 1964. It backs the President in taking \"all necessary measures.\" Section 3 sets out how it would expire or could be ended by Congress.",
+   "creator": "US Congress",
+   "date": "August 10, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Joint_Resolution_for_the_Maintenance_of_Peace_and_Security_in_Southeast_Asia_-_DPLA_-_0f7693e83ae519b750f466badb772021.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joint_Resolution_for_the_Maintenance_of_Peace_and_Security_in_Southeast_Asia_-_DPLA_-_0f7693e83ae519b750f466badb772021.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Public Law 88-408, August 10, 1964. LBJ Library, National Archives. Public domain.",
+   "alt": "Scan of the joint resolution of Congress"
+  },
+  {
+   "id": "20-17",
+   "claim_id": "c19",
+   "place_after": "The resolution authorized the President to take all necessary measures",
+   "type": "image",
+   "title": "Johnson signs the resolution",
+   "caption": "President Johnson signing the Gulf of Tonkin resolution in the East Room of the White House, August 10, 1964.",
+   "creator": "Cecil W. Stoughton",
+   "date": "August 10, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_Lyndon_B._Johnson_signs_Gulf_of_Tonkin_resolution_-_NARA_-_192484.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/President_Lyndon_B._Johnson_signs_Gulf_of_Tonkin_resolution_-_NARA_-_192484.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Cecil W. Stoughton, August 10, 1964. National Archives, NAID 192484. Public domain.",
+   "alt": "President Johnson at the signing of the Gulf of Tonkin resolution"
+  },
+  {
+   "id": "20-18",
+   "claim_id": "c23",
+   "place_after": "Secretary of Defense Robert McNamara conceded in 1995 that the August",
+   "type": "document",
+   "title": "McNamara asks Giap about August 4",
+   "caption": "In November 1995 McNamara asked General Vo Nguyen Giap in person about the second attack. He had said he still did not know what happened. After Giap's denial he called Giap \"a pretty damned good source.\"",
+   "creator": "Associated Press",
+   "date": "November 9, 1995",
+   "source_url": "https://archive.seattletimes.com/archive/19951109/2151509/mcnamara-asks-for-truth-about-gulf-of-tonkin----giap-there-was-no-attack",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Associated Press, via The Seattle Times, November 9, 1995.",
+   "alt": "Newspaper report of McNamara's 1995 meeting with General Giap"
+  }
+ ]
+}

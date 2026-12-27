@@ -477,7 +477,7 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 .viewer-stage:focus { outline: 0; }
 .viewer-stage img { max-width: 100%; max-height: 100cqh; }
 .viewer[data-shows='document'] .viewer-stage { place-items: start center; }
-.viewer[data-shows='document'] .viewer-stage img { max-height: none; width: min(100%, 60rem); background: #fff; }
+.viewer[data-shows='document'] .viewer-stage img { max-width: min(100%, 60rem); max-height: none; background: #fff; }
 .viewer-stage :is(iframe, video) { width: min(100%, 100cqh * 16 / 9); aspect-ratio: 16 / 9; border: 0; background: #000; }
 .viewer[data-shows='post'] .viewer-stage { place-items: start center; padding-top: 4.5rem; }
 .viewer-stage .live { width: min(100%, 34rem); }
@@ -494,6 +494,7 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 .viewer-note:empty { display: none; }
 body:has(.viewer[open]) { overflow: hidden; }
 @media (min-width: 640px) { .viewer-stage { padding-inline: 5.5rem; } } /* clear of the close button */
+@media (max-width: 639px) { .viewer-stage { padding-top: 4.5rem; } }
 
 /* ── The video blog ───────────────────────────────────────────────── */
 .lead-video { display: grid; gap: 1.5rem; margin-bottom: 4rem; }

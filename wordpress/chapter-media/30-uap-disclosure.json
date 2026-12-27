@@ -1,0 +1,334 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "The New York Times reported that the Pentagon had run a program to investigate unidentified aerial objects, funded with just under $22 million"
+  },
+  {
+   "id": "c2",
+   "text": "the Advanced Aerospace Threat Identification Program began in 2007, championed by Senate majority leader Harry Reid, with contracts of \"just under $22 million\" from late 2008 through 2011, most of it to Bigelow Aerospace"
+  },
+  {
+   "id": "c3",
+   "text": "The article described a 2004 encounter in which two Navy F/A-18F jets from the carrier Nimitz chased a whitish oval object off San Diego"
+  },
+  {
+   "id": "c5",
+   "text": "On June 25, 2021, the Office of the Director of National Intelligence issued a preliminary assessment of 144 reports from U.S. government sources covering 2004 to 2021"
+  },
+  {
+   "id": "c7",
+   "text": "The defense authorization act signed on December 23, 2022 required the Pentagon to establish the \"All-domain Anomaly Resolution Office\" (AARO) and a report on the government's historical record from \"January 1, 1945\""
+  },
+  {
+   "id": "c8",
+   "text": "an authorized disclosure \"shall not be subject to a nondisclosure agreement\" and barred reprisal against those who made one"
+  },
+  {
+   "id": "c10",
+   "text": "On July 26, 2023, the House Oversight Subcommittee on National Security heard testimony from David Grusch, a former Air Force intelligence officer who served on the UAP Task Force from 2019 to 2021 and at the National Geospatial-Intelligence Agency from 2021 to 2023"
+  },
+  {
+   "id": "c11",
+   "text": "He testified that he \"was informed in the course of my official duties of a multi-decade UAP crash retrieval and reverse engineering program\""
+  },
+  {
+   "id": "c13",
+   "text": "Grusch answered: \"Absolutely, based on interviewing over 40 witnesses over 4 years\""
+  },
+  {
+   "id": "c15",
+   "text": "In June 2023 a spokesperson said AARO had \"not discovered any verifiable information to substantiate claims\" that such programs exist"
+  },
+  {
+   "id": "c16",
+   "text": "AARO's historical-record report of March 8, 2024, covering 1945 through October 2023, found no evidence that any government investigation had confirmed extraterrestrial technology"
+  },
+  {
+   "id": "c17",
+   "text": "Some sightings, it said, were probably \"never-before-seen experimental and operational space, rocket and air systems\""
+  },
+  {
+   "id": "c18",
+   "text": "Senators Chuck Schumer and Mike Rounds proposed a UAP Disclosure Act with a presidentially appointed review board and a requirement to obtain recovered material held by private entities"
+  },
+  {
+   "id": "c19",
+   "text": "The House rejected both provisions, which Schumer called \"beyond disappointing\"; what survived was a mandate for the National Archives to collect UAP records from across the government"
+  }
+ ],
+ "items": [
+  {
+   "id": "30-01",
+   "claim_id": "c1",
+   "place_after": "On December 16, 2017, The New York Times reported that the Pentagon",
+   "type": "document",
+   "title": "The December 2017 report",
+   "caption": "The New York Times report of December 16, 2017, as carried by Boston.com. It describes contracts worth just under $22 million, most of it to Bigelow Aerospace, and quotes the Pentagon spokesman who said the program ended in 2012.",
+   "creator": "The New York Times",
+   "date": "December 16, 2017",
+   "source_url": "https://www.boston.com/news/national-news/2017/12/16/are-ufos-real-a-pentagon-program-tried-to-find-out",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The New York Times via Boston.com, December 16, 2017.",
+   "alt": "News article about a Pentagon program that studied unidentified objects"
+  },
+  {
+   "id": "30-02",
+   "claim_id": "c2",
+   "place_after": "Helene Cooper, Ralph Blumenthal and Leslie Kean reported that the Advanced Aerospace",
+   "type": "image",
+   "title": "Senator Harry Reid",
+   "caption": "Senator Harry Reid of Nevada in his 2009 official portrait. The Times reported that the program was initially funded largely at his request.",
+   "creator": "United States Congress",
+   "date": "September 28, 2009",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Reid_official_portrait_2009.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Harry_Reid_official_portrait_2009.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "United States Congress, September 28, 2009. Wikimedia Commons. Public domain.",
+   "alt": "Official portrait of Senator Harry Reid"
+  },
+  {
+   "id": "30-03",
+   "claim_id": "c3",
+   "place_after": "Helene Cooper, Ralph Blumenthal and Leslie Kean reported that the Advanced Aerospace",
+   "type": "video",
+   "title": "FLIR1, the Navy's 2004 infrared video",
+   "caption": "Infrared video taken from a Navy F/A-18 Super Hornet during the 2004 Nimitz encounter off San Diego. The Pentagon formally released it on April 27, 2020, and said the object remained \"unidentified.\" It does not show what the object was.",
+   "creator": "United States Navy",
+   "date": "2004",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "United States Navy, 2004. Wikimedia Commons. Public domain.",
+   "alt": "Grainy infrared video of a small object tracked by a Navy jet"
+  },
+  {
+   "id": "30-04",
+   "claim_id": "c3",
+   "place_after": "Helene Cooper, Ralph Blumenthal and Leslie Kean reported that the Advanced Aerospace",
+   "type": "image",
+   "title": "An F/A-18F Super Hornet aboard USS Nimitz",
+   "caption": "An F/A-18F Super Hornet of Strike Fighter Squadron 41 prepares to launch from USS Nimitz on April 19, 2003, the year before the encounter. It shows the type of jet and the ship, not the event.",
+   "creator": "Photographer's Mate 3rd Class Elizabeth Thompson, US Navy",
+   "date": "April 19, 2003",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FA18F_Startvorbereitung_auf_Flugzeugtrager.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FA18F_Startvorbereitung_auf_Flugzeugtrager.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "PH3 Elizabeth Thompson, US Navy, April 19, 2003, 030419-N-6536T-002. Public domain.",
+   "alt": "Navy F/A-18F Super Hornet preparing to launch from the deck of USS Nimitz"
+  },
+  {
+   "id": "30-05",
+   "claim_id": "c5",
+   "place_after": "On June 25, 2021, the Office of the Director of National Intelligence",
+   "type": "document",
+   "title": "The 2021 intelligence assessment",
+   "caption": "The Director of National Intelligence's preliminary assessment, June 25, 2021. It counts 144 reports, one explained with high confidence as \"a large, deflating balloon,\" 18 incidents of unusual movement and 11 reports of near misses.",
+   "creator": "Office of the Director of National Intelligence",
+   "date": "June 25, 2021",
+   "source_url": "https://www.intelligence.gov/assets/documents/702%20Documents/declassified/Prelimary-Assessment-UAP-20210625.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Office of the Director of National Intelligence, June 25, 2021.",
+   "alt": "Government report titled Preliminary Assessment: Unidentified Aerial Phenomena"
+  },
+  {
+   "id": "30-06",
+   "claim_id": "c7",
+   "place_after": "The defense authorization act signed on December 23, 2022 required the Pentagon",
+   "type": "document",
+   "title": "The law behind the Pentagon's UAP office",
+   "caption": "The law on the All-domain Anomaly Resolution Office. It calls for a historical report focused on the period from January 1, 1945. The December 23, 2022 act rewrote a section first enacted in December 2021.",
+   "creator": "United States Congress",
+   "date": "December 23, 2022 (as amended)",
+   "source_url": "https://www.law.cornell.edu/uscode/text/50/3373",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "50 U.S.C. 3373. Cornell Law School, Legal Information Institute.",
+   "alt": "Web page showing the statute that names the All-domain Anomaly Resolution Office"
+  },
+  {
+   "id": "30-07",
+   "claim_id": "c8",
+   "place_after": "The defense authorization act signed on December 23, 2022 required the Pentagon",
+   "type": "document",
+   "title": "The protection for authorized disclosures",
+   "caption": "The companion section, enacted December 23, 2022. It says an authorized disclosure \"shall not be subject to a nondisclosure agreement\" and prohibits reprisals against the person who makes it.",
+   "creator": "United States Congress",
+   "date": "December 23, 2022",
+   "source_url": "https://www.law.cornell.edu/uscode/text/50/3373b",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "50 U.S.C. 3373b. Cornell Law School, Legal Information Institute.",
+   "alt": "Web page showing the statute protecting authorized disclosures"
+  },
+  {
+   "id": "30-08",
+   "claim_id": "c10",
+   "place_after": "On July 26, 2023, the House Oversight Subcommittee on National Security heard",
+   "type": "image",
+   "title": "The witnesses, July 26, 2023",
+   "caption": "The House hearing of July 26, 2023, with witnesses Ryan Graves, David Grusch and David Fravor. All three testified under oath.",
+   "creator": "US House Committee on Oversight and Accountability",
+   "date": "July 26, 2023",
+   "source_url": "https://commons.wikimedia.org/wiki/File:US_congressional_hearing_on_UAPs_on_26_July_2023_with_Grusch_Graves_and_Fravor.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/US_congressional_hearing_on_UAPs_on_26_July_2023_with_Grusch_Graves_and_Fravor.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US House Committee on Oversight and Accountability, July 26, 2023. Public domain.",
+   "alt": "Three witnesses at a table in a congressional hearing room"
+  },
+  {
+   "id": "30-09",
+   "claim_id": "c10",
+   "place_after": "On July 26, 2023, the House Oversight Subcommittee on National Security heard",
+   "type": "video",
+   "title": "The full hearing",
+   "caption": "Full video of the July 26, 2023 House hearing, from CBS News. Sworn testimony shows what the witnesses said under oath. It does not by itself prove that their claims are true.",
+   "creator": "CBS News",
+   "date": "July 26, 2023",
+   "source_url": "https://www.youtube.com/watch?v=SNgoul4vyDM",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/SNgoul4vyDM",
+   "delivery": "embed",
+   "credit_line": "CBS News, July 26, 2023, via YouTube.",
+   "alt": "Video of a House hearing on unidentified anomalous phenomena"
+  },
+  {
+   "id": "30-10",
+   "claim_id": "c11",
+   "place_after": "On July 26, 2023, the House Oversight Subcommittee on National Security heard",
+   "type": "document",
+   "title": "Grusch's written opening statement",
+   "caption": "David Grusch's opening statement to the subcommittee. He says he was told of a crash retrieval program, was denied access to it, suffered retaliation and filed with the Intelligence Community Inspector General. These are his claims, not findings.",
+   "creator": "David Grusch",
+   "date": "July 26, 2023",
+   "source_url": "https://oversight.house.gov/wp-content/uploads/2023/07/Dave_G_HOC_Speech_FINAL_For_Trans.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "David Grusch, statement to the House Oversight subcommittee, July 26, 2023.",
+   "alt": "Prepared opening statement of witness David Grusch"
+  },
+  {
+   "id": "30-11",
+   "claim_id": "c13",
+   "place_after": "Asked whether the government possesses such objects, Grusch answered",
+   "type": "image",
+   "title": "David Grusch testifying",
+   "caption": "David Grusch testifying on July 26, 2023. He said his answer rested on interviews with more than 40 witnesses and that he had not seen bodies himself.",
+   "creator": "US House Subcommittee on National Security, the Border, and Foreign Affairs",
+   "date": "July 26, 2023",
+   "source_url": "https://commons.wikimedia.org/wiki/File:David_Grusch_giving_testimony_on_26_July_2023_before_the_US_House_Subcommittee_on_National_Security_the_Border_and_Foreign_Affairs.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/David_Grusch_giving_testimony_on_26_July_2023_before_the_US_House_Subcommittee_on_National_Security_the_Border_and_Foreign_Affairs.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US House Subcommittee on National Security, the Border, and Foreign Affairs, July 26, 2023. Public domain.",
+   "alt": "David Grusch speaking into a microphone at a congressional hearing"
+  },
+  {
+   "id": "30-12",
+   "claim_id": "c13",
+   "place_after": "Asked whether the government possesses such objects, Grusch answered",
+   "type": "document",
+   "title": "The official hearing transcript",
+   "caption": "The official transcript of the July 26, 2023 hearing. It records the oath, Grusch's answer about \"over 40 witnesses over 4 years,\" and his reply on bodies: \"That is something I have not witnessed myself.\"",
+   "creator": "US House of Representatives",
+   "date": "July 26, 2023",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg53022/html/CHRG-118hhrg53022.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "House hearing, Serial No. 118-53, July 26, 2023. GovInfo.",
+   "alt": "Official transcript of the House hearing"
+  },
+  {
+   "id": "30-13",
+   "claim_id": "c15",
+   "place_after": "The Pentagon disputes the claims. In June 2023 a spokesperson said",
+   "type": "document",
+   "title": "The Pentagon's June 2023 denial",
+   "caption": "Fox News, June 7, 2023, carrying the reply from Defense Department spokesperson Susan Gough: \"To date, AARO has not discovered any verifiable information to substantiate claims\" of such programs.",
+   "creator": "Fox News",
+   "date": "June 7, 2023",
+   "source_url": "https://www.foxnews.com/us/pentagon-denies-secret-ufo-retrieval-program-after-whistleblower-bombshell",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Fox News, June 7, 2023.",
+   "alt": "News article reporting the Pentagon's denial of a retrieval program"
+  },
+  {
+   "id": "30-14",
+   "claim_id": "c16",
+   "place_after": "The Pentagon disputes the claims. In June 2023 a spokesperson said",
+   "type": "document",
+   "title": "The Pentagon on AARO's historical report",
+   "caption": "The Defense Department's own account of the report, covering 1945 through October 2023. It says AARO found no verifiable evidence that any sighting was extraterrestrial or that the government or industry held such technology.",
+   "creator": "US Department of Defense",
+   "date": "March 2024",
+   "source_url": "https://www.war.gov/News/News-Stories/Article/Article/3701297/dod-report-discounts-sightings-of-extraterrestrial-technology/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Department of Defense news, March 2024.",
+   "alt": "Defense Department news story on the AARO historical report"
+  },
+  {
+   "id": "30-15",
+   "claim_id": "c17",
+   "place_after": "The Pentagon disputes the claims. In June 2023 a spokesperson said",
+   "type": "document",
+   "title": "News coverage of the AARO report",
+   "caption": "Space.com on the March 8, 2024 report. It quotes AARO: \"The vast majority of reports almost certainly are the result of misidentification.\" It also says the report found that at least some sightings were new experimental and operational space, rocket and air systems.",
+   "creator": "Space.com",
+   "date": "March 2024",
+   "source_url": "https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Space.com, March 2024.",
+   "alt": "News article about the AARO historical record report"
+  },
+  {
+   "id": "30-16",
+   "claim_id": "c18",
+   "place_after": "Senators Chuck Schumer and Mike Rounds proposed a UAP Disclosure Act",
+   "type": "image",
+   "title": "Senator Chuck Schumer",
+   "caption": "Senator Chuck Schumer, who proposed the UAP Disclosure Act with Senator Mike Rounds, in his official portrait of March 2, 2017.",
+   "creator": "Jeff McEvoy, US Senate Photographic Studio",
+   "date": "March 2, 2017",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chuck_Schumer_official_photo.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Jeff McEvoy, US Senate Photographic Studio, March 2, 2017. Public domain.",
+   "alt": "Official portrait of Senator Chuck Schumer"
+  },
+  {
+   "id": "30-17",
+   "claim_id": "c19",
+   "place_after": "Senators Chuck Schumer and Mike Rounds proposed a UAP Disclosure Act",
+   "type": "document",
+   "title": "The Senate floor exchange, December 2023",
+   "caption": "Schumer and Rounds on the Senate floor, published December 13, 2023. They describe the rejected review board and the rule on material held by private entities. Schumer calls the House's refusal to work with the Senate on all the important elements \"beyond disappointing.\"",
+   "creator": "Office of the Senate Majority Leader",
+   "date": "December 13, 2023",
+   "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-and-republican-senator-mike-rounds-floor-colloquy-on-unidentified-anomalous-phenomena-provisions-in-the-ndaa-and-future-legislation-on-uaps",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senate Democratic Caucus, December 13, 2023.",
+   "alt": "Published text of a Senate floor exchange on UAP provisions"
+  }
+ ]
+}

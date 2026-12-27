@@ -1,0 +1,262 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "\"These are not assertions. What we're giving you are facts and conclusions based on solid intelligence\""
+  },
+  {
+   "id": "c3",
+   "text": "Colin Powell devoted part of his presentation to mobile biological production facilities."
+  },
+  {
+   "id": "c5",
+   "text": "On March 31, 2005, the presidential commission co-chaired by Laurence Silberman and Charles Robb reported"
+  },
+  {
+   "id": "c6",
+   "text": "It found that nearly all of the mobile-weapons intelligence came from a source code-named Curveball \"who was a fabricator\""
+  },
+  {
+   "id": "c9",
+   "text": "It found the October 2002 National Intelligence Estimate's key judgments \"either overstated, or were not supported by, the underlying intelligence reporting,\""
+  },
+  {
+   "id": "c12",
+   "text": "The Iraq Survey Group found that \"Saddam Husayn ended the nuclear program in 1991\""
+  },
+  {
+   "id": "c13",
+   "text": "its head, Charles Duelfer, testified on October 6, 2004 that weapons \"stocks do not exist\""
+  },
+  {
+   "id": "c14",
+   "text": "In 2011 Rafid Ahmed Alwan al-Janabi, the man behind the code name, admitted he had invented his accounts to bring down Saddam Hussein: \"Believe me, there was no other way to bring about freedom to Iraq\""
+  },
+  {
+   "id": "c17",
+   "text": "On July 23, 2002, the British Prime Minister met ministers and intelligence chiefs."
+  },
+  {
+   "id": "c19",
+   "text": "\"the intelligence and facts were being fixed around the policy\""
+  },
+  {
+   "id": "c24",
+   "text": "The Senate committee's second phase did, in reports released in June 2008 by a 10-to-5 vote"
+  },
+  {
+   "id": "c26",
+   "text": "The commission's summary to the President was that the agencies had been \"dead wrong in almost all of its pre-war judgments\""
+  }
+ ],
+ "items": [
+  {
+   "id": "23-02",
+   "claim_id": "c1",
+   "place_after": "On February 5, 2003, the Secretary of State told the United Nations",
+   "type": "document",
+   "title": "Powell's address, with his slides",
+   "caption": "The White House's own transcript of the address, with the slides Powell showed. It contains the \"solid intelligence\" line and his description of the \"eye witness,\" the Iraqi chemical engineer.",
+   "creator": "The White House",
+   "date": "February 5, 2003",
+   "source_url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/02/20030205-1.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The White House, February 5, 2003. Archived by the National Archives.",
+   "alt": "White House web transcript of Colin Powell's United Nations address"
+  },
+  {
+   "id": "23-03",
+   "claim_id": "c3",
+   "place_after": "Colin Powell devoted part of his presentation to mobile biological",
+   "type": "image",
+   "title": "Powell's slide of the alleged mobile laboratories",
+   "caption": "Slide 21 from Powell's presentation: drawings of alleged mobile biological production facilities, based on what sources had described. The Iraq Survey Group later found no evidence of a mobile biological weapons program.",
+   "creator": "US Department of State",
+   "date": "February 5, 2003",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Powell_UN_Iraq_presentation,_alleged_Mobile_Production_Facilities.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Powell_UN_Iraq_presentation%2C_alleged_Mobile_Production_Facilities.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Department of State, February 5, 2003, slide 21. Wikimedia Commons. Public domain.",
+   "alt": "Slide titled Mobile Production Facilities For Biological Agents, with drawings of three trucks"
+  },
+  {
+   "id": "23-04",
+   "claim_id": "c3",
+   "place_after": "Colin Powell devoted part of his presentation to mobile biological",
+   "type": "image",
+   "title": "The trailer that seemed to match",
+   "caption": "A US team examines a trailer recovered in northern Iraq in April 2003, then suspected of being a mobile biological weapons facility like those Powell described. The Iraq Survey Group later judged the captured trailers were almost certainly built to make hydrogen.",
+   "creator": "US Department of Defense",
+   "date": "Released May 7, 2003",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_030507-D-9085M-001.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Defense.gov_News_Photo_030507-D-9085M-001.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Department of Defense, 030507-D-9085M-001, May 2003. Public domain.",
+   "alt": "Members of a US military team examining a trailer in Iraq"
+  },
+  {
+   "id": "23-05",
+   "claim_id": "c5",
+   "place_after": "On March 31, 2005, the presidential commission co-chaired by",
+   "type": "image",
+   "title": "The commission reports, March 31, 2005",
+   "caption": "President George W. Bush with commission co-chairs Charles Robb, left, and Judge Laurence Silberman on March 31, 2005, the day the commission's findings were released.",
+   "creator": "Eric Draper, The White House",
+   "date": "March 31, 2005",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_Discusses_Schiavo,_WMD_Commission_Report.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/President_George_W._Bush_Discusses_Schiavo%2C_WMD_Commission_Report.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "White House photo by Eric Draper, March 31, 2005. Public domain.",
+   "alt": "President Bush at the White House flanked by Charles Robb and Laurence Silberman"
+  },
+  {
+   "id": "23-06",
+   "claim_id": "c6",
+   "place_after": "On March 31, 2005, the presidential commission co-chaired by",
+   "type": "document",
+   "title": "The WMD Commission's report",
+   "caption": "The commission's full report. It says virtually all of the mobile weapons information came from Curveball, \"who was a fabricator,\" and that doubts about him \"never found their way to Secretary Powell.\" It was not authorized to examine how policymakers used the intelligence.",
+   "creator": "Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction",
+   "date": "March 31, 2005",
+   "source_url": "https://georgewbush-whitehouse.archives.gov/wmd/text/report.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "WMD Commission, report to the President, March 31, 2005. Archived by the National Archives.",
+   "alt": "Web text of the 2005 WMD Commission report"
+  },
+  {
+   "id": "23-07",
+   "claim_id": "c9",
+   "place_after": "The Senate Select Committee on Intelligence reached the same ground",
+   "type": "document",
+   "title": "The Senate committee's conclusions",
+   "caption": "The Senate Intelligence Committee's 2004 conclusions, as published by NBC News. They call the key judgments overstated or unsupported, describe \"group think\" and a \"collective presumption,\" and trace the mobile laboratory claim largely to one source.",
+   "creator": "Senate Select Committee on Intelligence",
+   "date": "July 2004",
+   "source_url": "https://www.nbcnews.com/id/wbna5403731",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senate Select Committee on Intelligence, 2004 report conclusions, published by NBC News.",
+   "alt": "NBC News page with the Senate committee's conclusions on prewar intelligence"
+  },
+  {
+   "id": "23-08",
+   "claim_id": "c13",
+   "place_after": "The weapons were not there.",
+   "type": "document",
+   "title": "Duelfer's testimony",
+   "caption": "The official transcript of the October 6, 2004 hearing, where Charles Duelfer told the Senate Armed Services Committee: \"it is my judgment that retained stocks do not exist.\" He added that some questions about possible stocks were unresolved.",
+   "creator": "Senate Committee on Armed Services",
+   "date": "October 6, 2004",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-108shrg23081/html/CHRG-108shrg23081.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senate Armed Services Committee, S. Hrg. 108-855, October 6, 2004. GovInfo.",
+   "alt": "Official transcript of the October 6, 2004 Senate hearing with Charles Duelfer"
+  },
+  {
+   "id": "23-09",
+   "claim_id": "c12",
+   "place_after": "The weapons were not there.",
+   "type": "document",
+   "title": "The Survey Group's nuclear findings",
+   "caption": "The Iraq Survey Group's key findings on nuclear weapons, which state that \"Saddam Husayn ended the nuclear program in 1991 following the Gulf war.\"",
+   "creator": "Iraq Survey Group",
+   "date": "2004",
+   "source_url": "https://www.globalsecurity.org/wmd/library/report/2004/isg-final-report/isg-final-report_vol2_nuclear_key-findings.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Iraq Survey Group final report, 2004, volume 2. Copy at GlobalSecurity.org.",
+   "alt": "Web copy of the Iraq Survey Group's nuclear key findings"
+  },
+  {
+   "id": "23-10",
+   "claim_id": "c14",
+   "place_after": "The weapons were not there.",
+   "type": "document",
+   "title": "Curveball admits he lied",
+   "caption": "NPR's report on the Guardian newspaper's interview with the man known as Curveball. The Guardian said he admitted he \"fabricated tales of mobile bioweapons trucks and clandestine factories\" to try to topple Saddam Hussein.",
+   "creator": "NPR",
+   "date": "February 15, 2011",
+   "source_url": "https://www.npr.org/sections/thetwo-way/2011/02/15/133774134/report-curveball-admits-for-first-time-that-he-lied-about-iraqs-wmd",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "NPR, The Two-Way, February 15, 2011.",
+   "alt": "NPR news page about Curveball's admission"
+  },
+  {
+   "id": "23-11",
+   "claim_id": "c17",
+   "place_after": "On July 23, 2002, the British Prime Minister met ministers",
+   "type": "image",
+   "title": "Bush and Blair, May 2002",
+   "caption": "British Prime Minister Tony Blair beside President George W. Bush at a NATO-Russia Council meeting near Rome on May 28, 2002, eight weeks before the Downing Street meeting. The photo shows the two leaders, not the July meeting.",
+   "creator": "Paul Morse, The White House",
+   "date": "May 28, 2002",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_and_Prime_Minister_Tony_Blair_of_Great_Britain_at_Meeting_of_the_NATO-Russia_Council.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/President_George_W._Bush_and_Prime_Minister_Tony_Blair_of_Great_Britain_at_Meeting_of_the_NATO-Russia_Council.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "White House photo by Paul Morse, May 28, 2002. Public domain.",
+   "alt": "President Bush speaking at a summit table with Prime Minister Tony Blair seated next to him"
+  },
+  {
+   "id": "23-12",
+   "claim_id": "c19",
+   "place_after": "On July 23, 2002, the British Prime Minister met ministers",
+   "type": "document",
+   "title": "The Downing Street memo",
+   "caption": "The full text of the memo as published by PBS NewsHour. It records C's report that \"the intelligence and facts were being fixed around the policy\" and the Foreign Secretary's view that \"the case was thin.\"",
+   "creator": "Matthew Rycroft",
+   "date": "July 23, 2002",
+   "source_url": "https://www.pbs.org/newshour/show/text-of-downing-street-memo",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Matthew Rycroft, July 23, 2002. Text published by PBS NewsHour, June 16, 2005.",
+   "alt": "PBS NewsHour page with the text of the Downing Street memo"
+  },
+  {
+   "id": "23-13",
+   "claim_id": "c24",
+   "place_after": "The 2004 reviews asked only whether analysts had been pushed",
+   "type": "document",
+   "title": "The Senate's second phase, June 2008",
+   "caption": "Senator Rockefeller's June 5, 2008 release on the final Phase II reports, backed by a 10-5 committee majority. In it he says the Administration \"repeatedly presented intelligence as fact\" when it was unsubstantiated, contradicted or even nonexistent.",
+   "creator": "Office of Senator John D. Rockefeller IV",
+   "date": "June 5, 2008",
+   "source_url": "https://irp.fas.org/news/2008/06/rock060508.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Office of Senator Rockefeller, June 5, 2008. Copy at the Federation of American Scientists.",
+   "alt": "News release on the 2008 Senate Phase II reports"
+  },
+  {
+   "id": "23-14",
+   "claim_id": "c26",
+   "place_after": "The 2004 reviews asked only whether analysts had been pushed",
+   "type": "document",
+   "title": "The commission's letter to the President",
+   "caption": "The commission's letter to the President, dated March 31, 2005. It says the Intelligence Community was \"dead wrong in almost all of its pre-war judgments about Iraq's weapons of mass destruction.\"",
+   "creator": "Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction",
+   "date": "March 31, 2005",
+   "source_url": "https://georgewbush-whitehouse.archives.gov/wmd/text/transmittal_letter.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "WMD Commission, letter to the President, March 31, 2005. Archived by the National Archives.",
+   "alt": "Web text of the commission's letter to President Bush"
+  }
+ ]
+}

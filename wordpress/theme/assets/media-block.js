@@ -8,6 +8,7 @@
     ['title', 'Title', 'For an X or Instagram post: a short exact quote from it'],
     ['creator', 'Creator', 'For a post: the account'],
     ['embed', 'Video or post link', 'YouTube, Internet Archive, C-SPAN, X or Instagram'],
+    ['preview', 'Preview picture', 'Write plain to show the title instead of the video site’s own picture'],
     ['alt', 'Picture description', 'For readers who can’t see it'],
     ['claim', 'Supports', 'Only for media away from its paragraph: the words it backs', c.TextareaControl],
   ];
