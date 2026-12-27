@@ -57,7 +57,7 @@ const RTI_LINE = 37;
 const RTI_LINE_CHARS = 80;
 const RTI_NOTE_LINE = 26;
 const RTI_NOTE_LINE_CHARS = 38;
-const RTI_DRIFT = 260; // how far below the top of its paragraph an item may start
+const RTI_DRIFT = 180; // how far below the top of its paragraph an item may start
 
 /** The height an item takes in the margin. */
 function rti_item_height(array $item): int {

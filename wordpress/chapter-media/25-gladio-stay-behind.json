@@ -51,10 +51,6 @@
   {
    "id": "c19",
    "text": "Colonel Detrembleur, head of section SDRA 11, said he was \"bound by NATO confidentiality,\" and the commission dropped that line of inquiry"
-  },
-  {
-   "id": "c20",
-   "text": "In 1972 a car bomb at Peteano killed three policemen, and the judges investigating it came upon Gladio"
   }
  ],
  "items": [
@@ -313,22 +309,6 @@
    "delivery": "link",
    "credit_line": "Statewatch database, Belgian parliamentary commission of enquiry into Gladio.",
    "alt": "Statewatch summary of the Belgian Gladio inquiry"
-  },
-  {
-   "id": "25-18",
-   "claim_id": "c20",
-   "place_after": "In Italy the question was violence.",
-   "type": "video",
-   "title": "Felice Casson on the Peteano anniversary",
-   "caption": "Felice Casson, the former judge who investigated the Peteano bombing, at Gradisca on an anniversary of the attack. Video by the Trieste newspaper Il Piccolo. In Italian.",
-   "creator": "Il Piccolo",
-   "date": "Undated",
-   "source_url": "https://www.youtube.com/watch?v=Gdk_eDq9cxA",
-   "file_url": "",
-   "embed_url": "https://www.youtube-nocookie.com/embed/Gdk_eDq9cxA",
-   "delivery": "embed",
-   "credit_line": "Il Piccolo, via YouTube.",
-   "alt": "Video of Felice Casson at a Peteano commemoration"
   }
  ]
 }

@@ -494,6 +494,7 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 .viewer-note:empty { display: none; }
 body:has(.viewer[open]) { overflow: hidden; }
 @media (min-width: 640px) { .viewer-stage { padding-inline: 5.5rem; } } /* clear of the close button */
+@media (max-width: 639px) { .viewer-stage { padding-top: 4.5rem; } }
 
 /* ── The video blog ───────────────────────────────────────────────── */
 .lead-video { display: grid; gap: 1.5rem; margin-bottom: 4rem; }
