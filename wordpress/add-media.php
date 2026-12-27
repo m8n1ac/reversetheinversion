@@ -44,6 +44,7 @@ function rti_media_file(array $item, int $post_id): int {
     $whole = fn($limit) => $item['type'] === 'document' ? false : $limit; // a tall page shrunk to WordPress's limit can't be read
     add_filter('big_image_size_threshold', $whole);
     $name = sanitize_file_name(urldecode(basename(wp_parse_url($item['file_url'], PHP_URL_PATH))));
+    $name = mb_substr(pathinfo($name, PATHINFO_FILENAME), 0, 100) . '.' . pathinfo($name, PATHINFO_EXTENSION); // WordPress refuses a file whose address passes 255 characters
     $id = media_handle_sideload(['name' => $name, 'tmp_name' => $tmp], $post_id, $item['title']);
     remove_filter('big_image_size_threshold', $whole);
     if (is_wp_error($id)) WP_CLI::error("{$item['id']}: " . $id->get_error_message());
