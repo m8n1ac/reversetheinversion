@@ -8,6 +8,7 @@ const RTI_NAV = [
     '/sources/'  => 'Sources',
     '/episodes/' => 'Archive',
     '/blog/'     => 'Blog',
+    '/media/'    => 'Media',
     '/search/'   => 'Search',
 ];
 const RTI_FOOT_NAV = [

@@ -5,7 +5,7 @@ defined('ABSPATH') || exit;
 /** Keeps each entry's and post's visible words in one field, so search never sees markup. */
 function rti_index(int $id): void {
     $post = get_post($id);
-    if (!in_array($post->post_type, ['entry', 'post'], true)) return;
+    if (!in_array($post->post_type, ['entry', 'post', 'video'], true)) return;
     $parts = [$post->post_title, rti_meta($id, 'subtitle'), $post->post_excerpt, rti_plain($post->post_content), rti_meta($id, 'topic')];
     foreach (rti_sources($id) as $s) $parts[] = rti_sentences("Source: {$s['title']}\n{$s['supports']}");
     $text = rti_sentences(html_entity_decode(implode("\n", $parts), ENT_QUOTES));
@@ -44,7 +44,7 @@ function rti_search(string $q): array {
     }
     return array_map('get_post', $wpdb->get_col(
         "SELECT p.ID FROM $wpdb->posts p JOIN $wpdb->postmeta m ON m.post_id = p.ID AND m.meta_key = '_rti_search'
-         WHERE p.post_type IN ('entry','post') AND p.post_status = 'publish' AND p.post_password = '' AND " . implode(' AND ', $where) . '
+         WHERE p.post_type IN ('entry','post','video') AND p.post_status = 'publish' AND p.post_password = '' AND " . implode(' AND ', $where) . '
          ORDER BY (' . implode(' + ', $title) . ') DESC, p.post_type ASC, p.menu_order ASC, p.post_date DESC LIMIT 100'
     ));
 }

@@ -10,7 +10,7 @@ $i = array_search($entry->ID, array_column($all, 'ID'), true);
 $prev = $i ? $all[$i - 1] : null;
 $next = $i !== false ? ($all[$i + 1] ?? null) : null;
 ?>
-<article class="sheet read">
+<article class="sheet read<?php if (rti_has_media()) echo ' has-media'; ?>">
   <header class="entry-head">
     <a class="back" href="/episodes/">&larr; All entries</a>
     <div class="entry-title">

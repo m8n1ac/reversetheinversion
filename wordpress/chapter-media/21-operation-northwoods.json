@@ -1,0 +1,330 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs of Staff, signed a Top Secret memorandum to Secretary of Defense Robert McNamara titled \"Justification for US Military Intervention in Cuba\""
+  },
+  {
+   "id": "c2",
+   "text": "It answered a request from Brigadier General Edward Lansdale, head of the covert Cuba project known as Operation Mongoose, and it carried the code word Northwoods"
+  },
+  {
+   "id": "c3",
+   "text": "According to ABC News, the plans had the written approval of all of the Joint Chiefs"
+  },
+  {
+   "id": "c4",
+   "text": "\"We could blow up a US ship in Guantanamo Bay and blame Cuba,\" it states"
+  },
+  {
+   "id": "c5",
+   "text": "It proposed sinking a boatload of Cuban refugees, \"real or simulated\""
+  },
+  {
+   "id": "c7",
+   "text": "Another option replaced a registered civil aircraft with a drone, carrying on paper \"a group of college students off on a holiday,\" so that a Cuban MiG attack on an airliner could be faked"
+  },
+  {
+   "id": "c8",
+   "text": "to \"create the necessary impression of Cuban rashness and irresponsibility on a large scale\""
+  },
+  {
+   "id": "c10",
+   "text": "building \"a Cuban 'provocation' as justification for positive US military action\""
+  },
+  {
+   "id": "c11",
+   "text": "It came from an institution whose relationship with the President had been damaged by the Bay of Pigs, according to the Joint Staff's own history"
+  },
+  {
+   "id": "c12",
+   "text": "On March 16, 1962, the President reviewed Mongoose guidelines with McCone, General Taylor, Gilpatric, the Attorney General, McGeorge Bundy and Lemnitzer."
+  },
+  {
+   "id": "c13",
+   "text": "Kennedy did not reappoint him and nominated him instead as Supreme Allied Commander, Europe, a post he took up on January 1, 1963"
+  },
+  {
+   "id": "c14",
+   "text": "In 1997, at the request of the Assassination Records Review Board, the Pentagon released some 1,500 pages of memoranda from 1962 to 1964"
+  },
+  {
+   "id": "c15",
+   "text": "including a plan to blame Cuba if John Glenn's February 20, 1962 orbital flight ended in disaster"
+  }
+ ],
+ "items": [
+  {
+   "id": "21-01",
+   "claim_id": "c1",
+   "place_after": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs",
+   "type": "image",
+   "title": "General Lyman L. Lemnitzer",
+   "caption": "General Lyman L. Lemnitzer, photographed around 1959 as Army Chief of Staff. He was Chairman of the Joint Chiefs when he signed the March 13, 1962 memorandum.",
+   "creator": "U.S. Army",
+   "date": "circa 1959",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GEN_Lyman_L._Lemnitzer,_portrait_as_CSA.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/GEN_Lyman_L._Lemnitzer%2C_portrait_as_CSA.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Army, circa 1959, 111-PC-PCC28192. Wikimedia Commons. Public domain.",
+   "alt": "Color portrait of General Lyman L. Lemnitzer in Army uniform"
+  },
+  {
+   "id": "21-02",
+   "claim_id": "c1",
+   "place_after": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs",
+   "type": "image",
+   "title": "Secretary of Defense Robert McNamara",
+   "caption": "Robert McNamara, the Secretary of Defense to whom the memorandum was addressed, in his official portrait of January 12, 1961.",
+   "creator": "Oscar Porter, U.S. Army",
+   "date": "January 12, 1961",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Robert_McNamara_official_portrait.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Oscar Porter, US Army, January 12, 1961. Department of Defense, PCC-53242. Public domain.",
+   "alt": "Official portrait of Robert McNamara"
+  },
+  {
+   "id": "21-03",
+   "claim_id": "c2",
+   "place_after": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs",
+   "type": "image",
+   "title": "Edward Lansdale",
+   "caption": "Edward Lansdale in a 1963 US Air Force portrait, by then a major general. In 1962 he was Chief of Operations for Operation Mongoose, the covert Cuba project.",
+   "creator": "US Air Force",
+   "date": "1963",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Major-general-lansdale.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Major-general-lansdale.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Air Force, 1963. Wikimedia Commons. Public domain.",
+   "alt": "Black and white portrait of Major General Edward Lansdale in Air Force uniform"
+  },
+  {
+   "id": "21-04",
+   "claim_id": "c2",
+   "place_after": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs",
+   "type": "document",
+   "title": "The Northwoods file at the National Archives",
+   "caption": "The National Archives' own record of the file, titled \"Plan for U.S. Military Intervention in Cuba Codenamed Northwoods.\" It holds 181 scanned pages, including the Review Board's determination notices.",
+   "creator": "Joint Chiefs of Staff",
+   "date": "1962",
+   "source_url": "https://catalog.archives.gov/id/305036",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Records of the US Joint Chiefs of Staff. National Archives, NAID 305036.",
+   "alt": "National Archives catalog record for the Northwoods file"
+  },
+  {
+   "id": "21-05",
+   "claim_id": "c3",
+   "place_after": "On March 13, 1962, General Lyman L. Lemnitzer, Chairman of the Joint Chiefs",
+   "type": "image",
+   "title": "The Joint Chiefs of Staff, November 1961",
+   "caption": "The Joint Chiefs in session at the Pentagon, November 13, 1961, four months before the memorandum. From left: Admiral George Anderson, General George Decker, General Lyman Lemnitzer, General Curtis LeMay and General David Shoup.",
+   "creator": "US Navy",
+   "date": "November 13, 1961",
+   "source_url": "https://commons.wikimedia.org/wiki/File:JCS_1961.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/JCS_1961.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Official US Navy photograph K-26523, November 13, 1961. National Archives collection. Public domain.",
+   "alt": "Five senior officers seated in session at the Pentagon in 1961"
+  },
+  {
+   "id": "21-06",
+   "claim_id": "c4",
+   "place_after": "The annex reads as a catalogue.",
+   "type": "document",
+   "title": "Annex page 8: Guantanamo and Miami",
+   "caption": "Page 8 of the memorandum's annex. It proposes to \"blow up a US ship in Guantanamo Bay and blame Cuba,\" foresees casualty lists causing \"a helpful wave of national indignation,\" and turns to a \"terror campaign in the Miami area.\"",
+   "creator": "Joint Chiefs of Staff",
+   "date": "March 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf?page=11",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf/page11-1280px-Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joint Chiefs of Staff, March 1962, annex page 8. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed 1962 document page proposing a staged attack on a US ship at Guantanamo Bay"
+  },
+  {
+   "id": "21-07",
+   "claim_id": "c5",
+   "place_after": "The annex reads as a catalogue.",
+   "type": "document",
+   "title": "Annex page 9: the boatload of Cubans",
+   "caption": "Page 9 of the annex, where the planners write that \"we could sink a boatload of Cubans enroute to Florida (real or simulated).\"",
+   "creator": "Joint Chiefs of Staff",
+   "date": "March 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf?page=12",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf/page12-1280px-Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joint Chiefs of Staff, March 1962, annex page 9. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed 1962 document page proposing the real or simulated sinking of a boatload of Cubans"
+  },
+  {
+   "id": "21-08",
+   "claim_id": "c7",
+   "place_after": "The annex reads as a catalogue.",
+   "type": "document",
+   "title": "Annex page 10: the drone airliner",
+   "caption": "Page 10 of the annex, which describes converting a registered aircraft to a drone and says the passengers \"could be a group of college students off on a holiday.\"",
+   "creator": "Joint Chiefs of Staff",
+   "date": "March 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf?page=13",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf/page13-1280px-Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joint Chiefs of Staff, March 1962, annex page 10. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed 1962 document page describing a plan to fake the shooting down of a civil airliner using a drone"
+  },
+  {
+   "id": "21-15",
+   "claim_id": "c8",
+   "place_after": "The memorandum stated its own purpose: to",
+   "type": "document",
+   "title": "Page 5: the stated purpose",
+   "caption": "Page 5 of the memorandum, a draft reply to the Cuba Project's March 5, 1962 request for pretexts. It says the plan would \"create the necessary impression of Cuban rashness and irresponsibility on a large scale.\"",
+   "creator": "Joint Chiefs of Staff",
+   "date": "March 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf?page=8",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf/page8-1280px-Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joint Chiefs of Staff, March 1962, page 5. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed 1962 draft memorandum to the Chief of Operations, Cuba Project, on justifying intervention in Cuba"
+  },
+  {
+   "id": "21-16",
+   "claim_id": "c10",
+   "place_after": "The memorandum stated its own purpose: to",
+   "type": "document",
+   "title": "Page 12: a Cuban \"provocation\"",
+   "caption": "Page 12 of the memorandum. It quotes the Joint Chiefs' statement of March 7, 1962 that, without a credible internal revolt, the United States would have to decide \"to develop a Cuban 'provocation' as justification for positive US military action.\"",
+   "creator": "Joint Chiefs of Staff",
+   "date": "March 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf?page=15",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf/page15-1280px-Operation_Northwoods_document_-_%22Justification_for_U.S._Military_Intervention_in_Cuba%22_memorandum.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joint Chiefs of Staff, March 1962, page 12. National Security Archive, via Wikimedia Commons. Public domain.",
+   "alt": "Typed 1962 document page headed Enclosure B, Facts Bearing on the Problem"
+  },
+  {
+   "id": "21-09",
+   "claim_id": "c11",
+   "place_after": "The Joint Chiefs had the forces for an invasion.",
+   "type": "video",
+   "title": "Cuba Invaded, Universal Newsreel",
+   "caption": "A Universal newsreel dated April 19, 1961 reports the invasion of Cuba at the Bay of Pigs, including Adlai Stevenson's denial of aggression at the United Nations. The invasion failed within days.",
+   "creator": "Universal Studios (Universal Newsreel)",
+   "date": "April 19, 1961",
+   "source_url": "https://archive.org/details/1961-04-19_Cuba_Invaded",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/1961-04-19_Cuba_Invaded",
+   "delivery": "embed",
+   "credit_line": "Universal Newsreel, April 19, 1961. Internet Archive. Public domain.",
+   "alt": "Black and white newsreel about the 1961 invasion of Cuba"
+  },
+  {
+   "id": "21-10",
+   "claim_id": "c12",
+   "place_after": "On March 16, 1962, the President reviewed Mongoose guidelines",
+   "type": "document",
+   "title": "Guidelines for Operation Mongoose",
+   "caption": "The State Department's published text of the Mongoose guidelines. Its note on the March 16, 1962 meeting lists who was present and records Kennedy's \"skepticism.\" It does not mention Northwoods.",
+   "creator": "US Department of State, Office of the Historian",
+   "date": "March 14, 1962",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1961-63v10/d314",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, 1961-1963, Volume X, Document 314. US Department of State.",
+   "alt": "State Department web page with the text of the Mongoose guidelines"
+  },
+  {
+   "id": "21-11",
+   "claim_id": "c13",
+   "place_after": "Lemnitzer's term as Chairman ended on September 30, 1962.",
+   "type": "image",
+   "title": "Kennedy with the Joint Chiefs, July 1962",
+   "caption": "President Kennedy with the Joint Chiefs of Staff on July 10, 1962, less than three months before Lemnitzer's term as Chairman ended. The library's record names Anderson, Decker, LeMay, Lemnitzer and Shoup.",
+   "creator": "Cecil Stoughton, White House Photographs",
+   "date": "July 10, 1962",
+   "source_url": "https://www.jfklibrary.org/asset-viewer/archives/jfkwhp-1962-07-10-b",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Cecil Stoughton. White House Photographs. John F. Kennedy Presidential Library and Museum, Boston.",
+   "alt": "President Kennedy posing with the Joint Chiefs of Staff"
+  },
+  {
+   "id": "21-12",
+   "claim_id": "c14",
+   "place_after": "Nobody in government volunteered the memorandum.",
+   "type": "document",
+   "title": "Review Board letter, October 9, 1997",
+   "caption": "In this October 9, 1997 letter, the Review Board tells the State Department that another Joint Chiefs memorandum on justifying operations against Cuba, dated August 8, 1962, is set for review on October 14. It does not mention the March 13 memorandum.",
+   "creator": "Thomas E. Samoluk, Assassination Records Review Board",
+   "date": "October 9, 1997",
+   "source_url": "https://documents3.theblackvault.com/documents/jfkfiles/NARA-Oct2017/ARRB/DHORNE/WP-DOCS/NORTHWDS.WPD.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Assassination Records Review Board, October 9, 1997. Copy at The Black Vault.",
+   "alt": "Letter from the Assassination Records Review Board dated October 9, 1997"
+  },
+  {
+   "id": "21-17",
+   "claim_id": "c14",
+   "place_after": "Nobody in government volunteered the memorandum.",
+   "type": "document",
+   "title": "National Archives notice of the 1997 opening",
+   "caption": "The National Archives notice, dated November 17, 1997, that 84 documents, about 1,500 pages, on US policy toward Cuba from 1962 to 1964 would open the next day. The Review Board had identified them. It does not name Northwoods.",
+   "creator": "US National Archives and Records Administration",
+   "date": "November 17, 1997",
+   "source_url": "https://www.archives.gov/press/press-releases/1998/nr98-16",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US National Archives, media advisory, November 17, 1997.",
+   "alt": "National Archives web page with a 1997 media advisory on Joint Chiefs records about Cuba"
+  },
+  {
+   "id": "21-13",
+   "claim_id": "c14",
+   "place_after": "Nobody in government volunteered the memorandum.",
+   "type": "document",
+   "title": "Press report of the 1997 release",
+   "caption": "A Christian Science Monitor report on the release of about 1,500 pages of 1962 to 1964 Pentagon memos, prompted by the Review Board. It describes \"Operation Dirty Trick,\" a plan to blame Castro if John Glenn's flight failed.",
+   "creator": "The Christian Science Monitor",
+   "date": "November 19, 1997",
+   "source_url": "https://csmonitor.com/1997/1119/111997.us.us.6.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Christian Science Monitor, November 1997.",
+   "alt": "Newspaper article on Pentagon plots against Castro"
+  },
+  {
+   "id": "21-14",
+   "claim_id": "c15",
+   "place_after": "Nobody in government volunteered the memorandum.",
+   "type": "video",
+   "title": "John Glenn's Friendship 7 mission",
+   "caption": "A NASA Kennedy Space Center video about John Glenn's Friendship 7 flight of February 20, 1962.",
+   "creator": "NASA's Kennedy Space Center",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=Pr2IsapvdaY",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Pr2IsapvdaY",
+   "delivery": "embed",
+   "credit_line": "NASA's Kennedy Space Center, YouTube.",
+   "alt": "NASA video about John Glenn's Friendship 7 orbital flight"
+  }
+ ]
+}

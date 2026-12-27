@@ -3,6 +3,8 @@
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
 - `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page picture and the site icon (`import.php` runs both).
+- `add-media.php` puts cited pictures, documents, films and posts beside the text of entries, from one JSON file per entry. Each becomes a "Cited media" block that can be edited in WordPress. Running it again for an entry replaces what it added there, with any edits made to those blocks.
+- `chapter-media/` those JSON files, for entries whose media is live.
 - `media/` the prism at the top of the home page, the first poster, the site icon and the layout the share picture (`public/og.png`) is made from.
 - `server/` the PHP and nginx settings.
 
@@ -48,6 +50,14 @@ Have a separate verification agent do this, fix what it finds, and check again u
 2. `wp search-replace https://inverted.m8n1ac.com https://reversetheinversion.com --all-tables`, then `wp option update blog_public 1` and `wp rewrite flush`.
 3. In the live nginx site, replace the `root` and `location` rules with the shared snippet, dropping any setting the snippet already makes. `nginx -t`, reload, check. Remove the password-protected site last, once the live one is checked.
 4. Rollback: restore the saved nginx file and reload, then import the database backup so WordPress answers on the private address again.
+
+## The video blog
+
+`/media/` lists the posts under **Videos** in WordPress. To add one: Videos, Add new video, choose the file, write the title and description, Publish. A featured image replaces the opening frame as the poster.
+
+Files go up in 8 MB pieces, are retried when the connection drops, and carry on where they stopped when the same file is chosen again. So the server's upload limits don't apply. An upload that would leave less than 5 GB free on the disk is refused. Unfinished ones wait in `uploads/.unfinished` and are removed after a week; nginx must keep refusing addresses with a leading dot.
+
+After first adding this to a server, run `wp rewrite flush`.
 
 ## Updating the theme
 
