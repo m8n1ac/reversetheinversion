@@ -1,0 +1,326 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "President John F. Kennedy was assassinated in Dallas on November 22, 1963."
+  },
+  {
+   "id": "c2",
+   "text": "The Warren Commission concluded that Lee Harvey Oswald acted alone."
+  },
+  {
+   "id": "c3",
+   "text": "a 1979 House Select Committee finding of a probable conspiracy"
+  },
+  {
+   "id": "c4",
+   "text": "Executive Order 11110, signed June 4, 1963, delegated to the Secretary of the Treasury the authority to issue silver certificates against silver bullion and silver dollars in the Treasury"
+  },
+  {
+   "id": "c6",
+   "text": "At the time of the assassination, silver certificates remained in circulation"
+  },
+  {
+   "id": "c8",
+   "text": "The notes were subsequently withdrawn from circulation."
+  },
+  {
+   "id": "c9",
+   "text": "The Treasury’s silver certificate program was already in the process of being phased out before the order"
+  },
+  {
+   "id": "c11",
+   "text": "The order itself remained on the books until Executive Order 12608 revoked it in 1987."
+  },
+  {
+   "id": "c13",
+   "text": "its reliance on the FBI and CIA for investigative work have been criticized by later official and unofficial reviewers"
+  },
+  {
+   "id": "c16",
+   "text": "presented as continuity"
+  },
+  {
+   "id": "c17",
+   "text": "The national-security state expanded its domestic surveillance and counter-intelligence authorities in the years immediately following Dallas"
+  },
+  {
+   "id": "c18",
+   "text": "The Church Committee and subsequent inquiries documented programs that originated or accelerated in that period"
+  }
+ ],
+ "items": [
+  {
+   "id": "06-01",
+   "claim_id": "c1",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "image",
+   "title": "The motorcade in Dallas, November 22, 1963",
+   "caption": "President Kennedy's motorcade in Dallas, Texas, on November 22, 1963, the day he was assassinated.",
+   "creator": "Victor Hugo King",
+   "date": "November 22, 1963",
+   "source_url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy_motorcade,_Dallas.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_F._Kennedy_motorcade%2C_Dallas.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Victor Hugo King, November 22, 1963. Library of Congress, cph.3c34844. Public domain.",
+   "alt": "President Kennedy and Jacqueline Kennedy riding in an open limousine in a Dallas motorcade"
+  },
+  {
+   "id": "06-02",
+   "claim_id": "c2",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "image",
+   "title": "The Warren Commission delivers its report",
+   "caption": "The Warren Commission presents its report to President Johnson in the White House Cabinet Room, September 24, 1964. Chief Justice Earl Warren and members including Gerald Ford and Allen Dulles are present.",
+   "creator": "Cecil W. Stoughton, White House",
+   "date": "September 24, 1964",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Warren_Commission_presenting_report_on_assassination_of_John_F._Kennedy_to_Lyndon_Johnson.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Warren_Commission_presenting_report_on_assassination_of_John_F._Kennedy_to_Lyndon_Johnson.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Cecil Stoughton, White House, September 24, 1964. LBJ Library. Public domain.",
+   "alt": "Warren Commission members standing with President Johnson as he receives their report"
+  },
+  {
+   "id": "06-03",
+   "claim_id": "c2",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "video",
+   "title": "Warren Report Released, Universal Newsreel",
+   "caption": "A 1964 Universal newsreel on the release of the Warren Report, from C-SPAN's Reel America series.",
+   "creator": "Universal Newsreel",
+   "date": "1964",
+   "source_url": "https://www.youtube.com/watch?v=D9QoBl1-mX8",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/D9QoBl1-mX8",
+   "delivery": "embed",
+   "credit_line": "Universal Newsreel, 1964. C-SPAN, Reel America.",
+   "alt": "1964 newsreel about the release of the Warren Report"
+  },
+  {
+   "id": "06-17",
+   "claim_id": "c2",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "document",
+   "title": "The Warren Commission's conclusions",
+   "caption": "Chapter 1 of the Warren Commission Report, 1964. The Commission found that Oswald fired the shots that killed President Kennedy, and wrote: \"On the basis of the evidence before the Commission it concludes that Oswald acted alone.\"",
+   "creator": "President's Commission on the Assassination of President Kennedy",
+   "date": "September 1964",
+   "source_url": "https://www.archives.gov/research/jfk/warren-commission-report/chapter-1.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Warren Commission Report, chapter 1, 1964. US National Archives.",
+   "alt": "National Archives web page with chapter 1 of the Warren Commission Report"
+  },
+  {
+   "id": "06-04",
+   "claim_id": "c3",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "document",
+   "title": "House Select Committee findings, 1979",
+   "caption": "The committee found that Oswald fired the shots that struck Kennedy, but that acoustic evidence showed a high probability of two gunmen, so he was probably killed in a conspiracy. It could not identify a second gunman and found the CIA, FBI and Secret Service were not involved.",
+   "creator": "House Select Committee on Assassinations",
+   "date": "1979",
+   "source_url": "https://www.archives.gov/research/jfk/select-committee-report/summary.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "House Select Committee on Assassinations, 1979. National Archives.",
+   "alt": "National Archives page with the House committee's findings on the Kennedy assassination"
+  },
+  {
+   "id": "06-05",
+   "claim_id": "c3",
+   "place_after": "President John F. Kennedy was assassinated in Dallas on November 22, 1963.",
+   "type": "document",
+   "title": "The acoustic evidence reexamined, 1982",
+   "caption": "In 1982 a National Research Council committee reviewed the sound recording behind the two-gunman finding. It concluded that reliable acoustic data did not support a second gunman and that the sounds were recorded about a minute after the shooting.",
+   "creator": "Committee on Ballistic Acoustics, National Research Council",
+   "date": "1982",
+   "source_url": "https://www.nap.edu/catalog/10264.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Committee on Ballistic Acoustics, National Research Council, 1982. National Academies Press.",
+   "alt": "National Academies Press page for the 1982 report on ballistic acoustics"
+  },
+  {
+   "id": "06-06",
+   "claim_id": "c4",
+   "place_after": "Executive Order 11110, signed June 4, 1963, delegated to the Secretary",
+   "type": "document",
+   "title": "Executive Order 11110, full text",
+   "caption": "The full text of Executive Order 11110. It lets the Treasury Secretary issue silver certificates against silver not already backing others. It orders no new issue, gives no dollar amount and does not mention Federal Reserve notes.",
+   "creator": "President John F. Kennedy",
+   "date": "June 4, 1963",
+   "source_url": "https://www.presidency.ucsb.edu/documents/executive-order-11110-amendment-executive-order-no-10289-amended-relating-the-performance",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Executive Order 11110, June 4, 1963. The American Presidency Project, UC Santa Barbara.",
+   "alt": "Web page with the text of Executive Order 11110"
+  },
+  {
+   "id": "06-07",
+   "claim_id": "c6",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "image",
+   "title": "A $1 silver certificate, Series 1957",
+   "caption": "The front and back of a $1 silver certificate, Series of 1957.",
+   "creator": "Bureau of Engraving and Printing; image by Godot13",
+   "date": "Series of 1957",
+   "source_url": "https://commons.wikimedia.org/wiki/File:US-$1-SC-1957-Fr.1619.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/US-%241-SC-1957-Fr.1619.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "National Museum of American History; image by Godot13. Wikimedia Commons. Public domain.",
+   "alt": "Front and back of a one dollar silver certificate, Series 1957"
+  },
+  {
+   "id": "06-08",
+   "claim_id": "c6",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "document",
+   "title": "Treasury annual report, fiscal year 1963",
+   "caption": "The Treasury's report for the year ended June 30, 1963, the last before the assassination, lists silver certificate liabilities of $2,126 million, about half the four billion dollars often quoted.",
+   "creator": "US Department of the Treasury",
+   "date": "Fiscal year ended June 30, 1963",
+   "source_url": "https://fraser.stlouisfed.org/title/annual-report-secretary-treasury-state-finances-194/annual-report-secretary-treasury-state-finances-fiscal-year-ended-june-30-1963-5455/fulltext",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Department of the Treasury, annual report, fiscal year 1963. FRASER, St. Louis Fed.",
+   "alt": "Text of the Treasury's 1963 annual report"
+  },
+  {
+   "id": "06-09",
+   "claim_id": "c9",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "document",
+   "title": "Kennedy's letter on silver, 1961",
+   "caption": "On November 28, 1961, Kennedy directed that enough $5 and $10 silver certificates be retired to supply silver for coins. He also said he would recommend a law letting Federal Reserve Banks issue $1 and $2 notes.",
+   "creator": "President John F. Kennedy",
+   "date": "November 28, 1961",
+   "source_url": "https://www.presidency.ucsb.edu/documents/letter-the-secretary-the-treasury-concerning-monetary-silver",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "John F. Kennedy, November 28, 1961. The American Presidency Project, UC Santa Barbara.",
+   "alt": "Web page with Kennedy's 1961 letter about silver"
+  },
+  {
+   "id": "06-10",
+   "claim_id": "c9",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "document",
+   "title": "Public Law 88-36, June 4, 1963",
+   "caption": "Approved June 4, 1963, the same day as the order, this law repealed the Silver Purchase Act of 1934 and allowed Federal Reserve notes of $1 and $2.",
+   "creator": "88th Congress",
+   "date": "June 4, 1963",
+   "source_url": "https://uscodeweb1.house.gov/statutes/pl/88/36.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Public Law 88-36, June 4, 1963. US House of Representatives.",
+   "alt": "Printed text of Public Law 88-36"
+  },
+  {
+   "id": "06-11",
+   "claim_id": "c8",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "document",
+   "title": "The end of silver certificates",
+   "caption": "This paper money journal article gives the end dates: the last $1 certificates were delivered on November 6, 1963, the Treasury stopped releasing the notes in October 1964, and redemption in silver ended on June 24, 1968.",
+   "creator": "Paper Money, Society of Paper Money Collectors",
+   "date": "2021",
+   "source_url": "https://s3.amazonaws.com/pmarchives.spmc/pm335-2021-end-silver-certificates.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Paper Money, no. 335, 2021. Society of Paper Money Collectors.",
+   "alt": "Journal article about the end of US silver certificates"
+  },
+  {
+   "id": "06-12",
+   "claim_id": "c11",
+   "place_after": "At the time of the assassination, silver certificates remained in circulation",
+   "type": "document",
+   "title": "Executive Order 12608, 1987",
+   "caption": "Section 4 of this September 9, 1987 order revoked paragraph 1(j) of Executive Order 10289, the paragraph that Kennedy's order had added. It does not name Executive Order 11110 or silver certificates.",
+   "creator": "President Ronald Reagan",
+   "date": "September 9, 1987",
+   "source_url": "https://www.presidency.ucsb.edu/documents/executive-order-12608-elimination-unnecessary-executive-orders-and-technical-amendments",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Executive Order 12608, September 9, 1987. The American Presidency Project, UC Santa Barbara.",
+   "alt": "Web page with the text of Executive Order 12608"
+  },
+  {
+   "id": "06-13",
+   "claim_id": "c13",
+   "place_after": "The Warren Commission did not investigate the possible connection between",
+   "type": "document",
+   "title": "House committee on the FBI, the CIA and the Commission",
+   "caption": "The House committee found that the Warren Commission relied on the FBI for its raw investigative material. It called the Bureau's conspiracy inquiry \"seriously flawed\" and faulted the CIA for not sharing all it knew.",
+   "creator": "House Select Committee on Assassinations",
+   "date": "1979",
+   "source_url": "https://www.archives.gov/research/jfk/select-committee-report/part-1d.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "House Select Committee on Assassinations, 1979, Part I.D. National Archives.",
+   "alt": "National Archives page with Part I.D of the House committee report"
+  },
+  {
+   "id": "06-14",
+   "claim_id": "c16",
+   "place_after": "Within days of the assassination, Lyndon Johnson reversed several Kennedy",
+   "type": "document",
+   "title": "Johnson: \"Let us continue\"",
+   "caption": "On November 27, 1963, Johnson told Congress \"let us continue.\" He urged passage of Kennedy's tax and civil rights bills and said the nation would keep its commitments \"from South Viet-Nam to West Berlin.\"",
+   "creator": "President Lyndon B. Johnson",
+   "date": "November 27, 1963",
+   "source_url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-0",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Lyndon B. Johnson, November 27, 1963. The American Presidency Project, UC Santa Barbara.",
+   "alt": "Web page with the text of Johnson's November 27, 1963 address to Congress"
+  },
+  {
+   "id": "06-15",
+   "claim_id": "c17",
+   "place_after": "The national-security state expanded its domestic surveillance and counter-intelligence authorities",
+   "type": "document",
+   "title": "Church Committee, Book II",
+   "caption": "The Senate's 1976 report describes the CIA's Operation CHAOS (1967 to 1973), which indexed some 300,000 people, and Army intelligence files on an estimated 100,000 Americans made between the mid-1960s and 1971.",
+   "creator": "US Senate Select Committee to Study Governmental Operations",
+   "date": "1976",
+   "source_url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-ii.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Church Committee, Final Report, Book II, 1976. US Senate Select Committee on Intelligence.",
+   "alt": "Church Committee report on intelligence activities and the rights of Americans"
+  },
+  {
+   "id": "06-16",
+   "claim_id": "c18",
+   "place_after": "The national-security state expanded its domestic surveillance and counter-intelligence authorities",
+   "type": "document",
+   "title": "The FBI's COINTELPRO files",
+   "caption": "The FBI's release of its COINTELPRO files. The Bureau says the program began in 1956, before the assassination, was expanded in the 1960s to other domestic groups, and ended in 1971.",
+   "creator": "Federal Bureau of Investigation",
+   "date": "1956 to 1971",
+   "source_url": "https://vault.fbi.gov/cointel-pro",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "FBI Records: The Vault, COINTELPRO.",
+   "alt": "FBI Vault page for the COINTELPRO files"
+  }
+ ]
+}

@@ -21,6 +21,10 @@
    "text": "The FBI \"mailed Dr. King a tape recording made from microphones hidden in his hotel rooms,\" with a note King and his advisors read as threatening release of the tape \"unless Dr. King committed suicide\""
   },
   {
+   "id": "c9",
+   "text": "In 2014 the historian Beverly Gage found an uncensored copy of the letter at the National Archives"
+  },
+  {
    "id": "c10",
    "text": "William O'Neal was a \"Paid informant for the FBI,\" with whose aid an agent \"constructed a floorplan\" of Fred Hampton's apartment"
   },
@@ -257,6 +261,22 @@
    "delivery": "link",
    "credit_line": "NBC News, December 6, 1973.",
    "alt": "1973 television news report by Carl Stern"
+  },
+  {
+   "id": "22-x1",
+   "claim_id": "c9",
+   "place_after": "From \"late 1963\" until his death, King \"was the target of an",
+   "type": "x_post",
+   "title": "Gage on the uncensored letter",
+   "caption": "Historian Beverly Gage posted her New York Times article on the uncensored FBI letter to Dr. King on November 11, 2014.",
+   "creator": "@beverlygage",
+   "date": "November 11, 2014",
+   "source_url": "https://x.com/beverlygage/status/532154007046090752",
+   "file_url": "",
+   "embed_url": "https://x.com/beverlygage/status/532154007046090752",
+   "delivery": "embed",
+   "credit_line": "Beverly Gage, historian (@beverlygage) on X, November 11, 2014.",
+   "alt": "Post by Beverly Gage linking to What an Uncensored Letter to M.L.K. Reveals in The New York Times."
   }
  ]
 }

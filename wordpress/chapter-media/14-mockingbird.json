@@ -1,0 +1,266 @@
+{
+ "claims": [
+  {
+   "id": "c2",
+   "text": "the congressional investigations of the mid-1970s"
+  },
+  {
+   "id": "c3",
+   "text": "reported in 1976 that the CIA maintained covert relationships with American and foreign journalists, editors, and news executives who performed tasks ranging from intelligence collection to the placement of prepared material"
+  },
+  {
+   "id": "c4",
+   "text": "identified more than four hundred American journalists who had carried out assignments for the Agency over the preceding twenty-five years"
+  },
+  {
+   "id": "c8",
+   "text": "Director George H. W. Bush announced in 1976 that the Agency would no longer enter into paid or contractual relationships with accredited American journalists"
+  },
+  {
+   "id": "c9",
+   "text": "The prohibition did not extend to unpaid relationships"
+  },
+  {
+   "id": "c14",
+   "text": "It was reviewed and reissued in modified form in subsequent decades"
+  },
+  {
+   "id": "c15",
+   "text": "when Congress finally wrote a ban into law in 1996, it included a waiver for the President or the Director of Central Intelligence"
+  },
+  {
+   "id": "c16",
+   "text": "Former intelligence officials appear on network broadcasts as paid contributors and analysts"
+  },
+  {
+   "id": "c20",
+   "text": "The Government Accountability Office concluded in 2005 that several such packages constituted covert propaganda because they were designed to conceal their origin from the audience"
+  }
+ ],
+ "items": [
+  {
+   "id": "14-01",
+   "claim_id": "c2",
+   "place_after": "Between the founding of the Central Intelligence Agency in 1947",
+   "type": "video",
+   "title": "William Colby at a CIA hearing, January 1976",
+   "caption": "News footage of William Colby at a hearing on the CIA, filed by AP Archive under the date January 24, 1976. Congress was investigating the intelligence agencies at the time.",
+   "creator": "AP Archive",
+   "date": "January 24, 1976",
+   "source_url": "https://www.youtube.com/watch?v=Ovv2pTI2W5I",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Ovv2pTI2W5I",
+   "delivery": "embed",
+   "credit_line": "AP Archive, \"SYND 24 1 76 Colby at CIA Hearing.\" YouTube.",
+   "alt": "Newsreel footage of William Colby at a CIA hearing"
+  },
+  {
+   "id": "14-02",
+   "claim_id": "c3",
+   "place_after": "The Select Committee to Study Governmental Operations with Respect to Intelligence",
+   "type": "document",
+   "title": "Church Committee report, page 192",
+   "caption": "Page 192 of the Church Committee's 1976 report. It says that until February 1976 the CIA kept covert relationships with about 50 American journalists or media employees, within a network of several hundred foreign individuals around the world.",
+   "creator": "US Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities",
+   "date": "1976",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Church_Committee_report_(Book_I,_Foreign_and_Military_Intelligence).pdf?page=195",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf/page195-1280px-Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Church Committee, Final Report, Book I, page 192, 1976. Wikimedia Commons. Public domain.",
+   "alt": "Printed page 192 of the Church Committee final report, Book I"
+  },
+  {
+   "id": "14-03",
+   "claim_id": "c3",
+   "place_after": "The Agency also owned or subsidized more than fifty news organizations",
+   "type": "document",
+   "title": "Church Committee report, page 199: \"fallout\"",
+   "caption": "Page 199 of the report. It describes two CIA-owned news services in Europe, the larger with over 30 US newspapers as subscribers, and a newspaper executive who was an unpaid collaborator. The file does not show that he placed propaganda.",
+   "creator": "US Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities",
+   "date": "1976",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Church_Committee_report_(Book_I,_Foreign_and_Military_Intelligence).pdf?page=202",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf/page202-1280px-Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Church Committee, Final Report, Book I, page 199, 1976. Wikimedia Commons. Public domain.",
+   "alt": "Printed page 199 of the Church Committee final report, Book I"
+  },
+  {
+   "id": "14-04",
+   "claim_id": "c4",
+   "place_after": "Carl Bernstein’s 1977 account in Rolling Stone identified more than",
+   "type": "document",
+   "title": "Carl Bernstein on the CIA and the press, 1977",
+   "caption": "Carl Bernstein's 1977 Rolling Stone article. Citing CIA documents, he wrote that more than 400 American journalists had secretly carried out assignments for the CIA over 25 years, in many instances with the consent of the managements of leading news organizations.",
+   "creator": "Carl Bernstein, Rolling Stone",
+   "date": "1977",
+   "source_url": "https://archive.org/stream/nsia-BernsteinRollingStoneArticlesCIA/nsia-BernsteinRollingStoneArticlesCIA/Bernstein%20CIA%2001_djvu.txt",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Carl Bernstein, Rolling Stone, 1977. Internet Archive.",
+   "alt": "Text of Carl Bernstein's 1977 article on the CIA and the press"
+  },
+  {
+   "id": "14-05",
+   "claim_id": "c8",
+   "place_after": "Director George H. W. Bush announced in 1976 that the Agency",
+   "type": "image",
+   "title": "George H. W. Bush as CIA Director, 1976",
+   "caption": "George H. W. Bush in 1976 as Director of Central Intelligence, the year the CIA announced its new policy on paid relationships with journalists.",
+   "creator": "Central Intelligence Agency",
+   "date": "1976",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DCI_George_Bush.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/DCI_George_Bush.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Central Intelligence Agency, 1976. George H.W. Bush Presidential Library. Public domain.",
+   "alt": "Portrait of George H. W. Bush as Director of Central Intelligence"
+  },
+  {
+   "id": "14-06",
+   "claim_id": "c8",
+   "place_after": "Director George H. W. Bush announced in 1976 that the Agency",
+   "type": "image",
+   "title": "Bush sworn in at the CIA, January 30, 1976",
+   "caption": "President Gerald Ford signs the Bush family Bible for George and Barbara Bush after Bush was sworn in as CIA Director on January 30, 1976. The CIA announced its new policy on journalists 12 days later.",
+   "creator": "Not named by the holder",
+   "date": "January 30, 1976",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Signing_the_Bush_Family_Bible_for_George_and_Barbara_Bush_following_the_Swearing-in_of_George_Bush_as_Director_of_the_Central_Intelligence_Agency_-_NARA_-_12007121.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/President_Gerald_R._Ford_Signing_the_Bush_Family_Bible_for_George_and_Barbara_Bush_following_the_Swearing-in_of_George_Bush_as_Director_of_the_Central_Intelligence_Agency_-_NARA_-_12007121.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "January 30, 1976. National Archives, NAID 12007121. Public domain.",
+   "alt": "President Ford signs a Bible for George and Barbara Bush"
+  },
+  {
+   "id": "14-07",
+   "claim_id": "c9",
+   "place_after": "Director George H. W. Bush announced in 1976 that the Agency",
+   "type": "document",
+   "title": "The CIA's February 11, 1976 policy",
+   "caption": "Page 197 prints the CIA's February 11, 1976 statement ending paid ties with accredited correspondents while still welcoming volunteered information. The committee adds that unaccredited Americans in US media and free-lance writers were not covered.",
+   "creator": "US Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities",
+   "date": "1976",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Church_Committee_report_(Book_I,_Foreign_and_Military_Intelligence).pdf?page=200",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf/page200-1280px-Church_Committee_report_%28Book_I%2C_Foreign_and_Military_Intelligence%29.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Church Committee, Final Report, Book I, page 197, 1976. Wikimedia Commons. Public domain.",
+   "alt": "Printed page 197 of the Church Committee final report, Book I"
+  },
+  {
+   "id": "14-08",
+   "claim_id": "c14",
+   "place_after": "The 1976 policy was internal Agency guidance, not statute",
+   "type": "document",
+   "title": "Senate hearing on the CIA and journalists, 1996",
+   "caption": "The Senate Intelligence Committee's hearing of July 17, 1996. CIA Director John Deutch called the CIA's earlier waiver guidelines restrictive but non-specific, and said he had issued new ones that set out specific tests for a waiver.",
+   "creator": "US Senate Select Committee on Intelligence",
+   "date": "July 17, 1996",
+   "source_url": "https://intelligence.senate.gov/sites/default/files/hearings/ciasuseofjournal00unit.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Senate Select Committee on Intelligence, S. Hrg. 104-593, July 17, 1996.",
+   "alt": "Printed record of a 1996 Senate hearing on the CIA's use of journalists"
+  },
+  {
+   "id": "14-09",
+   "claim_id": "c15",
+   "place_after": "The 1976 policy was internal Agency guidance, not statute",
+   "type": "document",
+   "title": "Congressional Research Service on the 1996 law",
+   "caption": "A Congressional Research Service report on the law passed in 1996. It bars using US-accredited journalists as intelligence agents or assets, with a waiver for overriding national security. The waiver now rests with the President or the Director of National Intelligence.",
+   "creator": "Congressional Research Service",
+   "date": "May 1, 2023",
+   "source_url": "https://www.everycrsreport.com/reports/IN12154.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Congressional Research Service, IN12154, May 1, 2023. EveryCRSReport.com.",
+   "alt": "Congressional Research Service report on the use of journalists by intelligence agencies"
+  },
+  {
+   "id": "14-10",
+   "claim_id": "c20",
+   "place_after": "Federal agencies produce and distribute prepackaged video news releases",
+   "type": "document",
+   "title": "GAO testimony on video news releases, 2005",
+   "caption": "GAO testimony of May 12, 2005, titled \"Unattributed Prepackaged News Stories Violate Publicity or Propaganda Prohibition.\" It covers video stories made for the Department of Health and Human Services and the Office of National Drug Control Policy.",
+   "creator": "US Government Accountability Office",
+   "date": "May 12, 2005",
+   "source_url": "https://www.gao.gov/products/gao-05-643t",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Government Accountability Office, GAO-05-643T, May 12, 2005.",
+   "alt": "GAO web page for its 2005 testimony on video news releases"
+  },
+  {
+   "id": "14-11",
+   "claim_id": "c3",
+   "place_after": "The Select Committee to Study Governmental Operations with Respect to Intelligence",
+   "type": "document",
+   "title": "House hearings on the CIA and the media, 1977 and 1978",
+   "caption": "House hearings on the CIA and the media, held from December 1977 to April 1978. Former CIA Director William Colby testified that some CIA employees abroad had \"served as real or pretended journalists\" and that the CIA had supported journalists who circulated material favorable to the United States.",
+   "creator": "US House Permanent Select Committee on Intelligence, Subcommittee on Oversight",
+   "date": "December 27, 1977 to April 20, 1978",
+   "source_url": "https://archive.org/details/CIAMedia1978Hearings",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/CIAMedia1978Hearings",
+   "delivery": "embed",
+   "credit_line": "US House Permanent Select Committee on Intelligence, Subcommittee on Oversight, 1978. Internet Archive. Public domain.",
+   "alt": "Printed record of House hearings on the CIA and the media"
+  },
+  {
+   "id": "14-12",
+   "claim_id": "c20",
+   "place_after": "Federal agencies produce and distribute prepackaged video news releases",
+   "type": "document",
+   "title": "GAO legal opinion on drug office news stories, 2005",
+   "caption": "GAO's legal decision of January 4, 2005. It found that prepackaged news stories made by the Office of National Drug Control Policy were covert propaganda, because viewers were never told that the government had produced them.",
+   "creator": "US Government Accountability Office",
+   "date": "January 4, 2005",
+   "source_url": "https://www.gao.gov/products/b-303495",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Government Accountability Office, B-303495, January 4, 2005.",
+   "alt": "GAO web page for its 2005 legal decision on prepackaged news stories"
+  },
+  {
+   "id": "14-13",
+   "claim_id": "c16",
+   "place_after": "The functions the program performed are now carried out",
+   "type": "document",
+   "title": "John Brennan joins NBC News and MSNBC, 2018",
+   "caption": "TheWrap reported on February 2, 2018 that former CIA Director John Brennan was signing with NBC News and MSNBC as a contributor, to work as a national security and intelligence analyst. The article does not mention pay.",
+   "creator": "Jon Levine, TheWrap",
+   "date": "February 2, 2018",
+   "source_url": "https://www.thewrap.com/ex-cia-chief-john-brennan-signs-as-msnbc-nbc-as-contributor/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Jon Levine, TheWrap, February 2, 2018.",
+   "alt": "News article on John Brennan joining NBC News and MSNBC as a contributor"
+  },
+  {
+   "id": "14-14",
+   "claim_id": "c2",
+   "place_after": "Between the founding of the Central Intelligence Agency in 1947",
+   "type": "video",
+   "title": "Senator Frank Church on control of the CIA, January 1976",
+   "caption": "News footage of Senator Frank Church speaking about control of the CIA, filed by AP Archive under the date January 30, 1976. Church led the Senate committee investigating the intelligence agencies.",
+   "creator": "AP Archive",
+   "date": "January 30, 1976",
+   "source_url": "https://www.youtube.com/watch?v=aIQ2GhjOqtU",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/aIQ2GhjOqtU",
+   "delivery": "embed",
+   "credit_line": "AP Archive, \"SYND 30 1 76 Senator Frank Church on CIA Control.\" YouTube.",
+   "alt": "Newsreel footage of Senator Frank Church speaking about the CIA"
+  }
+ ]
+}

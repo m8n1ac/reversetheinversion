@@ -1,0 +1,370 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In November 1910 a group of the most powerful bankers and a United States senator met in secret on Jekyll Island, Georgia"
+  },
+  {
+   "id": "c4",
+   "text": "the Federal Reserve Act of 1913"
+  },
+  {
+   "id": "c5",
+   "text": "Senator Nelson W. Aldrich, Assistant Secretary of the Treasury A. Piatt Andrew, Paul M. Warburg, Frank A. Vanderlip, Henry P. Davison, and Aldrich’s secretary Arthur Shelton traveled by private rail car to Jekyll Island"
+  },
+  {
+   "id": "c6",
+   "text": "They registered under first names only"
+  },
+  {
+   "id": "c8",
+   "text": "The island belonged to the Jekyll Island Club, whose membership was restricted to the wealthiest families in America"
+  },
+  {
+   "id": "c9",
+   "text": "The participants later described the meeting in print"
+  },
+  {
+   "id": "c10",
+   "text": "Frank Vanderlip published an account in the Saturday Evening Post in 1935"
+  },
+  {
+   "id": "c12",
+   "text": "The Aldrich Plan that emerged"
+  },
+  {
+   "id": "c15",
+   "text": "Its twelve regional banks are owned by member commercial banks"
+  },
+  {
+   "id": "c16",
+   "text": "Its board is appointed by the President"
+  },
+  {
+   "id": "c17",
+   "text": "operates with substantial independence from congressional appropriations"
+  },
+  {
+   "id": "c18",
+   "text": "appropriations and audit"
+  },
+  {
+   "id": "c21",
+   "text": "J. P. Morgan’s shipping trust controlled the line that owned the Titanic"
+  },
+  {
+   "id": "c22",
+   "text": "Morgan was linked to the maiden voyage and did not sail, and several other prominent figures changed their plans"
+  },
+  {
+   "id": "c23",
+   "text": "John Jacob Astor, Benjamin Guggenheim, and Isidor Straus died in the sinking"
+  }
+ ],
+ "items": [
+  {
+   "id": "03-01",
+   "claim_id": "c1",
+   "place_after": "In November 1910 a group of the most powerful bankers",
+   "type": "video",
+   "title": "Jekyll Island and the Creation of the Federal Reserve",
+   "caption": "A short film from the Federal Reserve Bank of Atlanta about the Jekyll Island meeting and the creation of the Federal Reserve, told with still images of the participants and the setting.",
+   "creator": "Federal Reserve Bank of Atlanta",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=Xoz4jbEZzlc",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Xoz4jbEZzlc",
+   "delivery": "embed",
+   "credit_line": "Federal Reserve Bank of Atlanta, via YouTube.",
+   "alt": "Atlanta Fed film about the 1910 Jekyll Island meeting"
+  },
+  {
+   "id": "03-02",
+   "claim_id": "c4",
+   "place_after": "In November 1910 a group of the most powerful bankers",
+   "type": "document",
+   "title": "The Federal Reserve Act, page 1",
+   "caption": "Page 1 of the Act of December 23, 1913, Public Law 63-43, which established the Federal Reserve Banks. From the National Archives.",
+   "creator": "United States Congress",
+   "date": "December 23, 1913",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Act_of_December_23%2C_1913_%28Federal_Reserve_Banks_Act%29%2C_Public_Law_63-43%2C_38_STAT_251%2C_which_established_Federal_reserve_banks_to_furnish_an_elastic_currency%2C_to_afford_means_of_redis_-_DPLA_-_04f67d165e9516e0e7f5e001c59d453a_%28page_1%29.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Act_of_December_23%2C_1913_%28Federal_Reserve_Banks_Act%29%2C_Public_Law_63-43%2C_38_STAT_251%2C_which_established_Federal_reserve_banks_to_furnish_an_elastic_currency%2C_to_afford_means_of_redis_-_DPLA_-_04f67d165e9516e0e7f5e001c59d453a_%28page_1%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Act of December 23, 1913, Public Law 63-43, 38 Stat. 251. National Archives. Public domain.",
+   "alt": "First page of the 1913 Federal Reserve Act"
+  },
+  {
+   "id": "03-03",
+   "claim_id": "c5",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "image",
+   "title": "Senator Nelson W. Aldrich",
+   "caption": "Senator Nelson W. Aldrich of Rhode Island in a 1902 portrait. He convened the 1910 meeting and used his private rail car for the trip.",
+   "creator": "George Prince",
+   "date": "1902",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nelson_Wilmarth_Aldrich%2C_head-and-shoulders_portrait%2C_facing_slightly_left_LCCN2013651577.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nelson_Wilmarth_Aldrich%2C_head-and-shoulders_portrait%2C_facing_slightly_left_LCCN2013651577.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "George Prince, 1902. Library of Congress, LCCN 2013651577. Public domain.",
+   "alt": "Portrait of Senator Nelson W. Aldrich"
+  },
+  {
+   "id": "03-04",
+   "claim_id": "c5",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "image",
+   "title": "A. Piatt Andrew",
+   "caption": "A. Piatt Andrew, photographed between 1921 and 1924, when he was a congressman from Massachusetts. In 1910 he was Assistant Secretary of the Treasury and attended the Jekyll Island meeting.",
+   "creator": "National Photo Company",
+   "date": "between 1921 and 1924",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hon._A._Piatt_Andrew_of_Mass._LCCN2016822849.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hon._A._Piatt_Andrew_of_Mass._LCCN2016822849.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "National Photo Company, 1921 to 1924. Library of Congress, LCCN 2016822849. Public domain.",
+   "alt": "Portrait of A. Piatt Andrew"
+  },
+  {
+   "id": "03-05",
+   "claim_id": "c5",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "image",
+   "title": "Paul M. Warburg",
+   "caption": "Paul Warburg in a Bain News Service photograph dated 1915. In 1910 he was a partner at Kuhn, Loeb and Co. and one of the six men at Jekyll Island.",
+   "creator": "Bain News Service",
+   "date": "1915",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Warburg_LCCN2014703766.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Paul_Warburg_LCCN2014703766.tif/lossy-page1-1280px-Paul_Warburg_LCCN2014703766.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bain News Service, 1915. Library of Congress, LCCN 2014703766. Public domain.",
+   "alt": "Portrait of Paul Warburg"
+  },
+  {
+   "id": "03-06",
+   "claim_id": "c5",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "image",
+   "title": "Henry P. Davison",
+   "caption": "Henry P. Davison in a Bain News Service photograph dated 1915. He was a partner at J.P. Morgan and attended the 1910 meeting.",
+   "creator": "Bain News Service",
+   "date": "1915",
+   "source_url": "https://commons.wikimedia.org/wiki/File:H.P._Davison_LCCN2014705607.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/H.P._Davison_LCCN2014705607.tif/lossy-page1-1280px-H.P._Davison_LCCN2014705607.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bain News Service, 1915. Library of Congress, LCCN 2014705607. Public domain.",
+   "alt": "Henry P. Davison in a bowler hat, walking in a street with a cane"
+  },
+  {
+   "id": "03-07",
+   "claim_id": "c9",
+   "place_after": "The participants later described the meeting in print",
+   "type": "image",
+   "title": "Frank A. Vanderlip",
+   "caption": "Frank A. Vanderlip in a Bain News Service photograph dated 1917. President of National City Bank in 1910, he attended the meeting and later wrote about it.",
+   "creator": "Bain News Service",
+   "date": "1917",
+   "source_url": "https://commons.wikimedia.org/wiki/File:F.A._Vanderlip_LCCN2014705539.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/F.A._Vanderlip_LCCN2014705539.tif/lossy-page1-1280px-F.A._Vanderlip_LCCN2014705539.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bain News Service, 1917. Library of Congress, LCCN 2014705539. Public domain.",
+   "alt": "Portrait of Frank A. Vanderlip"
+  },
+  {
+   "id": "03-08",
+   "claim_id": "c8",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "image",
+   "title": "The Jekyll Island Clubhouse",
+   "caption": "The old clubhouse of the Jekyll Island Club, now a hotel, photographed in 2011. The club bought the island in 1886, and its members included J. P. Morgan, Marshall Field and William K. Vanderbilt.",
+   "creator": "Ebyabe",
+   "date": "August 19, 2011",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GA_Jekyll_Island_Club_HD_Clubhouse01.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/GA_Jekyll_Island_Club_HD_Clubhouse01.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Photo: Ebyabe, 2011, via Wikimedia Commons, CC BY-SA 3.0.",
+   "alt": "The old clubhouse on Jekyll Island, Georgia, now a hotel"
+  },
+  {
+   "id": "03-09",
+   "claim_id": "c9",
+   "place_after": "The participants later described the meeting in print",
+   "type": "document",
+   "title": "From Farm Boy to Financier",
+   "caption": "Frank Vanderlip's 1935 autobiography, in which he tells his own story of the meeting. Its table of contents lists a chapter titled \"A Conclave on Jekyll Island.\"",
+   "creator": "Frank A. Vanderlip",
+   "date": "1935",
+   "source_url": "https://archive.org/details/from-farm-boy-to-financier-by-frank-vanderlip",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Frank A. Vanderlip, From Farm Boy to Financier, 1935. Internet Archive.",
+   "alt": "Scanned 1935 autobiography of Frank A. Vanderlip"
+  },
+  {
+   "id": "03-10",
+   "claim_id": "c12",
+   "place_after": "The participants later described the meeting in print",
+   "type": "document",
+   "title": "Report of the National Monetary Commission",
+   "caption": "The January 1912 report of the National Monetary Commission, chaired by Nelson Aldrich. It includes the bill to incorporate a National Reserve Association, the final form of the Aldrich Plan. Congress did not pass it.",
+   "creator": "National Monetary Commission",
+   "date": "January 8, 1912",
+   "source_url": "https://fraser.stlouisfed.org/title/report-national-monetary-commission-4958",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Monetary Commission, January 8, 1912. FRASER, Federal Reserve Bank of St. Louis.",
+   "alt": "Catalog page for the 1912 National Monetary Commission report"
+  },
+  {
+   "id": "03-11",
+   "claim_id": "c15",
+   "place_after": "The resulting institution is neither federal in the constitutional",
+   "type": "image",
+   "title": "The twelve Federal Reserve districts, 1914",
+   "caption": "The twelve Federal Reserve districts as drawn in April 1914 by the Reserve Bank Organization Committee. Each has its own Reserve Bank, whose stock is held by member banks.",
+   "creator": "Reserve Bank Organization Committee",
+   "date": "April 2, 1914",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FederalReserveMap1914-US-RBOC.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/FederalReserveMap1914-US-RBOC.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Reserve Bank Organization Committee, April 1914. FRASER, via Wikimedia Commons. Public domain.",
+   "alt": "1914 map of the United States divided into twelve Federal Reserve districts"
+  },
+  {
+   "id": "03-12",
+   "claim_id": "c16",
+   "place_after": "The resulting institution is neither federal in the constitutional",
+   "type": "video",
+   "title": "How the Federal Reserve is structured",
+   "caption": "A St. Louis Fed page with a video on the System's structure. It says the seven Board members are nominated by the President and confirmed by the Senate, and that member banks hold Reserve Bank stock without the control that ordinary stock carries.",
+   "creator": "Federal Reserve Bank of St. Louis",
+   "date": "November 2018",
+   "source_url": "https://www.stlouisfed.org/open-vault/2018/november/is-federal-reserve-part-government",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Federal Reserve Bank of St. Louis, Open Vault blog, November 2018.",
+   "alt": "St. Louis Fed page with a video on the structure of the Federal Reserve"
+  },
+  {
+   "id": "03-13",
+   "claim_id": "c17",
+   "place_after": "The resulting institution is neither federal in the constitutional",
+   "type": "document",
+   "title": "Who owns the Federal Reserve?",
+   "caption": "The Federal Reserve Board's own answer to the question. It says the Board is not funded by congressional appropriations, is an agency of the federal government, and publishes independently audited financial statements.",
+   "creator": "Board of Governors of the Federal Reserve System",
+   "date": "Undated web page",
+   "source_url": "https://federalreserve.gov/faqs/about_14986.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Board of Governors of the Federal Reserve System.",
+   "alt": "Federal Reserve Board FAQ page on who owns the Federal Reserve"
+  },
+  {
+   "id": "03-14",
+   "claim_id": "c22",
+   "place_after": "J. P. Morgan’s shipping trust controlled the line that owned the Titanic",
+   "type": "image",
+   "title": "J. Pierpont Morgan on a pier",
+   "caption": "J. Pierpont Morgan, in the top hat, with others on a pier, in a photograph dated 1902 (identified here by sight; the Library's record does not say which man he is), the year he organized the International Mercantile Marine shipping combination. He reportedly had a booking on the Titanic's maiden voyage but stayed in France.",
+   "creator": "George Grantham Bain Collection",
+   "date": "1902",
+   "source_url": "https://commons.wikimedia.org/wiki/File:John_Pierpont_Morgan%2C_1837-1913_LCCN2004676426.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Pierpont_Morgan%2C_1837-1913_LCCN2004676426.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "George Grantham Bain Collection, 1902. Library of Congress, LCCN 2004676426. Public domain.",
+   "alt": "J. Pierpont Morgan, an older man with a moustache and top hat, with several other people on a pier"
+  },
+  {
+   "id": "03-15",
+   "claim_id": "c21",
+   "place_after": "J. P. Morgan’s shipping trust controlled the line that owned the Titanic",
+   "type": "document",
+   "title": "US Senate report on the Titanic",
+   "caption": "The 1912 US Senate inquiry report traces the ownership of the Titanic through the Oceanic Steam Navigation Co. to the International Mercantile Marine Co., an American corporation. It lists J. P. Morgan Jr. among that company's directors.",
+   "creator": "United States Senate",
+   "date": "1912",
+   "source_url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep02.php",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Senate inquiry report, 1912. Transcribed by the Titanic Inquiry Project.",
+   "alt": "Transcript of the US Senate report on the Titanic's ownership"
+  },
+  {
+   "id": "03-16",
+   "claim_id": "c23",
+   "place_after": "J. P. Morgan’s shipping trust controlled the line that owned the Titanic",
+   "type": "image",
+   "title": "John Jacob Astor",
+   "caption": "John Jacob Astor, the man with the moustache, leaning from a train window in a Bain News Service photograph dated 1909. He died in the sinking of the Titanic in April 1912.",
+   "creator": "Bain News Service",
+   "date": "1909",
+   "source_url": "https://commons.wikimedia.org/wiki/File:J.J._Astor%2C_leaning_from_train_window_LCCN2014683815.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/J.J._Astor%2C_leaning_from_train_window_LCCN2014683815.tif/lossy-page1-1280px-J.J._Astor%2C_leaning_from_train_window_LCCN2014683815.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bain News Service, 1909. Library of Congress, LCCN 2014683815. Public domain.",
+   "alt": "John Jacob Astor, with a moustache and straw hat, leaning from a train window behind a blurred young man"
+  },
+  {
+   "id": "03-17",
+   "claim_id": "c6",
+   "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
+   "type": "document",
+   "title": "The Meeting at Jekyll Island",
+   "caption": "The Federal Reserve's own history site describes the 1910 meeting: six men in Aldrich's private train car, first names only, and a duck hunt as the cover story. It says the 1913 Act closely resembled their plan in technical details but not in political control.",
+   "creator": "Gary Richardson and Jessie Romero, Federal Reserve History",
+   "date": "December 4, 2015",
+   "source_url": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Federal Reserve History, The Meeting at Jekyll Island.",
+   "alt": "Federal Reserve History essay on the Jekyll Island meeting"
+  },
+  {
+   "id": "03-18",
+   "claim_id": "c10",
+   "place_after": "The participants later described the meeting in print",
+   "type": "document",
+   "title": "Vanderlip's account in The Saturday Evening Post",
+   "caption": "An excerpt from Frank Vanderlip's account in the February 9, 1935 issue of The Saturday Evening Post. He says the men were told to leave their last names behind, and that the meeting laid the essential lines of what became the Federal Reserve Act.",
+   "creator": "Frank A. Vanderlip and Boyden Sparkes",
+   "date": "February 9, 1935; excerpt posted August 2021",
+   "source_url": "https://www.saturdayeveningpost.com/2021/08/our-best-reporting-from-farm-boy-to-financier-stories-of-railroad-moguls/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Frank A. Vanderlip and Boyden Sparkes, The Saturday Evening Post, February 9, 1935.",
+   "alt": "Saturday Evening Post page with an excerpt of Vanderlip's 1935 article"
+  },
+  {
+   "id": "03-19",
+   "claim_id": "c18",
+   "place_after": "The resulting institution is neither federal in the constitutional",
+   "type": "document",
+   "title": "Testimony on audits of the Federal Reserve",
+   "caption": "Federal Reserve General Counsel Scott Alvarez told a House committee on September 25, 2009 that Congress had excluded monetary policy and dealings with foreign central banks from GAO audits. He also said an outside accounting firm audits the Fed's financial statements every year.",
+   "creator": "Scott G. Alvarez, Board of Governors of the Federal Reserve System",
+   "date": "September 25, 2009",
+   "source_url": "https://www.federalreserve.gov/newsevents/testimony/alvarez20090925a.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Scott G. Alvarez, testimony, September 25, 2009. Board of Governors of the Federal Reserve System.",
+   "alt": "Federal Reserve Board page with 2009 testimony on audits of the Fed"
+  }
+ ]
+}
