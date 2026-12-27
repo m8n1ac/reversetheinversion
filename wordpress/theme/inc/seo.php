@@ -7,6 +7,7 @@ add_filter('document_title_parts', function (array $parts): array {
     $title = match (true) {
         is_front_page() => 'Home',
         is_post_type_archive('entry') => 'Archive',
+        is_post_type_archive('video') => 'Media',
         default => $parts['title'],
     };
     $entry = is_singular('entry') ? 'Entry ' . rti_pad(get_queried_object()->menu_order) : '';
@@ -20,6 +21,7 @@ function rti_description(): string {
     if (is_post_type_archive('entry')) return "All {$entries()} entries of the Reverse the Inversion archive. Alternative historical accounts in structured entries.";
     if (is_tax('entry_theme')) return rti_plural(get_queried_object()->count, 'Reverse the Inversion entry', 'Reverse the Inversion entries') . ' on ' . mb_strtolower(get_queried_object()->name) . '.';
     if (is_home()) return 'The Reverse the Inversion blog.';
+    if (is_post_type_archive('video')) return 'The Reverse the Inversion video blog.';
     if (is_singular()) return wp_strip_all_tags(get_the_excerpt(get_queried_object()));
     return get_bloginfo('description');
 }
@@ -132,7 +134,7 @@ add_filter('wp_sitemaps_add_provider', fn($provider, $name) => $name === 'users'
 add_filter('wp_sitemaps_taxonomies', fn($t) => array_diff_key($t, ['category' => 1, 'post_tag' => 1]));
 add_action('init', fn() => wp_register_sitemap_provider('archive', new class extends WP_Sitemaps_Provider {
     public function __construct() { $this->name = 'archive'; $this->object_type = 'archive'; }
-    public function get_url_list($page_num, $object_subtype = '') { return [['loc' => home_url('/episodes/')]]; }
+    public function get_url_list($page_num, $object_subtype = '') { return [['loc' => home_url('/episodes/')], ['loc' => home_url('/media/')]]; }
     public function get_max_num_pages($object_subtype = '') { return 1; }
 }));
 // The old sitemap addresses lead to the new one.
