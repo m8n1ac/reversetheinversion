@@ -1,0 +1,370 @@
+{
+ "claims": [
+  {
+   "id": "c3",
+   "text": "MKUltra was authorized in April 1953 under Director Allen Dulles and ran into the 1960s"
+  },
+  {
+   "id": "c4",
+   "text": "succeeded by MKSearch"
+  },
+  {
+   "id": "c5",
+   "text": "It comprised at least one hundred and forty-nine subprojects distributed across some eighty institutions"
+  },
+  {
+   "id": "c6",
+   "text": "the majority of which did not know the source of their funding, which arrived through intermediary foundations"
+  },
+  {
+   "id": "c9",
+   "text": "electroconvulsive treatment at multiples of standard voltage"
+  },
+  {
+   "id": "c10",
+   "text": "The objective was the reliable interrogation of an unwilling subject and the alteration of behavior"
+  },
+  {
+   "id": "c11",
+   "text": "Subjects included psychiatric patients, prisoners"
+  },
+  {
+   "id": "c15",
+   "text": "Under Operation Midnight Climax the Agency ran safehouses in San Francisco and New York"
+  },
+  {
+   "id": "c17",
+   "text": "Dr. Frank Olson, an Army scientist, was administered LSD without his knowledge at a 1953 retreat and died nine days later in a fall from a New York hotel window"
+  },
+  {
+   "id": "c18",
+   "text": "His family was told it was suicide"
+  },
+  {
+   "id": "c20",
+   "text": "received a congressional settlement and an apology from the President"
+  },
+  {
+   "id": "c21",
+   "text": "In 1973, as the Watergate investigations advanced, Director Richard Helms ordered all MKUltra files destroyed"
+  },
+  {
+   "id": "c22",
+   "text": "Sidney Gottlieb, who had directed the program from its inception, carried out the order"
+  },
+  {
+   "id": "c23",
+   "text": "Seven boxes of records, mostly financial, had been misfiled in a financial records depository and escaped the destruction order"
+  },
+  {
+   "id": "c30",
+   "text": "The Supreme Court held in CIA v. Sims in 1985 that the Agency was not required to disclose the identities of the institutions and researchers involved"
+  }
+ ],
+ "items": [
+  {
+   "id": "18-01",
+   "claim_id": "c5",
+   "place_after": "MKUltra is generally remembered as a brief episode of Cold War excess",
+   "type": "document",
+   "title": "1977 Senate hearing on MKULTRA, title page",
+   "caption": "Title page of the August 3, 1977 joint Senate hearing. In it, CIA Director Stansfield Turner reported 149 MKULTRA subprojects and 80 institutions, and said most of the people and institutions involved were not aware of CIA sponsorship. Its list of subprojects includes hypnosis.",
+   "creator": "US Senate Select Committee on Intelligence and Subcommittee on Health and Scientific Research",
+   "date": "August 3, 1977",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ProjectMKULTRA_Senate_Report.pdf?page=1",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ProjectMKULTRA_Senate_Report.pdf/page1-1280px-ProjectMKULTRA_Senate_Report.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Senate, August 3, 1977. Public domain.",
+   "alt": "Title page of the 1977 joint Senate hearing on Project MKULTRA"
+  },
+  {
+   "id": "18-02",
+   "claim_id": "c3",
+   "place_after": "MKUltra was authorized in April 1953 under Director Allen Dulles",
+   "type": "image",
+   "title": "Allen Dulles",
+   "caption": "Allen Dulles, the Director of Central Intelligence who approved MKULTRA on April 13, 1953, according to the Supreme Court's opinion in CIA v. Sims.",
+   "creator": "US Government",
+   "date": "Not stated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Allen_w_dulles.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Allen_w_dulles.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Government. National Archives, 306-PS-59-17740. Public domain.",
+   "alt": "Portrait photograph of Allen Dulles"
+  },
+  {
+   "id": "18-18",
+   "claim_id": "c4",
+   "place_after": "MKUltra was authorized in April 1953 under Director Allen Dulles",
+   "type": "document",
+   "title": "Defense Department memo on MKSEARCH, 1977",
+   "caption": "A September 20, 1977 memo from the Defense Department's General Counsel to the Secretary of Defense. It says MKSEARCH \"was apparently a successor project to MKULTRA,\" begun in 1965 and ended in 1973.",
+   "creator": "Office of the General Counsel, US Department of Defense",
+   "date": "September 20, 1977",
+   "source_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Other/02-A-0846_RELEASE.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Department of Defense General Counsel, September 20, 1977. DoD FOIA Reading Room.",
+   "alt": "Defense Department memo on CIA-linked drug experiments"
+  },
+  {
+   "id": "18-03",
+   "claim_id": "c6",
+   "place_after": "MKUltra was authorized in April 1953 under Director Allen Dulles",
+   "type": "document",
+   "title": "Subproject 35 memorandum, 1954",
+   "caption": "A November 15, 1954 CIA memo on Subproject 35. It proposed paying for part of a Georgetown University Hospital research wing through the Geschickter Fund for Medical Research, used as a cut-out to hide the CIA's role.",
+   "creator": "CIA Technical Services Staff",
+   "date": "November 15, 1954",
+   "source_url": "https://nsarchive.gwu.edu/document/32726-document-11-memorandum-director-central-intelligence-project-mkultra-subproject-35",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "CIA Technical Services Staff, November 15, 1954. National Security Archive, George Washington University.",
+   "alt": "CIA memorandum on MKULTRA Subproject 35"
+  },
+  {
+   "id": "18-04",
+   "claim_id": "c10",
+   "place_after": "The methods under study included LSD and other compounds",
+   "type": "document",
+   "title": "Inspector General's report on MKULTRA, 1963",
+   "caption": "The CIA Inspector General's July 26, 1963 report on MKULTRA. It says Allen Dulles authorized the program in 1953 and describes research into materials usable \"in clandestine operations to control human behavior.\"",
+   "creator": "John S. Earman, CIA Inspector General",
+   "date": "July 26, 1963",
+   "source_url": "https://nsarchive.gwu.edu/document/32731-document-16-john-s-earman-inspector-general-us-central-intelligence-agency-report",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "John S. Earman, CIA Inspector General, July 26, 1963. National Security Archive, George Washington University.",
+   "alt": "CIA Inspector General report on MKULTRA"
+  },
+  {
+   "id": "18-05",
+   "claim_id": "c9",
+   "place_after": "The methods under study included LSD and other compounds",
+   "type": "document",
+   "title": "MKULTRA in Montreal",
+   "caption": "The Canadian Encyclopedia on the experiments at Montreal's Allan Memorial Institute, where some patients received electroshock \"at up to 75 times the normal intensity,\" along with sensory deprivation and long drug-induced sleep.",
+   "creator": "The Canadian Encyclopedia",
+   "date": "Not stated",
+   "source_url": "https://thecanadianencyclopedia.ca/en/article/mkultra",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Canadian Encyclopedia.",
+   "alt": "Encyclopedia article on MKULTRA experiments in Montreal"
+  },
+  {
+   "id": "18-06",
+   "claim_id": "c11",
+   "place_after": "Subjects included psychiatric patients, prisoners, terminal cancer patients",
+   "type": "document",
+   "title": "Subproject 47 memorandum, 1956",
+   "caption": "Sidney Gottlieb's June 7, 1956 memo approving Subproject 47, led by Carl Pfeiffer of Emory University, who experimented on prisoners at the federal penitentiary in Atlanta. Its aims included an \"anti-interrogation drug.\"",
+   "creator": "Sidney Gottlieb, CIA Technical Services Section",
+   "date": "June 7, 1956",
+   "source_url": "https://nsarchive.gwu.edu/document/32728-document-13-memorandum-record-sidney-gottlieb-chief-technical-services-section",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Sidney Gottlieb, CIA Technical Services Section, June 7, 1956. National Security Archive, George Washington University.",
+   "alt": "CIA memorandum on MKULTRA Subproject 47"
+  },
+  {
+   "id": "18-07",
+   "claim_id": "c15",
+   "place_after": "Subjects included psychiatric patients, prisoners, terminal cancer patients",
+   "type": "document",
+   "title": "Safehouse accounting memorandum, 1956",
+   "caption": "An August 17, 1956 memo by Sidney Gottlieb on Subproject 42, a CIA safehouse run by federal narcotics agent George White. Gottlieb argued that the nature of the work made it impractical to require receipts.",
+   "creator": "Sidney Gottlieb, CIA Technical Services Staff",
+   "date": "August 17, 1956",
+   "source_url": "https://nsarchive.gwu.edu/document/32729-document-14-memorandum-record-sidney-gottlieb-chief-technical-services-staff",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Sidney Gottlieb, CIA Technical Services Staff, August 17, 1956. National Security Archive, George Washington University.",
+   "alt": "CIA memorandum on safehouse expenses"
+  },
+  {
+   "id": "18-08",
+   "claim_id": "c15",
+   "place_after": "Subjects included psychiatric patients, prisoners, terminal cancer patients",
+   "type": "image",
+   "title": "George Hunter White, 1947",
+   "caption": "George Hunter White in his office in 1947. The National Security Archive says Sidney Gottlieb later hired White, a federal narcotics agent, to run CIA safehouses in New York City and San Francisco.",
+   "creator": "Federal Bureau of Narcotics",
+   "date": "1947",
+   "source_url": "https://commons.wikimedia.org/wiki/File:George_H._White_1947.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/George_H._White_1947.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Federal Bureau of Narcotics, 1947. Public domain.",
+   "alt": "George Hunter White posing in his office in 1947"
+  },
+  {
+   "id": "18-09",
+   "claim_id": "c17",
+   "place_after": "Dr. Frank Olson, an Army scientist, was administered LSD",
+   "type": "document",
+   "title": "Statement of Olson's supervisor, 1953",
+   "caption": "Vincent Ruwet, Frank Olson's supervisor, wrote this statement on December 1, 1953. It dates the experiment to November 19 and the news of Olson's death to November 28. Olson was secretly given LSD at Deep Creek Lake, Maryland.",
+   "creator": "Vincent L. Ruwet, Army Chemical Corps",
+   "date": "December 1, 1953",
+   "source_url": "https://nsarchive.gwu.edu/document/32724-document-09-statement-vincent-l-ruwet-frank-olson-death-december-1-1953",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Vincent L. Ruwet, Army Chemical Corps, December 1, 1953. National Security Archive, George Washington University.",
+   "alt": "Statement by Vincent Ruwet about Frank Olson"
+  },
+  {
+   "id": "18-10",
+   "claim_id": "c20",
+   "place_after": "Dr. Frank Olson, an Army scientist, was administered LSD",
+   "type": "document",
+   "title": "White House statement on the Olson family, 1975",
+   "caption": "The White House statement of July 21, 1975. President Ford met Frank Olson's family, \"expressed the sympathy of the American people and apologized on behalf of the U.S. Government.\"",
+   "creator": "Office of the White House Press Secretary",
+   "date": "July 21, 1975",
+   "source_url": "https://www.fordlibrarymuseum.gov/library/document/0248/whpr19750721-007.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "White House Press Secretary, July 21, 1975. Gerald R. Ford Presidential Library.",
+   "alt": "White House press statement about the Olson family"
+  },
+  {
+   "id": "18-11",
+   "claim_id": "c18",
+   "place_after": "Dr. Frank Olson, an Army scientist, was administered LSD",
+   "type": "document",
+   "title": "The Olson relief act, 1976",
+   "caption": "White House file on S. 3035, signed October 12, 1976, which gave Frank Olson's widow and children $750,000. It says they were led to believe his death was an \"unexplained suicide\" until the Rockefeller Commission report of June 1975. His sons later disputed that he jumped.",
+   "creator": "The White House",
+   "date": "October 12, 1976",
+   "source_url": "https://www.fordlibrarymuseum.gov/library/document/0055/1669605.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The White House, October 1976. Gerald R. Ford Presidential Library.",
+   "alt": "White House file on the bill for the relief of the Olson family"
+  },
+  {
+   "id": "18-12",
+   "claim_id": "c21",
+   "place_after": "In 1973, as the Watergate investigations advanced",
+   "type": "image",
+   "title": "CIA Director Richard Helms, 1968",
+   "caption": "CIA Director Richard Helms and Ambassador Walworth Barbour in the White House Cabinet Room, March 27, 1968. Five years later, MKULTRA records were destroyed on orders attributed to Helms.",
+   "creator": "Yoichi Okamoto",
+   "date": "March 27, 1968",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Advisors,_CIA_Director_Richard_Helms_-_NARA_-_192536.tif",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Advisors%2C_CIA_Director_Richard_Helms_-_NARA_-_192536.tif/lossy-page1-1280px-Advisors%2C_CIA_Director_Richard_Helms_-_NARA_-_192536.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Yoichi Okamoto, March 27, 1968. National Archives, NAID 192536. Public domain.",
+   "alt": "Richard Helms and Walworth Barbour in the White House Cabinet Room"
+  },
+  {
+   "id": "18-13",
+   "claim_id": "c21",
+   "place_after": "In 1973, as the Watergate investigations advanced",
+   "type": "document",
+   "title": "\"Destruction of Records on Drugs and Toxins,\" 1975",
+   "caption": "An October 20, 1975 memo by the CIA's Inspector General on the search for MKULTRA and MKNAOMI records. The National Security Archive says many were destroyed in 1973 on the orders of Richard Helms and Sidney Gottlieb.",
+   "creator": "Donald F. Chamberlain, CIA Inspector General",
+   "date": "October 20, 1975",
+   "source_url": "https://nsarchive.gwu.edu/document/32733-document-18-memorandum-donald-f-chamberlain-inspector-general-us-central",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Donald F. Chamberlain, CIA Inspector General, October 20, 1975. National Security Archive, George Washington University.",
+   "alt": "CIA memorandum on the destruction of drug and toxin records"
+  },
+  {
+   "id": "18-14",
+   "claim_id": "c22",
+   "place_after": "In 1973, as the Watergate investigations advanced",
+   "type": "image",
+   "title": "Sidney Gottlieb",
+   "caption": "Sidney Gottlieb, who oversaw the MKULTRA behavior control programs, in what the National Security Archive describes as a CIA staff photo.",
+   "creator": "US Federal Government",
+   "date": "Not stated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sidney_Gottlieb_photo.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sidney_Gottlieb_photo.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Federal Government. Public domain.",
+   "alt": "Portrait photograph of Sidney Gottlieb"
+  },
+  {
+   "id": "18-15",
+   "claim_id": "c23",
+   "place_after": "What survived did so by accident.",
+   "type": "document",
+   "title": "Turner's account of the seven boxes",
+   "caption": "CIA Director Stansfield Turner's 1977 testimony. He says seven boxes, sent to a records center by the Budget and Fiscal Section in 1970, escaped destruction, were found through Freedom of Information Act requests, and were \"finance folders.\"",
+   "creator": "US Senate",
+   "date": "August 3, 1977",
+   "source_url": "https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Senate Select Committee on Intelligence, 1977.",
+   "alt": "Printed Senate hearing with testimony by Stansfield Turner"
+  },
+  {
+   "id": "18-16",
+   "claim_id": "c23",
+   "place_after": "The surviving material is overwhelmingly financial",
+   "type": "video",
+   "title": "House hearing on MKULTRA, 2026",
+   "caption": "A House Oversight hearing on MKULTRA, June 30, 2026, with authors Stephen Kinzer and Tom O'Neill among the witnesses. The chair's opening remarks cover Helms's 1973 order and the seven boxes of financial records found in 1977.",
+   "creator": "House Committee on Oversight and Government Reform",
+   "date": "June 30, 2026",
+   "source_url": "https://www.youtube.com/watch?v=6uupR54Euys",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/6uupR54Euys",
+   "delivery": "embed",
+   "credit_line": "GOP Oversight, YouTube, June 30, 2026.",
+   "alt": "Video of a House hearing on the MKULTRA project"
+  },
+  {
+   "id": "18-17",
+   "claim_id": "c30",
+   "place_after": "No individual was prosecuted.",
+   "type": "document",
+   "title": "CIA v. Sims, 1985",
+   "caption": "The Supreme Court's 1985 opinion in CIA v. Sims. It let the CIA withhold the names of MKULTRA researchers and their institutions. It also notes that the agency had released the names of 59 institutions that agreed to it.",
+   "creator": "Supreme Court of the United States",
+   "date": "1985",
+   "source_url": "https://www.govinfo.gov/content/pkg/USREPORTS-471/pdf/USREPORTS-471-159.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "CIA v. Sims, 471 U.S. 159 (1985). GovInfo.",
+   "alt": "Supreme Court opinion in CIA v. Sims"
+  },
+  {
+   "id": "18-x1",
+   "claim_id": "c22",
+   "place_after": "In 1973, as the Watergate investigations advanced",
+   "type": "x_post",
+   "title": "Testimony of the MKULTRA chief",
+   "caption": "The National Security Archive posted on October 30, 2025 its publication of the once top secret testimony of the CIA's MKULTRA chief. The Archive's next post in the thread identifies him as Gottlieb and dates the Senate testimony to October 1975.",
+   "creator": "@NSArchive",
+   "date": "October 30, 2025",
+   "source_url": "https://x.com/NSArchive/status/1983949243737133267",
+   "file_url": "",
+   "embed_url": "https://x.com/NSArchive/status/1983949243737133267",
+   "delivery": "embed",
+   "credit_line": "National Security Archive (@NSArchive) on X, October 30, 2025.",
+   "alt": "National Security Archive post titled The Top Secret Testimony of CIA's MKULTRA Chief, with a photo of two seated men."
+  }
+ ]
+}

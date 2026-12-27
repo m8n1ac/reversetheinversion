@@ -1,0 +1,419 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "By November one dollar was worth 4.2 trillion marks"
+  },
+  {
+   "id": "c2",
+   "text": "The regime paid arms makers with \"Mefo\" bills, which a Reichsbank director testified were \"used exclusively for financing rearmament\" and allowed for secrecy in the early years."
+  },
+  {
+   "id": "c5",
+   "text": "General Motors, whose Opel unit was Germany's other large American-owned carmaker"
+  },
+  {
+   "id": "c10",
+   "text": "The regime answered with its own nationwide boycott of Jewish businesses on April 1."
+  },
+  {
+   "id": "c12",
+   "text": "SS officer Alfred Naujocks swore at Nuremberg that around August 10, 1939, Reinhard Heydrich ordered him to simulate a Polish attack on the radio station at Gleiwitz."
+  },
+  {
+   "id": "c13",
+   "text": "At 8 p.m. on August 31 his men seized the station, broadcast a short speech, fired some pistol shots and left."
+  },
+  {
+   "id": "c14",
+   "text": "The next day Germany and the Soviet Union signed a secret protocol drawing a line across Poland along the rivers Narew, Vistula and San"
+  },
+  {
+   "id": "c15",
+   "text": "Germany invaded on September 1 and the Soviet Union on September 17"
+  },
+  {
+   "id": "c16",
+   "text": "Britain and France declared war on Germany alone."
+  },
+  {
+   "id": "c17",
+   "text": "A Navy intelligence memo of October 1940 listed steps that might lead Japan \"to commit an overt act of war\""
+  },
+  {
+   "id": "c18",
+   "text": "A 1995 Defense Department review found that intelligence on Japanese interest in ship positions at Pearl Harbor was not passed to the commanders there"
+  },
+  {
+   "id": "c20",
+   "text": "On October 3 the American political adviser in Germany cabled that Patton and his staff \"might not be in sympathy with some features of our policy\" and that he was being relieved of the Third Army"
+  },
+  {
+   "id": "c22",
+   "text": "On December 9, 1945, an Army truck turned across the path of his car near Mannheim."
+  },
+  {
+   "id": "c23",
+   "text": "He was paralyzed from the neck down and died of an embolism on December 21"
+  },
+  {
+   "id": "c24",
+   "text": "About 2.7 million were killed in five killing centers"
+  },
+  {
+   "id": "c25",
+   "text": "The figure rests on the perpetrators' own records together with prewar and postwar population data."
+  },
+  {
+   "id": "c26",
+   "text": "Gerhart Riegner of the World Jewish Congress cabled from Geneva that the Jews of occupied Europe were to be \"exterminated.\""
+  },
+  {
+   "id": "c27",
+   "text": "On December 17, 1942, the Allied governments said it publicly."
+  },
+  {
+   "id": "c29",
+   "text": "Their report of January 13, 1944, titled \"Report to the Secretary on the Acquiescence of This Government in the Murder of the Jews,\""
+  }
+ ],
+ "items": [
+  {
+   "id": "31-01",
+   "claim_id": "c1",
+   "place_after": "Germany had paid for the First World War largely by borrowing at home",
+   "type": "image",
+   "title": "A 500 billion mark banknote, 1923",
+   "caption": "A Reichsbank note for 500 billion marks, issued in 1923. At the November rate of 4.2 trillion marks to the dollar, it was worth about 12 cents.",
+   "creator": "Reichsbankdirektorium Berlin; image by Godot13",
+   "date": "1923",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GER-124a-Reichsbanknote-500_Billion_Mark_(1923).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/GER-124a-Reichsbanknote-500_Billion_Mark_%281923%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Reichsbank, 1923. Image by Godot13, Wikimedia Commons. Public domain.",
+   "alt": "German banknote from 1923 with a face value of 500 billion marks"
+  },
+  {
+   "id": "31-02",
+   "claim_id": "c2",
+   "place_after": "Unemployment did fall below 1 million by 1937",
+   "type": "image",
+   "title": "Hjalmar Schacht with Hitler, 1936",
+   "caption": "Hjalmar Schacht, center, and Adolf Hitler, right, with two other men in 1936. Schacht was then Economics Minister and Reichsbank president. The archive says he and Hitler were meeting about the economic situation.",
+   "creator": "Unknown photographer",
+   "date": "1936",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R98364,_Hjalmar_Schacht,_Adolf_Hitler.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bundesarchiv_Bild_183-R98364%2C_Hjalmar_Schacht%2C_Adolf_Hitler.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-R98364 / Unknown photographer / CC BY-SA 3.0 DE.",
+   "alt": "Hjalmar Schacht in a dark suit, center, and Hitler in uniform, right, with two other men in 1936"
+  },
+  {
+   "id": "31-03",
+   "claim_id": "c2",
+   "place_after": "Unemployment did fall below 1 million by 1937",
+   "type": "document",
+   "title": "Deposition on the Mefo bills",
+   "caption": "A deposition of November 2, 1945 in the Nuremberg evidence files. It says Mefo bills \"were used exclusively for financing rearmament,\" allowed secrecy in the early years, and stood at 12 billion marks in March 1938.",
+   "creator": "Emil Puhl",
+   "date": "November 2, 1945",
+   "source_url": "https://nuremberg.law.harvard.edu/documents/2138-deposition-on-schachts-funding?mode=text",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Evidence document EC-436. Harvard Law School Library, Nuremberg Trials Project.",
+   "alt": "Text of a 1945 deposition about the financing of German rearmament"
+  },
+  {
+   "id": "31-04",
+   "claim_id": "c5",
+   "place_after": "A US Army investigator reported in September 1945",
+   "type": "image",
+   "title": "Opel truck factory, Brandenburg, 1936",
+   "caption": "The end of the assembly line at Adam Opel AG's new truck factory in Brandenburg, 1936. Opel was owned by General Motors.",
+   "creator": "Unknown photographer (Scherl)",
+   "date": "1936",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2007-0910-500,_Brandenburg,_Lkw-Produktion.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bundesarchiv_Bild_183-2007-0910-500%2C_Brandenburg%2C_Lkw-Produktion.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-2007-0910-500 / Unknown photographer (Scherl) / CC BY-SA 3.0 DE.",
+   "alt": "Trucks at the end of an assembly line in the Opel factory at Brandenburg in 1936"
+  },
+  {
+   "id": "31-05",
+   "claim_id": "c10",
+   "place_after": "The order of events runs the other way.",
+   "type": "image",
+   "title": "Boycott posters, Berlin, April 1, 1933",
+   "caption": "Nazis put up posters at a Jewish-owned shop in Berlin on April 1, 1933. This boycott was part of the Nazi regime's organized persecution of Jews. The Nazis' own words on the poster were \"Germans, defend yourselves, do not buy from Jews.\"",
+   "creator": "Georg Pahl",
+   "date": "April 1, 1933",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468,_Berlin,_NS-Boykott_gegen_jüdische_Geschäfte.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 102-14468 / Georg Pahl / CC BY-SA 3.0 DE.",
+   "alt": "Uniformed Nazis at a shop window with a boycott poster against Jewish businesses, Berlin, 1933"
+  },
+  {
+   "id": "31-07",
+   "claim_id": "c13",
+   "place_after": "SS officer Alfred Naujocks swore at Nuremberg",
+   "type": "image",
+   "title": "The base of the Gliwice radio tower",
+   "caption": "The base of the wooden radio tower at Gliwice, Poland, in 2018. The city was Gleiwitz, Germany, in 1939, when the attack on its radio station was staged. This modern photograph shows the place, not the event.",
+   "creator": "Gallery Zbigniew Wąsiel",
+   "date": "October 12, 2018",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gliwice_Radio_Tower..JPG",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Gliwice_Radio_Tower..JPG",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Gallery Zbigniew Wąsiel, 2018. Wikimedia Commons. CC BY 4.0.",
+   "alt": "Base of the wooden radio tower at Gliwice behind a gate"
+  },
+  {
+   "id": "31-08",
+   "claim_id": "c12",
+   "place_after": "SS officer Alfred Naujocks swore at Nuremberg",
+   "type": "document",
+   "title": "The Naujocks affidavit",
+   "caption": "Alfred Naujocks's sworn statement, made on November 20, 1945, about the evening of August 31, 1939. It records Heydrich's order, the words \"Practical proof is needed,\" the attack at 8 o'clock, and the code name \"Canned Goods.\"",
+   "creator": "Alfred Naujocks",
+   "date": "November 20, 1945",
+   "source_url": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Evidence document 2751-PS. Harvard Law School Library, Nuremberg Trials Project.",
+   "alt": "Text of the 1945 affidavit of Alfred Naujocks"
+  },
+  {
+   "id": "31-09",
+   "claim_id": "c14",
+   "place_after": "The next day Germany and the Soviet Union signed a secret protocol",
+   "type": "image",
+   "title": "Stalin and Ribbentrop, August 23, 1939",
+   "caption": "Joseph Stalin and German Foreign Minister Joachim von Ribbentrop shake hands in the Kremlin on August 23, 1939, after the signing of the nonaggression pact. The secret protocol carried the same date.",
+   "creator": "Helmut Laux",
+   "date": "August 23, 1939",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bundesarchiv_Bild_183-H27337%2C_Moskau%2C_Stalin_und_Ribbentrop_im_Kreml.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-H27337 / Helmut Laux / CC BY-SA 3.0 DE.",
+   "alt": "Stalin and Ribbentrop shaking hands in the Kremlin in August 1939"
+  },
+  {
+   "id": "31-10",
+   "claim_id": "c15",
+   "place_after": "The next day Germany and the Soviet Union signed a secret protocol",
+   "type": "image",
+   "title": "German and Soviet officers at Brest-Litovsk",
+   "caption": "German General Heinz Guderian, center, and Soviet Brigadier General Semyon Krivoshein, right, at a joint parade in Brest-Litovsk, Poland, on September 22, 1939, five days after the Soviet invasion.",
+   "creator": "Gutjahr",
+   "date": "September 22, 1939",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-121-0011A-22,_Polen,_Siegesparade,_Guderian,_Kriwoschein.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bundesarchiv_Bild_101I-121-0011A-22%2C_Polen%2C_Siegesparade%2C_Guderian%2C_Kriwoschein.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 101I-121-0011A-22 / Gutjahr / CC BY-SA 3.0 DE.",
+   "alt": "German and Soviet officers standing together at a parade in Brest-Litovsk in 1939"
+  },
+  {
+   "id": "31-11",
+   "claim_id": "c16",
+   "place_after": "The next day Germany and the Soviet Union signed a secret protocol",
+   "type": "video",
+   "title": "Newsreel: Europe at War, September 4, 1939",
+   "caption": "A Universal newsreel dated September 4, 1939. Part 1, which has no sound, covers Germany's invasion of Poland and the British and French declarations of war. Part 2 has President Roosevelt's neutrality speech, without narration.",
+   "creator": "Universal Studios",
+   "date": "September 4, 1939",
+   "source_url": "https://archive.org/details/1939-09-04_Special_Release_Europe_At_War",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/1939-09-04_Special_Release_Europe_At_War",
+   "delivery": "embed",
+   "credit_line": "Universal Newsreel, September 4, 1939. Internet Archive. Public domain.",
+   "alt": "Black and white newsreel about the start of war in Europe in 1939",
+   "preview": "plain"
+  },
+  {
+   "id": "31-12",
+   "claim_id": "c17",
+   "place_after": "The first version is too simple.",
+   "type": "document",
+   "title": "The McCollum memo, October 1940",
+   "caption": "A page of the October 1940 memo by A. H. McCollum of naval intelligence. After eight suggested steps, it says that if Japan \"could be led to commit an overt act of war, so much the better.\" The red underlining was added on this copy.",
+   "creator": "A. H. McCollum, US Navy",
+   "date": "October 1940",
+   "source_url": "https://commons.wikimedia.org/wiki/File:McCollum_memo_Page4.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/McCollum_memo_Page4.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "A. H. McCollum, US Navy, October 1940. Wikimedia Commons. Public domain.",
+   "alt": "Typed 1940 Navy memo page listing eight steps toward Japan, with one sentence underlined in red"
+  },
+  {
+   "id": "31-13",
+   "claim_id": "c18",
+   "place_after": "The first version is too simple.",
+   "type": "document",
+   "title": "The Dorn memorandum, December 15, 1995",
+   "caption": "The 1995 Defense Department review. It says Washington did not tell the Hawaii commanders that Japanese agents had been told to report \"the precise location of ships at Pearl Harbor,\" and that responsibility \"should be broadly shared.\"",
+   "creator": "Edwin Dorn, US Department of Defense",
+   "date": "December 15, 1995",
+   "source_url": "https://www.ibiblio.org/pha/pha/dorn/dornmemo.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Edwin Dorn, Department of Defense, December 15, 1995. Transcription at ibiblio.",
+   "alt": "Text of a 1995 Defense Department memorandum on Pearl Harbor"
+  },
+  {
+   "id": "31-14",
+   "claim_id": "c20",
+   "place_after": "The dismissal is documented, and so is the reason.",
+   "type": "document",
+   "title": "Murphy's telegram on Patton",
+   "caption": "Robert Murphy's telegram from Berlin to the Secretary of State, October 3, 1945. It says Patton and his staff \"might not be in sympathy with some features of our policy, especially de-Nazification,\" and that he \"is being relieved of the command of the Third Army.\"",
+   "creator": "Robert Murphy, US Political Adviser for Germany",
+   "date": "October 3, 1945",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1945v03/d720",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Robert Murphy, October 3, 1945. Foreign Relations of the United States, 1945, vol. III, document 720.",
+   "alt": "Text of a 1945 State Department telegram about General Patton"
+  },
+  {
+   "id": "31-15",
+   "claim_id": "c22",
+   "place_after": "On December 9, 1945, an Army truck turned",
+   "type": "image",
+   "title": "Under the hood of Patton's Cadillac",
+   "caption": "A museum curator points out engine parts of the 1938 Cadillac in which Patton was fatally injured on December 9, 1945. The US Army photo, from 2012, says the front end was replaced after the accident.",
+   "creator": "Capt. Olivia Cobiskey, US Army",
+   "date": "February 13, 2012",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1938_Cadillac_Model_75_DVIDS529055.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1938_Cadillac_Model_75_DVIDS529055.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Army photo by Capt. Olivia Cobiskey, 2012, DVIDS 529055. Public domain.",
+   "alt": "A gloved hand pointing to engine parts of the 1938 Cadillac"
+  },
+  {
+   "id": "31-16",
+   "claim_id": "c23",
+   "place_after": "On December 9, 1945, an Army truck turned",
+   "type": "video",
+   "title": "Patton's funeral, December 23, 1945",
+   "caption": "US Army film of General Patton's funeral on December 23, 1945, two days after his death. It opens with a view of the hospital in Heidelberg, then shows the street scenes and the procession.",
+   "creator": "United States Army",
+   "date": "December 23, 1945",
+   "source_url": "https://archive.org/details/PattonFuneral",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/PattonFuneral",
+   "delivery": "embed",
+   "credit_line": "US Army, December 1945. Internet Archive. Public domain.",
+   "alt": "Black and white film of a military funeral procession in 1945"
+  },
+  {
+   "id": "31-17",
+   "claim_id": "c24",
+   "place_after": "Nazi Germany and its collaborators murdered six million Jews.",
+   "type": "image",
+   "title": "Birkenau from the air, 1944",
+   "caption": "An aerial photograph of Birkenau, the killing center at Auschwitz, dated December 21, 1944. The US National Archives holds it under the title \"Birkenau Extermination Camp.\"",
+   "creator": "Unknown",
+   "date": "December 21, 1944",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Birkenau_Extermination_Camp_-_NARA_-_306040.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Birkenau_Extermination_Camp_-_NARA_-_306040.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Records of the Defense Intelligence Agency. National Archives, NAID 306040. Public domain.",
+   "alt": "Aerial view of the Birkenau camp in December 1944"
+  },
+  {
+   "id": "31-18",
+   "claim_id": "c25",
+   "place_after": "Nazi Germany and its collaborators murdered six million Jews.",
+   "type": "document",
+   "title": "The Höfle telegram, January 1943",
+   "caption": "A British intercept of a secret SS message from Lublin on Operation Reinhard, the plan to murder the Jews of German-occupied Poland. It counts Jews deported to four camps, given only by initial, and puts the total to December 31, 1942 at 1,274,166. The typed figure for one camp, T, is missing a digit; as 713,555, the four add up to the total.",
+   "creator": "SS message, intercepted by British codebreakers",
+   "date": "January 1943",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Hoefle_Telegram.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Hoefle_Telegram.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "The National Archives (UK), HW 16/23. Wikimedia Commons. Public domain.",
+   "alt": "Typed British decode of a German SS message counting Jews deported to four camps"
+  },
+  {
+   "id": "31-19",
+   "claim_id": "c26",
+   "place_after": "Washington had word of the plan in August 1942.",
+   "type": "document",
+   "title": "The Riegner telegram, August 10, 1942",
+   "caption": "The British Foreign Office copy of Riegner's telegram, addressed to Sydney Silverman, a member of Parliament. It reports a plan under which Jews would \"be at one blow exterminated,\" and says the report could not yet be confirmed.",
+   "creator": "Gerhart Riegner, World Jewish Congress",
+   "date": "August 10, 1942",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Riegner_Telegram.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Riegner_Telegram.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "The National Archives (UK), FO 371/30917. Wikimedia Commons. Public domain.",
+   "alt": "Typed telegram of August 1942 from Geneva reporting a plan to exterminate the Jews of Europe"
+  },
+  {
+   "id": "31-22",
+   "claim_id": "c27",
+   "place_after": "On December 17, 1942, the Allied governments said it publicly.",
+   "type": "document",
+   "title": "The Allied declaration in Parliament, December 17, 1942",
+   "caption": "The official record of the House of Commons for December 17, 1942. Foreign Secretary Anthony Eden reads the Allied declaration, which condemns \"this bestial policy of cold-blooded extermination\" of the Jewish people in Europe.",
+   "creator": "UK House of Commons",
+   "date": "December 17, 1942",
+   "source_url": "https://api.parliament.uk/historic-hansard/commons/1942/dec/17/united-nations-declaration",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "House of Commons Debates, December 17, 1942. UK Parliament, Historic Hansard.",
+   "alt": "Text of the House of Commons record of the Allied declaration of December 17, 1942"
+  },
+  {
+   "id": "31-21",
+   "claim_id": "c29",
+   "place_after": "Eight weeks later, on February 10, 1943",
+   "type": "document",
+   "title": "The Treasury \"Acquiescence\" report",
+   "caption": "The National Archives' page for the Treasury report of January 13, 1944, by Josiah DuBois and John Pehle. It explains how the report reached Roosevelt, who created the War Refugee Board on January 22.",
+   "creator": "Josiah DuBois and John Pehle, US Treasury Department",
+   "date": "January 13, 1944",
+   "source_url": "https://docsteach.org/document/acquiescence-memo/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Treasury Department, January 13, 1944. National Archives, NAID 28277400.",
+   "alt": "National Archives page for the 1944 Treasury report on the murder of the Jews"
+  },
+  {
+   "id": "31-x1",
+   "claim_id": "c10",
+   "place_after": "The order of events runs the other way.",
+   "type": "x_post",
+   "title": "The boycott of April 1, 1933",
+   "caption": "The US Holocaust Memorial Museum posted on April 1, 2022 that the Nazis staged a nationwide boycott of Jewish-owned businesses on April 1, 1933, the start of their effort to exclude Jews from the German economy and society.",
+   "creator": "@HolocaustMuseum",
+   "date": "April 1, 2022",
+   "source_url": "https://x.com/HolocaustMuseum/status/1510012381287624704",
+   "file_url": "",
+   "embed_url": "https://x.com/HolocaustMuseum/status/1510012381287624704",
+   "delivery": "embed",
+   "credit_line": "United States Holocaust Memorial Museum (@HolocaustMuseum) on X, April 1, 2022.",
+   "alt": "Black and white photo of a crowd outside a shop with a German boycott poster and two uniformed men."
+  }
+ ]
+}

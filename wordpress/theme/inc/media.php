@@ -58,6 +58,7 @@ function rti_media_figure(array $a): string {
     $link = $a['source'] ?: $a['embed'];
     $title = esc_html($a['title']);
     $label = esc_attr($a['title'] ?: $a['caption']);
+    $caption = preg_replace('~\[([^\]]+)\]\((https://[^\s)"]+)\)~', '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>', esc_html($a['caption'])); // [words](https://…) is a link
 
     if ($player && $player['type'] !== 'iframe') {
         $frame = sprintf('<div class="frame post" data-%s="%s"><a class="open quote" href="%s" target="_blank" rel="noopener noreferrer"><q>%s</q><span>%s</span></a></div>',
@@ -71,16 +72,16 @@ function rti_media_figure(array $a): string {
         $file = wp_get_attachment_url($a['picture']);
         $frame = wp_attachment_is('video', $a['picture'])
             ? sprintf('<a class="frame open film" href="%1$s" data-file="%1$s" aria-label="Play: %2$s">%3$s%4$s</a>', esc_url($file), $label, rti_first_frame($file), RTI_ICON_PLAY)
-            : sprintf('<a class="frame open picture" href="%s" data-image="%s" aria-label="Enlarge: %s">%s%s</a>', esc_url($file), esc_attr($a['kind']), $label,
-                wp_get_attachment_image($a['picture'], 'medium_large', false, ['alt' => $a['alt'], 'sizes' => RTI_MEDIA_SIZES]), RTI_ICON_ZOOM);
+            : sprintf('<a class="frame open picture%s" href="%s" data-image="%s" aria-label="Enlarge: %s">%s%s</a>', $a['preview'] === 'whole' ? ' whole' : '', esc_url($file), esc_attr($a['kind']), $label,
+                wp_get_attachment_image($a['picture'], 'medium_large', false, ['alt' => $a['alt'], 'sizes' => RTI_MEDIA_SIZES, 'style' => sprintf('max-width:%dpx', wp_get_attachment_metadata($a['picture'])['width'])]), RTI_ICON_ZOOM);
     } else {
         $frame = ''; // a source that can only be linked: its title leads the citation instead
     }
 
     $kind = ($frame ? RTI_MEDIA_KINDS[$a['kind']] : 'Linked ' . lcfirst(RTI_MEDIA_KINDS[$a['kind']])) . ($a['date'] ? ' · ' . $a['date'] : '');
     return sprintf('<figure class="ev%s">%s<figcaption><span class="ev-kind">%s</span>%s<span class="ev-caption">%s</span>%s<span class="ev-credit">%s <a href="%s" target="_blank" rel="noopener noreferrer">View source<span class="sr-only">: %s</span>&nbsp;&#8599;</a></span></figcaption></figure>',
-        (in_array($a['side'], ['left', 'right'], true) ? " ev-$a[side]" : '') . ($frame ? '' : ' ev-link'), $frame, esc_html($kind), $frame ? '' : sprintf('<a class="ev-title" href="%s" target="_blank" rel="noopener noreferrer">%s</a>', esc_url($link), $title), esc_html($a['caption']),
-        $a['claim'] ? sprintf('<span class="ev-claim">Supports: %s</span>', esc_html($a['claim'])) : '', esc_html($a['credit']), esc_url($link), $title);
+        (in_array($a['side'], ['left', 'right'], true) ? " ev-$a[side]" : '') . ($frame ? '' : ' ev-link'), $frame, esc_html($kind), $frame ? '' : sprintf('<a class="ev-title" href="%s" target="_blank" rel="noopener noreferrer">%s</a>', esc_url($link), $title), $caption,
+        $a['claim'] ? sprintf('<span class="ev-claim">On the passage: %s</span>', esc_html($a['claim'])) : '', esc_html($a['credit']), esc_url($link), $title);
 }
 
 const RTI_MEDIA_SIZES = '(min-width: 1280px) 22vw, (min-width: 640px) 45vw, 92vw';

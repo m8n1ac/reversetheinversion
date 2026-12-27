@@ -321,6 +321,22 @@
    "delivery": "host",
    "credit_line": "Marion S. Trikosko, September 28, 1961. Library of Congress, ppmsc.03262. Public domain.",
    "alt": "Black and white photograph of J. Edgar Hoover in 1961"
+  },
+  {
+   "id": "26-x1",
+   "claim_id": "c2",
+   "place_after": "On November 20, 1934, Major General Smedley D. Butler spent three hours",
+   "type": "x_post",
+   "title": "Smedley Butler, from the Marines",
+   "caption": "The US Marine Corps posted this portrait of Smedley Butler on November 17, 2021, noting that he is one of only two Marines to receive the Medal of Honor twice. It shows who he was, not the 1934 hearing.",
+   "creator": "@USMC",
+   "date": "November 17, 2021",
+   "source_url": "https://x.com/USMC/status/1460971084656914432",
+   "file_url": "",
+   "embed_url": "https://x.com/USMC/status/1460971084656914432",
+   "delivery": "embed",
+   "credit_line": "United States Marine Corps (@USMC) on X, November 17, 2021.",
+   "alt": "Black and white portrait of Smedley Butler in uniform with rows of ribbons, beside a typed letter."
   }
  ]
 }

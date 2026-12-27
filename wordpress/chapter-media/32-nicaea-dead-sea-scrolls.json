@@ -1,0 +1,422 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In 325 the emperor Constantine called the bishops to Nicaea."
+  },
+  {
+   "id": "c7",
+   "text": "Any writing by Arius that was found \"should be handed over to the flames,\" so that \"nothing will be left even to remind anyone of him.\""
+  },
+  {
+   "id": "c8",
+   "text": "For anyone caught hiding one, \"his penalty shall be death\""
+  },
+  {
+   "id": "c11",
+   "text": "In 367, forty-two years after Nicaea, Bishop Athanasius of Alexandria named his canonical books and wrote: \"Let no man add to these, neither let him take ought from these\""
+  },
+  {
+   "id": "c12",
+   "text": "It is the earliest surviving Christian document to list exactly the twenty-seven books of the New Testament"
+  },
+  {
+   "id": "c13",
+   "text": "The apocryphal books, he said, were \"an invention of heretics\""
+  },
+  {
+   "id": "c14",
+   "text": "Trent, on April 8, 1546, pronounced an anathema on anyone who rejected its list"
+  },
+  {
+   "id": "c18",
+   "text": "The caves gave up Aramaic fragments of Enoch"
+  },
+  {
+   "id": "c20",
+   "text": "The Ethiopian Orthodox Church kept both books, in a Bible of 81"
+  },
+  {
+   "id": "c22",
+   "text": "The Gospel of Thomas and its companions came from a different find, at Nag Hammadi in Egypt in 1945."
+  },
+  {
+   "id": "c23",
+   "text": "Enoch was read, quoted and argued over, then left off the lists"
+  },
+  {
+   "id": "c24",
+   "text": "A scroll fragment from Qumran says \"Sons of God\""
+  },
+  {
+   "id": "c27",
+   "text": "In Isaiah 53:11 three Qumran scrolls have the word \"light,\" which the traditional text lacks"
+  },
+  {
+   "id": "c29",
+   "text": "In Codex Sinaiticus, the oldest complete New Testament, the Gospel of Mark stops at 16:8."
+  },
+  {
+   "id": "c30",
+   "text": "Erasmus left it out of his first Greek editions and added it in 1522, although he doubted it."
+  },
+  {
+   "id": "c31",
+   "text": "The delay concerned the thousands of fragments from Cave 4"
+  },
+  {
+   "id": "c33",
+   "text": "In December 1990 the chief editor, John Strugnell, was removed after an interview in which he called Judaism \"a horrible religion,\" though his health was also given as a reason."
+  },
+  {
+   "id": "c36",
+   "text": "In September 1991 two scholars in Cincinnati published texts they had rebuilt by computer from a concordance that the team had kept secret until 1988"
+  },
+  {
+   "id": "c37",
+   "text": "Weeks later the Huntington Library in California opened its 3,000 negatives."
+  },
+  {
+   "id": "c40",
+   "text": "The remedy was the one this archive relies on: put the documents where anyone can read them."
+  }
+ ],
+ "items": [
+  {
+   "id": "32-01",
+   "claim_id": "c1",
+   "place_after": "In 325 the emperor Constantine called the bishops to Nicaea.",
+   "type": "image",
+   "title": "The First Council of Nicaea, Saint Sophia, Kyiv",
+   "caption": "A wall painting of the First Council of Nicaea in Saint Sophia Cathedral, Kyiv, made about 1700. It is later religious art, not a record of what happened in the room.",
+   "creator": "Unknown artist",
+   "date": "About 1700",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_first_Ecumenical_Council_-_Google_Art_Project.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/The_first_Ecumenical_Council_-_Google_Art_Project.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown artist, about 1700. Saint Sophia of Kyiv, via Google Art Project and Wikimedia Commons. Public domain.",
+   "alt": "Wall painting of a crowned figure seated among rows of bishops at the First Council of Nicaea"
+  },
+  {
+   "id": "32-02",
+   "claim_id": "c7",
+   "place_after": "Constantine's edict survives in Greek, Latin and Syriac copies",
+   "type": "image",
+   "title": "Constantine and the burning of Arian books",
+   "caption": "Constantine and the Council of Nicaea, with Arian books burning below. This drawing comes from a book of church law made in northern Italy about 825, five centuries after the event.",
+   "creator": "Unknown artist",
+   "date": "Circa 825",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Constantine_burning_Arian_books.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Constantine_burning_Arian_books.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown artist, circa 825. Biblioteca Capitolare, Vercelli, MS CLXV, via Wikimedia Commons. Public domain.",
+   "alt": "Medieval drawing of Constantine at the Council of Nicaea with books burning below"
+  },
+  {
+   "id": "32-03",
+   "claim_id": "c8",
+   "place_after": "Constantine's edict survives in Greek, Latin and Syriac copies",
+   "type": "document",
+   "title": "The edict against Arius, in translation",
+   "caption": "Constantine's edict against Arius in English translation. It orders his writings \"handed over to the flames\" and says of anyone who hides one that \"his penalty shall be death.\" This edition dates it to late 325.",
+   "creator": "Translated from the Greek by Aaron West",
+   "date": "Late 325 (edict)",
+   "source_url": "https://www.fourthcentury.com/?p=323",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Constantine, edict against Arius, translated by Aaron West. Fourth-Century Christianity.",
+   "alt": "Web page with a translation of Constantine's edict against Arius"
+  },
+  {
+   "id": "32-04",
+   "claim_id": "c11",
+   "place_after": "The door began to close by letter and by list.",
+   "type": "image",
+   "title": "Athanasius of Alexandria",
+   "caption": "Athanasius, the bishop of Alexandria who wrote the letter of 367, in an icon from Sozopol, Bulgaria. It was painted at the end of the 17th century, about 1,300 years after his death, so it is not a likeness from life.",
+   "creator": "Unknown artist",
+   "date": "End of the 17th century",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Athanasius-of-Alexandria-icon-Sozopol-Bulgaria-17century.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Saint-Athanasius-of-Alexandria-icon-Sozopol-Bulgaria-17century.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown artist, end of the 17th century. National Art Gallery, Sofia, via Wikimedia Commons. Public domain.",
+   "alt": "Damaged wooden icon of Saint Athanasius, a bearded bishop holding a book"
+  },
+  {
+   "id": "32-05",
+   "claim_id": "c13",
+   "place_after": "The door began to close by letter and by list.",
+   "type": "document",
+   "title": "Athanasius, Festal Letter 39",
+   "caption": "The letter of 367 in English translation. It contains the words \"Let no man add to these, neither let him take ought from these\" and calls the apocryphal books \"an invention of heretics.\"",
+   "creator": "Athanasius of Alexandria",
+   "date": "367",
+   "source_url": "https://www.newadvent.org/fathers/2806039.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Athanasius, Festal Letter 39 (367), English translation. New Advent.",
+   "alt": "Web page with a translation of Athanasius's Festal Letter 39"
+  },
+  {
+   "id": "32-06",
+   "claim_id": "c12",
+   "place_after": "The door began to close by letter and by list.",
+   "type": "video",
+   "title": "Yale lecture: From Stories to Canon",
+   "caption": "A Yale lecture on how the canon formed. It says the earliest surviving list matching the 27 New Testament books is in Athanasius's Easter letter of 367, and that this letter did not bind churches outside his diocese.",
+   "creator": "Yale University, RLST 152",
+   "date": "Undated",
+   "source_url": "https://www.youtube.com/watch?v=u72myyXDA74",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/u72myyXDA74?start=977",
+   "delivery": "embed",
+   "credit_line": "Yale University, RLST 152, lecture 2, \"From Stories to Canon.\" YaleCourses.",
+   "alt": "Video of a Yale University lecture on the biblical canon"
+  },
+  {
+   "id": "32-07",
+   "claim_id": "c14",
+   "place_after": "The lists did not agree, and they still do not.",
+   "type": "image",
+   "title": "The Council of Trent, 1565 print",
+   "caption": "The Council of Trent in a print by Claude Duchet dated 1565. The council's list of biblical books was issued on April 8, 1546; the print shows the council, not that decree.",
+   "creator": "Claude Duchet",
+   "date": "1565",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Speculum_Romanae_Magnificentiae-_Council_of_Trent_MET_DP870778.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Speculum_Romanae_Magnificentiae-_Council_of_Trent_MET_DP870778.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Claude Duchet, 1565. The Metropolitan Museum of Art, via Wikimedia Commons. CC0.",
+   "alt": "Sixteenth-century print of the Council of Trent"
+  },
+  {
+   "id": "32-08",
+   "claim_id": "c18",
+   "place_after": "The Qumran library dates from the third century BCE to 68 CE",
+   "type": "image",
+   "title": "Qumran Cave 4, mid-twentieth century",
+   "caption": "Cliffs and cave openings at Qumran, in a Matson Collection photograph taken between 1947 and 1961. The Library of Congress title calls it Cave 4, \"where main library of the Essenes was found.\"",
+   "creator": "Matson Collection",
+   "date": "Between 1947 and 1961",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scrolls_and_caves_and_Qumran_Excavations_of_Essene_Monastery._Cave_no._4_where_main_library_of_the_Essenes_was_found_LOC_matpc.13010.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Dead_Sea_Scrolls_and_caves_and_Qumran_Excavations_of_Essene_Monastery._Cave_no._4_where_main_library_of_the_Essenes_was_found_LOC_matpc.13010.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Matson Photograph Collection, Library of Congress, LC matpc.13010. Public domain.",
+   "alt": "Black and white photograph of pale cliffs with several cave openings at Qumran"
+  },
+  {
+   "id": "32-09",
+   "claim_id": "c18",
+   "place_after": "It also held books that almost every Bible has lost.",
+   "type": "document",
+   "title": "The Enoch Scroll, 4Q201",
+   "caption": "The Enoch Scroll, 4Q201, in the Library of Congress exhibition Scrolls from the Dead Sea. The page says Qumran Cave 4 yielded Aramaic parts of the book and dates this copy to about 200 to 150 BCE.",
+   "creator": "Library of Congress",
+   "date": "Copied ca. 200-150 B.C.E.",
+   "source_url": "https://www.loc.gov/exhibits/scrolls/scr3.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Library of Congress, Scrolls from the Dead Sea exhibition, 4Q201.",
+   "alt": "Exhibition page showing a fragment of the Enoch Scroll"
+  },
+  {
+   "id": "32-10",
+   "claim_id": "c20",
+   "place_after": "It also held books that almost every Bible has lost.",
+   "type": "image",
+   "title": "Book of Enoch in Ge'ez, 18th century",
+   "caption": "An 18th-century copy of the Book of Enoch in Ge'ez, the church language of Ethiopia. It belongs to the National Library of France and was photographed at the Louvre Abu Dhabi in 2023. It shows Enoch only, not Jubilees or the full Ethiopian Bible.",
+   "creator": "Photograph by Francesco Bini",
+   "date": "18th century; photographed November 14, 2023",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Etiopia,_libro_di_enoch_(in_ge'ez),_xviii_secolo_(bnf).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Etiopia%2C_libro_di_enoch_%28in_ge%27ez%29%2C_xviii_secolo_%28bnf%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Francesco Bini, 2023, CC BY-SA 4.0, via Wikimedia Commons.",
+   "alt": "Open Ethiopian manuscript of the Book of Enoch in a glass case, two columns of Ge'ez with some lines in red"
+  },
+  {
+   "id": "32-11",
+   "claim_id": "c22",
+   "place_after": "Two corrections keep this case sound.",
+   "type": "image",
+   "title": "Nag Hammadi Codex II, start of the Gospel of Thomas",
+   "caption": "Folio 32 of Nag Hammadi Codex II, a fourth-century Coptic book. The Apocryphon of John ends on this page and the Gospel of Thomas begins.",
+   "creator": "Unknown scribe",
+   "date": "4th century",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nag_Hammadi_Codex_II.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nag_Hammadi_Codex_II.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown scribe, 4th century. Nag Hammadi Codex II, folio 32, via Wikimedia Commons. Public domain.",
+   "alt": "Coptic papyrus page where the Gospel of Thomas begins"
+  },
+  {
+   "id": "32-12",
+   "claim_id": "c23",
+   "place_after": "A book can lose its place without anyone burning it.",
+   "type": "image",
+   "title": "Book of Enoch in Greek, 4th century",
+   "caption": "A fourth-century papyrus leaf with part of the Book of Enoch in Greek. The same manuscript also contained a Christian homily attributed to Melito of Sardis.",
+   "creator": "Unknown scribe",
+   "date": "4th century",
+   "source_url": "https://commons.wikimedia.org/wiki/File:P._Chester_Beatty_XII,_leaf_3,_verso.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/P._Chester_Beatty_XII%2C_leaf_3%2C_verso.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown scribe, 4th century. University of Michigan Library, P.Mich.inv. 5552, via Wikimedia Commons. Public domain.",
+   "alt": "Fourth-century Greek papyrus leaf with part of the Book of Enoch"
+  },
+  {
+   "id": "32-13",
+   "claim_id": "c24",
+   "place_after": "In Deuteronomy 32:8 the traditional Hebrew text says",
+   "type": "document",
+   "title": "The \"Sons of God\" fragment, Deuteronomy 32:8",
+   "caption": "The Qumran fragment of Deuteronomy 32:8. The Biblical Archaeology Society's caption points out the Hebrew words for \"sons of God\" on its bottom line.",
+   "creator": "Israel Department of Antiquities and Museums",
+   "date": "Undated",
+   "source_url": "https://library.biblicalarchaeology.org/images/bsbr030201000ljpg/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Israel Department of Antiquities and Museums, via the Biblical Archaeology Society Library.",
+   "alt": "Photograph of a small Hebrew scroll fragment of Deuteronomy"
+  },
+  {
+   "id": "32-14",
+   "claim_id": "c27",
+   "place_after": "Jeremiah circulated in two editions.",
+   "type": "image",
+   "title": "Isaiah 53 in the Great Isaiah Scroll",
+   "caption": "Isaiah 53 in the Great Isaiah Scroll from Qumran, one of the scrolls that reads \"light\" in verse 11. The image record says the chapter is mostly identical to the traditional Hebrew text.",
+   "creator": "Photograph by Ardon Bar Hama",
+   "date": "About the 2nd century BCE",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Great_Isaiah_Scroll_Ch53.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Photograph by Ardon Bar Hama. The Israel Museum, Jerusalem, via Wikimedia Commons. Public domain.",
+   "alt": "Column of Hebrew text from the Great Isaiah Scroll"
+  },
+  {
+   "id": "32-15",
+   "claim_id": "c29",
+   "place_after": "The strongest evidence of alteration in the New Testament concerns verses",
+   "type": "image",
+   "title": "The end of Mark in Codex Sinaiticus",
+   "caption": "The end of the Gospel of Mark in Codex Sinaiticus, a fourth-century Greek Bible in the British Library. The text stops at 16:8, without the verses about the risen Jesus.",
+   "creator": "Unknown scribe",
+   "date": "4th century",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Unknown scribe, 4th century. Codex Sinaiticus, British Library, via Wikimedia Commons. Public domain.",
+   "alt": "Detail of Greek text at the end of Mark in Codex Sinaiticus"
+  },
+  {
+   "id": "32-16",
+   "claim_id": "c30",
+   "place_after": "The clearest case is First John 5:7",
+   "type": "image",
+   "title": "The Trinity verse in Codex Montfortianus",
+   "caption": "The added words of First John 5:7 in Codex Montfortianus, a Greek manuscript from about 1520. This is a cleaned-up copy, not a photograph of the page; the red bars were added to mark the extra words. Erasmus printed the verse in 1522.",
+   "creator": "Attributed on Commons to Roy or Froy",
+   "date": "Circa 1520",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Codex_Montfortianus_(Comma).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Codex_Montfortianus_%28Comma%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Codex Montfortianus (minuscule 61), circa 1520, via Wikimedia Commons. Public domain.",
+   "alt": "Cleaned-up copy of handwritten Greek text in black on white, with two red bars marking the added words of First John 5:7"
+  },
+  {
+   "id": "32-17",
+   "claim_id": "c33",
+   "place_after": "In December 1990 the chief editor, John Strugnell, was removed",
+   "type": "document",
+   "title": "Report on Strugnell's removal, December 1990",
+   "caption": "The Jewish Telegraphic Agency's report of December 13, 1990 on the chief editor's removal. It quotes his remark, gives his health as another reason, and quotes Eugene Ulrich on \"too tight a grip on the scrolls.\"",
+   "creator": "Jewish Telegraphic Agency",
+   "date": "December 13, 1990",
+   "source_url": "https://www.jta.org/archive/editor-of-dead-sea-scrolls-fired-after-attacking-judaism-and-israel",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Jewish Telegraphic Agency, December 13, 1990.",
+   "alt": "News archive page on the removal of the Dead Sea Scrolls chief editor"
+  },
+  {
+   "id": "32-18",
+   "claim_id": "c31",
+   "place_after": "The first scrolls came to light in 1947",
+   "type": "image",
+   "title": "Qumran Cave 4 today",
+   "caption": "Cave 4 at Qumran in 2023. The image record says it produced about 15,000 fragments from some 500 texts, the fragments at the center of the long delay.",
+   "creator": "Mustang Joe",
+   "date": "September 11, 2023",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_cave_4Q_(53229744480).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dead_Sea_Scroll_cave_4Q_%2853229744480%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Mustang Joe, 2023, via Wikimedia Commons. CC0.",
+   "alt": "Color photograph of Cave 4 at Qumran"
+  },
+  {
+   "id": "32-19",
+   "claim_id": "c36",
+   "place_after": "Outsiders broke the lock.",
+   "type": "document",
+   "title": "Report on the rebuilt scroll texts, September 1991",
+   "caption": "The Jewish Telegraphic Agency's report of September 6, 1991. Ben-Zion Wacholder and Martin Abegg used a computer to rebuild texts from a concordance kept secret until 1988. It also reports the disputed claim that only about 20 percent of the texts had been published.",
+   "creator": "Jewish Telegraphic Agency",
+   "date": "September 6, 1991",
+   "source_url": "https://www.jta.org/archive/tired-of-waiting-2-scholars-publish-pirated-volume-of-dead-sea-scrolls",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Jewish Telegraphic Agency, September 6, 1991.",
+   "alt": "News archive page on two scholars publishing scroll texts"
+  },
+  {
+   "id": "32-20",
+   "claim_id": "c37",
+   "place_after": "Outsiders broke the lock.",
+   "type": "document",
+   "title": "The Huntington Library opens its negatives, September 1991",
+   "caption": "The Deseret News report of September 22, 1991 on the Huntington Library's 3,000 negatives. Library director William A. Moffett says secrecy \"breeds inefficiency, corruption, bitterness and paranoia.\"",
+   "creator": "Deseret News",
+   "date": "September 22, 1991",
+   "source_url": "https://www.deseret.com/1991/9/22/18942605/research-library-will-give-scholars-access-to-dead-sea-scroll-photos/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Deseret News, September 22, 1991.",
+   "alt": "Newspaper page on access to Dead Sea Scroll photographs"
+  },
+  {
+   "id": "32-21",
+   "claim_id": "c40",
+   "place_after": "Control of a source is control of the conversation about it.",
+   "type": "video",
+   "title": "The Leon Levy Dead Sea Scrolls Digital Library",
+   "caption": "A video from the Israel Antiquities Authority about the Leon Levy Dead Sea Scrolls Digital Library, its public website of scroll images.",
+   "creator": "Israel Antiquities Authority",
+   "date": "Undated",
+   "source_url": "https://www.youtube.com/watch?v=Yp6nLMPt-og",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Yp6nLMPt-og",
+   "delivery": "embed",
+   "credit_line": "Israel Antiquities Authority Official Channel, YouTube.",
+   "alt": "Video about the online Dead Sea Scrolls library"
+  }
+ ]
+}

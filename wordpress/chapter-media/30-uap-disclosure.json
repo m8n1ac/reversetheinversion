@@ -329,6 +329,54 @@
    "delivery": "link",
    "credit_line": "Senate Democratic Caucus, December 13, 2023.",
    "alt": "Published text of a Senate floor exchange on UAP provisions"
+  },
+  {
+   "id": "30-x1",
+   "claim_id": "c10",
+   "place_after": "On July 26, 2023, the House Oversight Subcommittee on National Security heard",
+   "type": "x_post",
+   "title": "Grusch opening statement",
+   "caption": "C-SPAN posted video of David Grusch's opening statement at the House hearing on unidentified anomalous phenomena on July 26, 2023, the day of the hearing.",
+   "creator": "@cspan",
+   "date": "July 26, 2023",
+   "source_url": "https://x.com/cspan/status/1684217673716989958",
+   "file_url": "",
+   "embed_url": "https://x.com/cspan/status/1684217673716989958",
+   "delivery": "embed",
+   "credit_line": "C-SPAN (@cspan) on X, July 26, 2023.",
+   "alt": "Hearing room with witnesses at a long table and photographers on the floor."
+  },
+  {
+   "id": "30-x2",
+   "claim_id": "c16",
+   "place_after": "The Pentagon disputes the claims. In June 2023 a spokesperson said",
+   "type": "x_post",
+   "title": "AARO releases its historical report",
+   "caption": "The Pentagon's All-domain Anomaly Resolution Office announced its Historical Record Report Volume 1 on March 8, 2024, saying it covers more than 70 years of the US record on UAP.",
+   "creator": "@DoW_AARO",
+   "date": "March 8, 2024",
+   "source_url": "https://x.com/DoW_AARO/status/1766145163636740162",
+   "file_url": "",
+   "embed_url": "https://x.com/DoW_AARO/status/1766145163636740162",
+   "delivery": "embed",
+   "credit_line": "All-domain Anomaly Resolution Office (@DoW_AARO) on X, March 8, 2024.",
+   "alt": "Text post by the All-domain Anomaly Resolution Office announcing its report."
+  },
+  {
+   "id": "30-x3",
+   "claim_id": "c19",
+   "place_after": "Senators Chuck Schumer and Mike Rounds proposed a UAP Disclosure Act",
+   "type": "x_post",
+   "title": "Schumer on the review board",
+   "caption": "Senator Chuck Schumer posted on December 13, 2023 that it was \"an outrage the House didn't work with us on our UAP proposal for a review board.\"",
+   "creator": "@SenSchumer",
+   "date": "December 13, 2023",
+   "source_url": "https://x.com/SenSchumer/status/1735006291808969029",
+   "file_url": "",
+   "embed_url": "https://x.com/SenSchumer/status/1735006291808969029",
+   "delivery": "embed",
+   "credit_line": "Senator Chuck Schumer (@SenSchumer) on X, December 13, 2023.",
+   "alt": "Post by Senator Chuck Schumer with a video on the UAP review board proposal."
   }
  ]
 }

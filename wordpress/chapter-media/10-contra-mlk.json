@@ -1,0 +1,278 @@
+{
+ "claims": [
+  {
+   "id": "c3",
+   "text": "elements of the Contra supply network transported cocaine into the United States"
+  },
+  {
+   "id": "c4",
+   "text": "the operators were aware of the traffic"
+  },
+  {
+   "id": "c5",
+   "text": "the CIA and other agencies failed to interdict or report the activity in a timely manner"
+  },
+  {
+   "id": "c9",
+   "text": "No senior CIA or administration official was prosecuted for complicity in the drug trafficking that financed the Contras"
+  },
+  {
+   "id": "c10",
+   "text": "The operation was funded through a combination of congressional appropriations, private donations, and off-books revenue streams"
+  },
+  {
+   "id": "c12",
+   "text": "That Dr. Martin Luther King Jr. was assassinated"
+  },
+  {
+   "id": "c13",
+   "text": "a Memphis civil jury found that Loyd Jowers and “others, including governmental agencies” were parties to a conspiracy to assassinate Dr. King"
+  },
+  {
+   "id": "c14",
+   "text": "The King family supported the verdict"
+  },
+  {
+   "id": "c15",
+   "text": "The transcript and evidence presented in a trial of more than three weeks and over seventy witnesses are public"
+  },
+  {
+   "id": "c16",
+   "text": "The Department of Justice review that followed identified serious procedural defects in the civil trial, including a defendant who did not contest the claims and the absence of adversarial testing of key evidence"
+  },
+  {
+   "id": "c19",
+   "text": "the Poor People’s Campaign, his opposition to the Vietnam War, and his increasing focus on economic rather than purely racial issues"
+  },
+  {
+   "id": "c20",
+   "text": "placed him in direct conflict with the domestic and foreign policy priorities of the Johnson administration"
+  }
+ ],
+ "items": [
+  {
+   "id": "10-01",
+   "claim_id": "c3",
+   "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
+   "type": "document",
+   "title": "The Kerry Committee report",
+   "caption": "The Senate subcommittee report led by John Kerry. Page 2 finds \"substantial evidence of drug smuggling\" through the war zones by individual Contras, Contra suppliers and others. It did not find that Contra leaders were personally involved.",
+   "creator": "US Senate Subcommittee on Terrorism, Narcotics and International Operations",
+   "date": "1988, 100th Congress, 2nd session",
+   "source_url": "https://archive.org/details/KerryCommitteeReport",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/KerryCommitteeReport",
+   "delivery": "embed",
+   "credit_line": "US Senate Subcommittee on Terrorism, Narcotics and International Operations. Internet Archive. Public domain.",
+   "alt": "Scanned Senate report on drugs, law enforcement and foreign policy"
+  },
+  {
+   "id": "10-02",
+   "claim_id": "c4",
+   "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
+   "type": "document",
+   "title": "Oliver North's notebook, July 12, 1985",
+   "caption": "A page from Oliver North's notebook dated July 12, 1985. The National Security Archive reads it as Richard Secord telling North that money for arms in a Honduran warehouse \"came from drugs.\" It records what North was told, not proof that it was true.",
+   "creator": "Oliver North",
+   "date": "July 12, 1985",
+   "source_url": "https://nsarchive2.gwu.edu//NSAEBB/NSAEBB2/docs/doc02.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Oliver North notebook, July 12, 1985. National Security Archive, Electronic Briefing Book 2.",
+   "alt": "Handwritten notebook page by Oliver North"
+  },
+  {
+   "id": "10-03",
+   "claim_id": "c5",
+   "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
+   "type": "document",
+   "title": "CIA Inspector General's testimony, 1998",
+   "caption": "CIA Inspector General Frederick Hitz told Congress in March 1998 of instances where the CIA did not promptly cut off people \"alleged to have engaged in drug trafficking.\" He also said he found \"absolutely no evidence\" of a CIA conspiracy to bring drugs into the United States.",
+   "creator": "Frederick P. Hitz",
+   "date": "March 16, 1998",
+   "source_url": "https://irp.fas.org/congress/1998_hr/980316-ps.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Statement of Frederick P. Hitz, CIA Inspector General, March 16, 1998. Copy at the Federation of American Scientists.",
+   "alt": "Web page with the CIA Inspector General's statement to Congress"
+  },
+  {
+   "id": "10-04",
+   "claim_id": "c9",
+   "place_after": "No senior CIA or administration official was prosecuted for complicity",
+   "type": "document",
+   "title": "Independent Counsel's Iran-Contra report",
+   "caption": "Lawrence Walsh's final report lists the officials charged, including four from the CIA, for false statements, obstruction and similar offenses. No drug charge appears. It traces Contra arms money to foreign donations, wealthy Americans and Iran arms sales.",
+   "creator": "Lawrence E. Walsh, Independent Counsel",
+   "date": "August 4, 1993",
+   "source_url": "https://irp.fas.org/offdocs/walsh/execsum.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Final Report of the Independent Counsel for Iran/Contra Matters, executive summary. Copy at the Federation of American Scientists.",
+   "alt": "Web page with the executive summary of the Iran-Contra report"
+  },
+  {
+   "id": "10-05",
+   "claim_id": "c10",
+   "place_after": "No senior CIA or administration official was prosecuted for complicity",
+   "type": "image",
+   "title": "Reagan and aides, November 25, 1986",
+   "caption": "President Reagan with Caspar Weinberger, George Shultz, Ed Meese and Don Regan in the Oval Office on November 25, 1986, discussing his remarks on the Iran-Contra affair.",
+   "creator": "White House Photographic Office",
+   "date": "November 25, 1986",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_with_Caspar_Weinberger_George_Shultz_Ed_Meese_and_Don_Regan_in_The_Oval_Office_Discussing_The_President%27S_Remarks_on_The_Iran-Contra_Affair_-_DPLA_-_e04a304b13c6dd40ae68d70b6fa92d20.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/President_with_Caspar_Weinberger_George_Shultz_Ed_Meese_and_Don_Regan_in_The_Oval_Office_Discussing_The_President%27S_Remarks_on_The_Iran-Contra_Affair_-_DPLA_-_e04a304b13c6dd40ae68d70b6fa92d20.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "White House Photographic Office, November 25, 1986. Reagan Presidential Library, National Archives. Public domain.",
+   "alt": "President Reagan and four senior aides in the Oval Office"
+  },
+  {
+   "id": "10-07",
+   "claim_id": "c12",
+   "place_after": "That Dr. Martin Luther King Jr. was assassinated by James Earl Ray",
+   "type": "image",
+   "title": "The Lorraine Motel, Memphis",
+   "caption": "The Lorraine Motel in Memphis, where Dr. King was assassinated on April 4, 1968, photographed in 2012. It is now the site of the National Civil Rights Museum.",
+   "creator": "DavGreg",
+   "date": "March 15, 2012",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Lorraine_Motel,_site_of_the_Martin_Luther_King_assassination_and_the_National_Civil_Rights_Museum..jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/The_Lorraine_Motel%2C_site_of_the_Martin_Luther_King_assassination_and_the_National_Civil_Rights_Museum..jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "DavGreg, 2012. Wikimedia Commons. CC BY-SA 3.0.",
+   "alt": "The Lorraine Motel in Memphis, now part of the National Civil Rights Museum"
+  },
+  {
+   "id": "10-08",
+   "claim_id": "c15",
+   "place_after": "In King v. Jowers (1999), a Memphis civil jury found",
+   "type": "document",
+   "title": "Trial transcript, King v. Jowers",
+   "caption": "The transcript of Coretta Scott King, et al. v. Loyd Jowers, Circuit Court of Shelby County, Tennessee. Its 14 volumes run from November 15 to December 8, 1999, the day of the verdict.",
+   "creator": "Daniel, Dillinger, Dominski, Richberger & Weatherford, court reporters",
+   "date": "November 15 to December 8, 1999",
+   "source_url": "https://archive.org/details/CorettaScottKingEtAl.VS.LoydJowersEtAl",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/CorettaScottKingEtAl.VS.LoydJowersEtAl",
+   "delivery": "embed",
+   "credit_line": "Circuit Court of Shelby County, Tennessee, No. 97242-4 T.D., 1999. Internet Archive.",
+   "alt": "Scanned trial transcript of King v. Jowers"
+  },
+  {
+   "id": "10-09",
+   "claim_id": "c13",
+   "place_after": "In King v. Jowers (1999), a Memphis civil jury found",
+   "type": "document",
+   "title": "Voice of America report on the verdict",
+   "caption": "Voice of America reported on December 9, 1999 that the jury found Jowers and others, including governmental agencies, part of a conspiracy to assassinate Dr. King. It awarded the family a symbolic $100.",
+   "creator": "Voice of America",
+   "date": "December 9, 1999",
+   "source_url": "https://irp.fas.org/news/1999/12/991209-mlk.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Voice of America, December 9, 1999. Copy at the Federation of American Scientists.",
+   "alt": "Web page with a Voice of America news report on the verdict"
+  },
+  {
+   "id": "10-10",
+   "claim_id": "c14",
+   "place_after": "In King v. Jowers (1999), a Memphis civil jury found",
+   "type": "document",
+   "title": "King family press conference",
+   "caption": "The King family's press conference in Atlanta on December 9, 1999. Coretta Scott King called the verdict \"a great victory for America.\" Dexter King spoke of more than seventy witnesses over nearly four weeks.",
+   "creator": "The King Center",
+   "date": "December 9, 1999",
+   "source_url": "https://thekingcenter.org/wp-content/uploads/2019/05/AssassinationTrial_FamilyPressConference.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The King Center, December 9, 1999.",
+   "alt": "Transcript of the King family press conference"
+  },
+  {
+   "id": "10-11",
+   "claim_id": "c16",
+   "place_after": "The Department of Justice review that followed identified serious",
+   "type": "document",
+   "title": "Justice Department review: the trial",
+   "caption": "The Justice Department's 2000 report says the jury \"adopted a verdict offered by the parties,\" who did not introduce Jowers' many inconsistent claims. It found the conspiracy allegations not credible and recommended no further federal investigation.",
+   "creator": "US Department of Justice, Civil Rights Division",
+   "date": "2000",
+   "source_url": "https://www.justice.gov/crt/about/crm/mlk/part6.php",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Department of Justice, Investigation of Recent Allegations Regarding the Assassination of Dr. Martin Luther King, Jr., 2000.",
+   "alt": "Justice Department web page reviewing the King v. Jowers trial"
+  },
+  {
+   "id": "10-12",
+   "claim_id": "c19",
+   "place_after": "King’s activities in 1968 — the Poor People’s Campaign",
+   "type": "document",
+   "title": "\"March for Justice and Jobs\" flyer, Memphis",
+   "caption": "A flyer in the names of Dr. King and Community On the Move for Equality, inviting Memphis sanitation workers to \"March for Justice and Jobs\" on March 22, 1968. It became Exhibit 1 in City of Memphis vs. Martin Luther King, Jr.",
+   "creator": "Unknown",
+   "date": "March 1968",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Exhibit_1_in_City_of_Memphis_vs._Martin_Luther_King,_Jr_-_NARA_-_279325.tif",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Exhibit_1_in_City_of_Memphis_vs._Martin_Luther_King%2C_Jr_-_NARA_-_279325.tif/lossy-page1-1280px-Exhibit_1_in_City_of_Memphis_vs._Martin_Luther_King%2C_Jr_-_NARA_-_279325.tif.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Exhibit 1, City of Memphis vs. Martin Luther King, Jr., 1968. National Archives, NAID 279325. Public domain.",
+   "alt": "Printed 1968 flyer with the heading March for Justice and Jobs"
+  },
+  {
+   "id": "10-13",
+   "claim_id": "c19",
+   "place_after": "King’s activities in 1968 — the Poor People’s Campaign",
+   "type": "image",
+   "title": "Resurrection City, Washington, 1968",
+   "caption": "Resurrection City, the Poor People's Campaign encampment on the National Mall in Washington, in May 1968.",
+   "creator": "Henry Zbyszynski",
+   "date": "May 1968",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Resurrection_City_Washington_D.C._1968.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Resurrection_City_Washington_D.C._1968.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Henry Zbyszynski, 1968. Wikimedia Commons. CC BY 2.0.",
+   "alt": "Shelters of Resurrection City on the National Mall in 1968"
+  },
+  {
+   "id": "10-14",
+   "claim_id": "c20",
+   "place_after": "King’s activities in 1968 — the Poor People’s Campaign",
+   "type": "image",
+   "title": "King and President Johnson, 1966",
+   "caption": "Dr. King with President Lyndon Johnson in the White House Cabinet Room on March 18, 1966. The photograph shows them meeting. It does not document their later conflict.",
+   "creator": "Yoichi Okamoto",
+   "date": "March 18, 1966",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_2.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_2.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Yoichi Okamoto, March 18, 1966. LBJ Library, A2134-2A. Public domain.",
+   "alt": "Martin Luther King Jr. and President Lyndon Johnson in the Cabinet Room"
+  },
+  {
+   "id": "10-x1",
+   "claim_id": "c12",
+   "place_after": "That Dr. Martin Luther King Jr. was assassinated by James Earl Ray",
+   "type": "x_post",
+   "title": "Release of the King assassination files",
+   "caption": "Director of National Intelligence Tulsi Gabbard posted on July 21, 2025 that 230,000 files on the assassination of Dr. Martin Luther King Jr. were being released at archives.gov/mlk, with an image of the ODNI news release.",
+   "creator": "@DNIGabbard",
+   "date": "July 21, 2025",
+   "source_url": "https://x.com/DNIGabbard/status/1947381004228038925",
+   "file_url": "",
+   "embed_url": "https://x.com/DNIGabbard/status/1947381004228038925",
+   "delivery": "embed",
+   "credit_line": "Director of National Intelligence Tulsi Gabbard (@DNIGabbard) on X, July 21, 2025.",
+   "alt": "Post by the DNI with a one-page news release on the King assassination files."
+  }
+ ]
+}

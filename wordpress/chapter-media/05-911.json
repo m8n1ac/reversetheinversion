@@ -1,0 +1,386 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "On September 11, 2001, three buildings of the World Trade Center complex collapsed completely after being struck by aircraft or, in the case of Building 7, by no aircraft."
+  },
+  {
+   "id": "c2",
+   "text": "The Patriot Act was signed into law forty-five days later"
+  },
+  {
+   "id": "c4",
+   "text": "NIST’s own reports document that the fires did not reach temperatures sufficient to melt structural steel"
+  },
+  {
+   "id": "c5",
+   "text": "the explanation therefore rests on loss of strength due to heating and on the removal of fireproofing by impact"
+  },
+  {
+   "id": "c7",
+   "text": "Building 7 was not struck by an aircraft"
+  },
+  {
+   "id": "c10",
+   "text": "The NIST report attributes the collapse to fire-induced failure of a single column and subsequent progressive collapse"
+  },
+  {
+   "id": "c11",
+   "text": "NIST itself called it the first known instance of fire causing the total collapse of a tall building"
+  },
+  {
+   "id": "c13",
+   "text": "The debris was removed and recycled with extraordinary speed and with limited forensic examination"
+  },
+  {
+   "id": "c15",
+   "text": "still incomplete at the time of the Commission’s final report"
+  },
+  {
+   "id": "c18",
+   "text": "The attacks supplied the political impetus to pass the package with minimal debate"
+  },
+  {
+   "id": "c19",
+   "text": "with sunset provisions that were later made permanent or expanded"
+  },
+  {
+   "id": "c21",
+   "text": "roving wiretaps, secret court orders for business records"
+  },
+  {
+   "id": "c22",
+   "text": "indefinite detention of non-citizens"
+  },
+  {
+   "id": "c23",
+   "text": "Subsequent disclosures by Edward Snowden and others confirmed that the authorities were used at scales far beyond the narrow terrorism justification offered at the time of passage"
+  },
+  {
+   "id": "c26",
+   "text": "The attacks provided both the justification and the emotional capital required to enact in weeks what had been blocked for years"
+  }
+ ],
+ "items": [
+  {
+   "id": "05-01",
+   "claim_id": "c1",
+   "place_after": "On September 11, 2001, three buildings of the World Trade Center complex",
+   "type": "image",
+   "title": "The World Trade Center site from above",
+   "caption": "The World Trade Center site photographed from the air on September 23, 2001. NIST added the outlines, which mark where each building had stood.",
+   "creator": "National Oceanic and Atmospheric Administration; overlay by NIST",
+   "date": "September 23, 2001",
+   "source_url": "https://commons.wikimedia.org/wiki/File:World_Trade_Center_Site_After_9-11_Attacks_With_Original_Building_Locations.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/World_Trade_Center_Site_After_9-11_Attacks_With_Original_Building_Locations.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NOAA photograph, September 23, 2001, with NIST overlay. NIST NCSTAR 1, figure 4-1. Public domain.",
+   "alt": "Aerial view of the World Trade Center ruins with the original building outlines marked"
+  },
+  {
+   "id": "05-02",
+   "claim_id": "c2",
+   "place_after": "On September 11, 2001, three buildings of the World Trade Center complex",
+   "type": "image",
+   "title": "Signing the Patriot Act",
+   "caption": "President George W. Bush signs the Patriot Act in the East Room of the White House on October 26, 2001. Behind him are Attorney General John Ashcroft and members of Congress, including Senators Orrin Hatch and Patrick Leahy.",
+   "creator": "Eric Draper, White House Photo Office",
+   "date": "October 26, 2001",
+   "source_url": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_Signs_Patriot_Act.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/President_George_W._Bush_Signs_Patriot_Act.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Eric Draper, White House photograph, October 26, 2001. National Archives, NAID 5997381. Public domain.",
+   "alt": "President Bush signing the Patriot Act at a table while lawmakers and officials stand behind him"
+  },
+  {
+   "id": "05-03",
+   "claim_id": "c4",
+   "place_after": "The Twin Towers were the first steel-framed high-rises in history to collapse",
+   "type": "document",
+   "title": "NIST answers questions on the towers",
+   "caption": "NIST's own answers on the towers. It reports air temperatures of about 1,000 degrees Celsius, says steel weakens rather than melts at that heat, and says the impacts knocked off fireproofing. It found no corroborating evidence that explosives brought down the towers.",
+   "creator": "National Institute of Standards and Technology",
+   "date": "Undated",
+   "source_url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-towers-investigation",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Institute of Standards and Technology, WTC Towers Investigation FAQs.",
+   "alt": "NIST web page answering questions about the collapse of the towers"
+  },
+  {
+   "id": "05-04",
+   "claim_id": "c5",
+   "place_after": "The Twin Towers were the first steel-framed high-rises in history to collapse",
+   "type": "image",
+   "title": "The towers' floor truss system",
+   "caption": "NIST's schematic of the floor truss system in the Twin Towers. NIST says the aircraft impacts dislodged fireproofing from floor trusses and columns, leaving the steel exposed to the fires.",
+   "creator": "National Institute of Standards and Technology",
+   "date": "Undated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wtc_floor_truss_system.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Wtc_floor_truss_system.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NIST, final report on the WTC collapse, figure 1.6. Public domain.",
+   "alt": "Technical drawing of the steel floor trusses and concrete floor used in the Twin Towers"
+  },
+  {
+   "id": "05-05",
+   "claim_id": "c7",
+   "place_after": "Building 7 was not struck by an aircraft",
+   "type": "document",
+   "title": "NIST answers questions on Building 7",
+   "caption": "NIST says Building 7 was not hit by an aircraft and fell at 5:20:52 p.m. It describes about 2.25 seconds at free fall, within a measured descent that took 40 percent longer than free fall overall. It concluded that blast events did not occur.",
+   "creator": "National Institute of Standards and Technology",
+   "date": "Undated",
+   "source_url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Institute of Standards and Technology, WTC 7 Investigation FAQs.",
+   "alt": "NIST web page answering questions about the collapse of Building 7"
+  },
+  {
+   "id": "05-06",
+   "claim_id": "c10",
+   "place_after": "Building 7 was not struck by an aircraft",
+   "type": "image",
+   "title": "Buckling of Column 79",
+   "caption": "NIST's graphic of the buckling of Column 79 in Building 7, circled. NIST identified this local failure as the event that began the building's progressive collapse.",
+   "creator": "NIST Building and Fire Research Laboratory",
+   "date": "2008",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NIST_Buckling_of_WTC7_Column_79.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NIST_Buckling_of_WTC7_Column_79.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NIST Building and Fire Research Laboratory, 2008. Public domain.",
+   "alt": "Computer model of Building 7's frame with a buckled column circled"
+  },
+  {
+   "id": "05-07",
+   "claim_id": "c11",
+   "place_after": "Building 7 was not struck by an aircraft",
+   "type": "document",
+   "title": "NIST final report on Building 7",
+   "caption": "NIST's final report on Building 7. Page xxxv calls it \"the first known instance of the total collapse of a tall building primarily due to fires.\" The report traces the collapse to the buckling of Column 79.",
+   "creator": "National Institute of Standards and Technology",
+   "date": "November 2008",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "NIST NCSTAR 1A, Final Report on the Collapse of World Trade Center Building 7, November 2008.",
+   "alt": "Cover and text of NIST's final report on World Trade Center Building 7"
+  },
+  {
+   "id": "05-08",
+   "claim_id": "c13",
+   "place_after": "The debris was removed and recycled with extraordinary speed and with",
+   "type": "image",
+   "title": "Cutting steel at Ground Zero",
+   "caption": "Workers suspended from a crane cut through steel still standing at the World Trade Center site on October 9, 2001, four weeks after the attacks.",
+   "creator": "Andrea Booher, FEMA",
+   "date": "October 9, 2001",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_4259_-_Photograph_by_Andrea_Booher_taken_on_10-09-2001_in_New_York.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/FEMA_-_4259_-_Photograph_by_Andrea_Booher_taken_on_10-09-2001_in_New_York.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Andrea Booher, FEMA News Photo, October 9, 2001. Public domain.",
+   "alt": "Workers suspended from a crane cutting standing steel at Ground Zero"
+  },
+  {
+   "id": "05-09",
+   "claim_id": "c13",
+   "place_after": "The debris was removed and recycled with extraordinary speed and with",
+   "type": "document",
+   "title": "FEMA's record of the steel",
+   "caption": "FEMA's study says more than 350,000 tons of steel went to salvage yards to be cut up for recycling. By March 15, 2002, volunteer engineers had made 131 visits to the yards and inspected 156 pieces.",
+   "creator": "Federal Emergency Management Agency",
+   "date": "2002",
+   "source_url": "https://www.fema.gov/pdf/library/fema403_apd.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "FEMA 403, World Trade Center Building Performance Study, Appendix D.",
+   "alt": "FEMA report appendix on steel collected from the World Trade Center"
+  },
+  {
+   "id": "05-10",
+   "claim_id": "c13",
+   "place_after": "The debris was removed and recycled with extraordinary speed and with",
+   "type": "image",
+   "title": "NIST researchers with recovered steel",
+   "caption": "NIST researchers Stephen Banovic, left, and Frank Davis take inventory of steel from the towers on December 4, 2002. NIST says its experts examined about 250 recovered pieces.",
+   "creator": "Kelly Talbott, NIST",
+   "date": "December 4, 2002",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steel_from_Collapsed_WTC_Towers_(5941047922).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Steel_from_Collapsed_WTC_Towers_%285941047922%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Kelly Talbott, NIST, December 4, 2002. Public domain.",
+   "alt": "Two NIST researchers taking inventory of steel recovered from the World Trade Center"
+  },
+  {
+   "id": "05-11",
+   "claim_id": "c15",
+   "place_after": "The debris was removed and recycled with extraordinary speed and with",
+   "type": "document",
+   "title": "NIST status briefing, June 2004",
+   "caption": "A NIST briefing dated June 22, 2004, a month before the 9/11 Commission reported. It calls its findings interim, says they may be revised, and schedules the final report for April 2005.",
+   "creator": "National Institute of Standards and Technology",
+   "date": "June 22, 2004",
+   "source_url": "https://www.nist.gov/document/june2004wtcstatusprintpdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "NIST, WTC investigation status briefing, June 22, 2004.",
+   "alt": "Slides from a June 2004 NIST briefing on its World Trade Center investigation"
+  },
+  {
+   "id": "05-12",
+   "claim_id": "c2",
+   "place_after": "Large portions of the Act existed in draft form in the years",
+   "type": "video",
+   "title": "President Bush's remarks and signing",
+   "caption": "White House film of President Bush's remarks and the signing of the Patriot Act on October 26, 2001. In his speech he presents the law as a tool to pursue and stop terrorists.",
+   "creator": "White House Communications Agency",
+   "date": "October 26, 2001",
+   "source_url": "https://commons.wikimedia.org/wiki/File:U.S._President_George_W._Bush_delivers_remarks_and_signs_the_USA_PATRIOT_Act_of_2001_(October_26,_2001).webm",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/U.S._President_George_W._Bush_delivers_remarks_and_signs_the_USA_PATRIOT_Act_of_2001_%28October_26%2C_2001%29.webm",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "White House Communications Agency, October 26, 2001. George W. Bush Library. Public domain.",
+   "alt": "Video of President Bush speaking and then signing the Patriot Act in the East Room"
+  },
+  {
+   "id": "05-13",
+   "claim_id": "c18",
+   "place_after": "Large portions of the Act existed in draft form in the years",
+   "type": "document",
+   "title": "House Roll Call 398",
+   "caption": "The House passed the bill on October 24, 2001, by 357 to 66, with 9 members not voting. The record shows it came up under a motion to suspend the rules and pass.",
+   "creator": "Clerk of the US House of Representatives",
+   "date": "October 24, 2001",
+   "source_url": "https://clerk.house.gov/evs/2001/roll398",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Clerk of the US House, Roll Call 398, 107th Congress, October 24, 2001.",
+   "alt": "Official House roll call record for H.R. 3162"
+  },
+  {
+   "id": "05-14",
+   "claim_id": "c26",
+   "place_after": "Crisis legislation of this scope is almost never reversed.",
+   "type": "document",
+   "title": "Senator Feingold's statement",
+   "caption": "Senator Russ Feingold's statement of October 25, 2001. He says some powers in the bill came \"from the FBI's wish list that Congress has rejected in the past\" and describes relentless pressure to pass it \"without deliberation and debate.\"",
+   "creator": "Senator Russell Feingold",
+   "date": "October 25, 2001",
+   "source_url": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senator Russell Feingold, October 25, 2001. EPIC archive.",
+   "alt": "Text of Senator Feingold's statement on the Patriot Act"
+  },
+  {
+   "id": "05-15",
+   "claim_id": "c19",
+   "place_after": "Large portions of the Act existed in draft form in the years",
+   "type": "document",
+   "title": "Justice Department on the 2006 renewal",
+   "caption": "A Justice Department fact sheet on the 2006 renewal. It says the renewal made 14 of the 16 expiring provisions permanent and gave the other two, on roving surveillance and business records, new four-year limits.",
+   "creator": "US Department of Justice",
+   "date": "March 2006",
+   "source_url": "https://www.justice.gov/archive/opa/pr/2006/March/06_opa_113.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Department of Justice, Fact Sheet 06-113, March 2006.",
+   "alt": "Justice Department fact sheet on the Patriot Act reauthorization"
+  },
+  {
+   "id": "05-16",
+   "claim_id": "c21",
+   "place_after": "The legislation authorized bulk collection of telephone metadata, roving wiretaps, secret court",
+   "type": "document",
+   "title": "Congressional Research Service legal analysis",
+   "caption": "The Congressional Research Service's legal analysis of the Act. It describes \"roving\" surveillance under Section 206 and court-ordered access to \"any tangible item\" under Section 215.",
+   "creator": "Charles Doyle, Congressional Research Service",
+   "date": "April 15, 2002",
+   "source_url": "https://epic.org/wp-content/uploads/privacy/terrorism/usapatriot/RL31377.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Congressional Research Service, The USA PATRIOT Act: A Legal Analysis, RL31377, April 15, 2002.",
+   "alt": "Congressional Research Service report on the Patriot Act"
+  },
+  {
+   "id": "05-17",
+   "claim_id": "c22",
+   "place_after": "The legislation authorized bulk collection of telephone metadata, roving wiretaps, secret court",
+   "type": "document",
+   "title": "The detention section in the US Code",
+   "caption": "Section 412, now 8 U.S.C. 1226a. A certified noncitizen must be charged or put in removal proceedings within seven days. If removal is unlikely and release is a threat, detention may be extended by up to six months at a time, with court review.",
+   "creator": "US Congress",
+   "date": "Enacted October 26, 2001",
+   "source_url": "https://www.law.cornell.edu/uscode/text/8/1226a",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "8 U.S.C. 1226a, added by Pub. L. 107-56, section 412. Cornell Legal Information Institute.",
+   "alt": "Web page with the text of 8 U.S.C. 1226a"
+  },
+  {
+   "id": "05-18",
+   "claim_id": "c23",
+   "place_after": "The legislation authorized bulk collection of telephone metadata, roving wiretaps, secret court",
+   "type": "video",
+   "title": "Edward Snowden's interview with The Guardian",
+   "caption": "Edward Snowden explains to The Guardian why he disclosed NSA surveillance programs. The video shows his own account.",
+   "creator": "The Guardian",
+   "date": "2013",
+   "source_url": "https://www.youtube.com/watch?v=0hLjuVyIIrs",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/0hLjuVyIIrs",
+   "delivery": "embed",
+   "credit_line": "The Guardian, 2013, via YouTube.",
+   "alt": "Video interview with Edward Snowden"
+  },
+  {
+   "id": "05-19",
+   "claim_id": "c23",
+   "place_after": "The legislation authorized bulk collection of telephone metadata, roving wiretaps, secret court",
+   "type": "document",
+   "title": "Oversight board report on telephone records",
+   "caption": "The federal privacy board's 2014 report. It says the NSA collected nearly all call detail records from certain US phone companies, that Section 215 gave no adequate legal basis, and that no case involving a threat to the United States showed a concrete difference.",
+   "creator": "Privacy and Civil Liberties Oversight Board",
+   "date": "January 23, 2014",
+   "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX29-PURL-gpo45397/pdf/GOVPUB-PREX29-PURL-gpo45397.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Privacy and Civil Liberties Oversight Board, January 23, 2014. GPO.",
+   "alt": "Cover and text of the oversight board's report on the telephone records program"
+  },
+  {
+   "id": "05-20",
+   "claim_id": "c23",
+   "place_after": "The legislation authorized bulk collection of telephone metadata, roving wiretaps, secret court",
+   "type": "document",
+   "title": "ACLU v. Clapper, 2015",
+   "caption": "The federal appeals court opinion of May 7, 2015. It recounts The Guardian's publication of an order leaked by Edward Snowden and holds that the bulk telephone program \"exceeds the scope of what Congress has authorized.\"",
+   "creator": "US Court of Appeals for the Second Circuit",
+   "date": "May 7, 2015",
+   "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-14-00042/pdf/USCOURTS-ca2-14-00042-0.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "ACLU v. Clapper, No. 14-42 (2d Cir. May 7, 2015). GPO.",
+   "alt": "First page and text of the ACLU v. Clapper appeals court opinion"
+  }
+ ]
+}

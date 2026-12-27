@@ -1,0 +1,322 @@
+{
+ "claims": [
+  {
+   "id": "c2",
+   "text": "Between 1945 and 1959 more than fifteen hundred German scientists, engineers, and technicians were brought to the United States with their families under Operation Paperclip and its predecessor, Operation Overcast"
+  },
+  {
+   "id": "c3",
+   "text": "explicitly excluded any person found to have been a member of the Nazi Party for more than nominal reasons, an active supporter of Nazism, or a participant in its crimes"
+  },
+  {
+   "id": "c4",
+   "text": "The Joint Intelligence Objectives Agency responded by rewriting the security reports"
+  },
+  {
+   "id": "c6",
+   "text": "Wernher von Braun had held the rank of Sturmbannführer in the SS"
+  },
+  {
+   "id": "c7",
+   "text": "The V-2 rockets he developed were assembled at the Mittelwerk underground complex by concentration camp labor from Mittelbau-Dora"
+  },
+  {
+   "id": "c9",
+   "text": "He became director of NASA’s Marshall Space Flight Center and the chief architect of the Saturn V"
+  },
+  {
+   "id": "c10",
+   "text": "Hubertus Strughold, who had directed aviation medicine research under the Reich, was designated the father of space medicine in the United States"
+  },
+  {
+   "id": "c11",
+   "text": "Arthur Rudolph, operations director at Mittelwerk, managed the Saturn V program and left the country in 1984 under an agreement renouncing his citizenship rather than face denaturalization"
+  },
+  {
+   "id": "c12",
+   "text": "Reinhard Gehlen had run Foreign Armies East, the German military intelligence branch covering the Soviet Union"
+  },
+  {
+   "id": "c13",
+   "text": "In 1945 he surrendered to the Americans with his microfilmed files and his network intact, and offered both"
+  },
+  {
+   "id": "c14",
+   "text": "He was permitted to reconstitute his organization under American funding and control"
+  }
+ ],
+ "items": [
+  {
+   "id": "19-01",
+   "claim_id": "c2",
+   "place_after": "Between 1945 and 1959 more than fifteen hundred German scientists, engineers,",
+   "type": "image",
+   "title": "The German rocket team at Fort Bliss, 1946",
+   "caption": "German rocket specialists brought to the United States under Project Paperclip, photographed in 1946. NASA's record lists 104 men, including Wernher von Braun and Arthur Rudolph, at Fort Bliss, Texas.",
+   "creator": "NASA",
+   "date": "1946",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Project_Paperclip_Team_at_Fort_Bliss.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Project_Paperclip_Team_at_Fort_Bliss.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NASA, 1946, MSFC-8915531. Wikimedia Commons. Public domain.",
+   "alt": "Large group of men in suits posed in rows outdoors in 1946"
+  },
+  {
+   "id": "19-02",
+   "claim_id": "c2",
+   "place_after": "Between 1945 and 1959 more than fifteen hundred German scientists, engineers,",
+   "type": "document",
+   "title": "The Paperclip case files at the National Archives",
+   "caption": "The National Archives' guide to the Paperclip case files describes dossiers on over 1,500 German and other foreign scientists, technicians and engineers. It says the program was first code-named Overcast.",
+   "creator": "US National Archives, Interagency Working Group",
+   "date": "Files dated 1945-1958",
+   "source_url": "https://www.archives.gov/iwg/declassified-records/rg-330-defense-secretary",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US National Archives, Record Group 330, Foreign Scientist Case Files.",
+   "alt": "National Archives web page describing the Foreign Scientist Case Files"
+  },
+  {
+   "id": "19-03",
+   "claim_id": "c2",
+   "place_after": "Between 1945 and 1959 more than fifteen hundred German scientists, engineers,",
+   "type": "video",
+   "title": "Von Braun and the V-2 at White Sands",
+   "caption": "Film that the Cosmosphere, a space museum in Kansas, identifies as the V-2 rocket and Wernher von Braun at White Sands, New Mexico, on November 21, 1946.",
+   "creator": "Not stated",
+   "date": "November 21, 1946",
+   "source_url": "https://www.youtube.com/watch?v=UM35ktD7G_E",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/UM35ktD7G_E",
+   "delivery": "embed",
+   "credit_line": "Cosmosphere, YouTube.",
+   "alt": "Film of a V-2 rocket and Wernher von Braun at White Sands in 1946"
+  },
+  {
+   "id": "19-04",
+   "claim_id": "c3",
+   "place_after": "President Truman’s September 1946 authorization explicitly excluded any person found",
+   "type": "document",
+   "title": "The policy Truman approved",
+   "caption": "Acting Secretary of State Dean Acheson's memorandum of August 30, 1946, marked approved by Truman on September 3. The enclosed policy bars anyone who was more than a nominal participant in Nazi Party activities.",
+   "creator": "Dean Acheson, Department of State",
+   "date": "August 30, 1946",
+   "source_url": "https://history.state.gov/historicaldocuments/frus1946v05/d448",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Foreign Relations of the United States, 1946, vol. V, document 448. Office of the Historian.",
+   "alt": "Printed text of a 1946 State Department memorandum to President Truman"
+  },
+  {
+   "id": "19-05",
+   "claim_id": "c4",
+   "place_after": "President Truman’s September 1946 authorization explicitly excluded any person found",
+   "type": "document",
+   "title": "\"Nazi Records Said Altered,\" 1985",
+   "caption": "A Washington Post clipping of March 12, 1985, from CIA files. The Associated Press reports a Bulletin of the Atomic Scientists article, based on declassified papers, saying the Joint Intelligence Objectives Agency at times requested changes in incriminating records.",
+   "creator": "Associated Press, in The Washington Post",
+   "date": "March 12, 1985",
+   "source_url": "https://www.cia.gov/readingroom/document/cia-rdp90-01208r000100120032-5",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Associated Press, The Washington Post, March 12, 1985. CIA Reading Room.",
+   "alt": "Newspaper clipping headlined Nazi Records Said Altered"
+  },
+  {
+   "id": "19-06",
+   "claim_id": "c6",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "document",
+   "title": "Von Braun's request to the SS",
+   "caption": "This article by Smithsonian historian Michael Neufeld reproduces von Braun's request to the SS for permission to marry, held by the National Archives. It says he had reached Sturmbannführer, or major, by 1943.",
+   "creator": "Michael J. Neufeld; document from the US National Archives",
+   "date": "Not stated",
+   "source_url": "https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-wernher-von-braun-and-nazis",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "PBS American Experience. Document: National Archives and Records Administration.",
+   "alt": "Web article showing a letter from von Braun to an SS office"
+  },
+  {
+   "id": "19-07",
+   "claim_id": "c7",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "image",
+   "title": "A V-2 inside the Mittelwerk",
+   "caption": "A partly built V-2 missile in the Mittelwerk tunnels under Kohnstein Mountain. The holder's caption says about 250 were found there in various stages of completion.",
+   "creator": "US Army Signal Corps",
+   "date": "Not stated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dora_-_production.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Dora_-_production.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Army Signal Corps. Wikimedia Commons. Public domain.",
+   "alt": "A partly built V-2 missile on a rail cart in a tunnel, a person standing beside it"
+  },
+  {
+   "id": "19-08",
+   "claim_id": "c7",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "image",
+   "title": "Inside the Mittelwerk, 1945",
+   "caption": "V-1 flying bombs in the Mittelwerk tunnels near Nordhausen, 1945. The V-2 was built in the same underground complex, where prisoners of the Mittelbau-Dora concentration camp were forced to work.",
+   "creator": "Unknown",
+   "date": "1945",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0123-027,_KZ_Mittelbau-Dora,_Produktion_von_V_1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bundesarchiv_Bild_183-1985-0123-027%2C_KZ_Mittelbau-Dora%2C_Produktion_von_V_1.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-1985-0123-027 / Unknown photographer / CC BY-SA 3.0 DE.",
+   "alt": "Flying bombs lined up in an underground factory tunnel"
+  },
+  {
+   "id": "19-09",
+   "claim_id": "c9",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "image",
+   "title": "Wernher von Braun at Marshall",
+   "caption": "Wernher von Braun in a 1960 NASA photograph. He was the first director of the Marshall Space Flight Center, from July 1, 1960 to January 27, 1970.",
+   "creator": "NASA Marshall Space Flight Center",
+   "date": "1960",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wernher_von_Braun_1960.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wernher_von_Braun_1960.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NASA/Marshall Space Flight Center, 1960. Wikimedia Commons. Public domain.",
+   "alt": "Portrait of Wernher von Braun in a suit"
+  },
+  {
+   "id": "19-10",
+   "claim_id": "c9",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "image",
+   "title": "Von Braun and the Saturn V engines",
+   "caption": "Wernher von Braun beside the five F-1 engines of the Saturn V Dynamic Test Vehicle in Huntsville, Alabama. NASA's biography calls him the chief architect of the Saturn V.",
+   "creator": "NASA",
+   "date": "About 1969",
+   "source_url": "https://commons.wikimedia.org/wiki/File:S-IC_engines_and_Von_Braun.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/S-IC_engines_and_Von_Braun.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NASA, MSFC-0201422. Wikimedia Commons. Public domain.",
+   "alt": "Man in a suit standing below five enormous rocket engine nozzles"
+  },
+  {
+   "id": "19-11",
+   "claim_id": "c10",
+   "place_after": "Hubertus Strughold, who had directed aviation medicine research under the Reich,",
+   "type": "document",
+   "title": "The Air Force compendium of Strughold's papers",
+   "caption": "This July 1977 US Air Force volume says Hubertus Strughold earned the right to be called the \"Father of Space Medicine.\" Its biography says he directed the Aeromedical Research Institute in Berlin before 1945.",
+   "creator": "USAF School of Aerospace Medicine",
+   "date": "July 1977",
+   "source_url": "https://apps.dtic.mil/sti/pdfs/ADA044985.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "USAF School of Aerospace Medicine, Compendium of Aerospace Medicine, vol. I, 1977. DTIC ADA044985.",
+   "alt": "Report on Hubertus Strughold's papers from the US Air Force"
+  },
+  {
+   "id": "19-12",
+   "claim_id": "c10",
+   "place_after": "Hubertus Strughold, who had directed aviation medicine research under the Reich,",
+   "type": "image",
+   "title": "Hubertus Strughold in a television studio",
+   "caption": "Hubertus Strughold, at right, with Dr. John Rider during production of KUHT-TV's program Doctors in Space.",
+   "creator": "KUHT",
+   "date": "Not stated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clapperboard.jpg",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "KUHT. Courtesy of Special Collections, University of Houston Libraries.",
+   "alt": "Three men on a television set, one holding a clapperboard"
+  },
+  {
+   "id": "19-13",
+   "claim_id": "c11",
+   "place_after": "Hubertus Strughold, who had directed aviation medicine research under the Reich,",
+   "type": "document",
+   "title": "Los Angeles Times on Rudolph, 1984",
+   "caption": "A Los Angeles Times article of November 4, 1984, from CIA files. It identifies Arthur Rudolph as V-2 production manager at the Mittelwerk and later NASA's Saturn V project director, and says he left and renounced his citizenship rather than face deportation.",
+   "creator": "Rudy Abramson, Los Angeles Times",
+   "date": "November 4, 1984",
+   "source_url": "https://www.cia.gov/readingroom/node/1914106",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Rudy Abramson, Los Angeles Times, November 4, 1984. CIA Reading Room.",
+   "alt": "Newspaper clipping about Arthur Rudolph's wartime past"
+  },
+  {
+   "id": "19-14",
+   "claim_id": "c12",
+   "place_after": "Reinhard Gehlen had run Foreign Armies East, the German military",
+   "type": "image",
+   "title": "Reinhard Gehlen in Wehrmacht uniform",
+   "caption": "Reinhard Gehlen in German army uniform, from a newspaper reproduction dated August 25, 1954. He had headed Foreign Armies East during the war.",
+   "creator": "Unknown",
+   "date": "Reproduction dated August 25, 1954",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-27237-0001,_Reinhard_Gehlen.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bundesarchiv_Bild_183-27237-0001%2C_Reinhard_Gehlen.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-27237-0001 / Unknown photographer / CC BY-SA 3.0 DE.",
+   "alt": "Black and white portrait of Reinhard Gehlen in military uniform"
+  },
+  {
+   "id": "19-15",
+   "claim_id": "c13",
+   "place_after": "Reinhard Gehlen had run Foreign Armies East, the German military",
+   "type": "document",
+   "title": "The CIA's biographic sketch of Gehlen",
+   "caption": "A declassified CIA sketch says Gehlen headed Fremde Heere Ost, hid his files in the Bavarian Alps and surrendered to the Americans. It records US Army sponsorship from 1946, CIA control from 1949, and the first presidency of the West German service in 1956.",
+   "creator": "Central Intelligence Agency",
+   "date": "Not stated",
+   "source_url": "https://archive.org/stream/GEHLEN-Reinhard-CIA-files/GEHLEN-Reinhard-CIA-file-VOL-1_f&c322_djvu.txt",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Central Intelligence Agency, Reinhard Gehlen file, vol. 1. Internet Archive.",
+   "alt": "Text of a declassified CIA biographic sketch of Reinhard Gehlen"
+  },
+  {
+   "id": "19-16",
+   "claim_id": "c14",
+   "place_after": "He was permitted to reconstitute his organization under American funding",
+   "type": "document",
+   "title": "The CIA and Nazi War Criminals",
+   "caption": "The National Security Archive's collection of declassified CIA documents on the Gehlen Organization, first run by the US Army and later taken on by the CIA. The CIA history included in it calls the operation a \"double edged sword.\"",
+   "creator": "National Security Archive, George Washington University",
+   "date": "Documents from the 1940s and 1950s",
+   "source_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/index.htm",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Security Archive, Electronic Briefing Book No. 146.",
+   "alt": "Web page listing declassified CIA documents about the Gehlen Organization"
+  },
+  {
+   "id": "19-x1",
+   "claim_id": "c9",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in the SS",
+   "type": "x_post",
+   "title": "Von Braun as Marshall director",
+   "caption": "The NASA History Office posted this photo on November 14, 2017, with the text that Marshall director Wernher von Braun did a pressure suit test in the center's neutral buoyancy tank in 1967.",
+   "creator": "@NASAhistory",
+   "date": "November 14, 2017",
+   "source_url": "https://x.com/NASAhistory/status/930450425685381121",
+   "file_url": "",
+   "embed_url": "https://x.com/NASAhistory/status/930450425685381121",
+   "delivery": "embed",
+   "credit_line": "NASA History Office (@NASAhistory) on X, November 14, 2017.",
+   "alt": "Black and white photo of a person in a pressure suit and helmet in a water tank."
+  }
+ ]
+}

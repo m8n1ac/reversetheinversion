@@ -425,6 +425,8 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 .frame :is(img, video, iframe) { width: 100%; }
 .content .ev > .frame { width: 100%; margin-inline: 0; }
 .frame.picture img { max-height: 17rem; object-fit: cover; object-position: 50% 5%; } /* the top of a tall picture; the viewer shows all of it */
+.content .frame.picture img { margin-inline: auto; } /* a small picture keeps its own size */
+.frame.picture.whole img { object-fit: contain; }
 .film { aspect-ratio: 16 / 9; background: #000; }
 .content .film :is(img, video, iframe), .film :is(img, video, iframe) { height: 100%; max-height: none; object-fit: cover; border: 0; }
 .frame.film > video[controls] { object-fit: contain; } /* an upright video plays whole */

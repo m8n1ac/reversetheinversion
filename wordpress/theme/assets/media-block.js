@@ -10,7 +10,7 @@
     ['embed', 'Video or post link', 'YouTube, Internet Archive, C-SPAN, X or Instagram'],
     ['preview', 'Preview picture', 'Write plain to show the title instead of the video site’s own picture'],
     ['alt', 'Picture description', 'For readers who can’t see it'],
-    ['claim', 'Supports', 'Only for media away from its paragraph: the words it backs', c.TextareaControl],
+    ['claim', 'Passage', 'Only for media away from its paragraph: the words it is about', c.TextareaControl],
   ];
   blocks.registerBlockType('rti/media', {
     edit: ({ attributes, setAttributes }) => el('div', blockEditor.useBlockProps(),

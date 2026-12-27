@@ -1,0 +1,282 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In 1965 the sugar industry's research foundation commissioned a review of the evidence on diet and heart disease, set its objective, and read the drafts before publication"
+  },
+  {
+   "id": "c2",
+   "text": "The review appeared in the New England Journal of Medicine in 1967, named fat and cholesterol as the dietary causes of coronary heart disease, and did not disclose who had paid for it"
+  },
+  {
+   "id": "c3",
+   "text": "In 2016 Cristin Kearns, Laura Schmidt and Stanton Glantz of the University of California, San Francisco published an analysis of internal Sugar Research Foundation (SRF) documents in JAMA Internal Medicine"
+  },
+  {
+   "id": "c4",
+   "text": "A key archive was the papers of Roger Adams, a University of Illinois professor who sat on the SRF's scientific advisory board from 1959 to 1971"
+  },
+  {
+   "id": "c6",
+   "text": "The SRF paid them $6,500 in all, about $48,900 in 2016 dollars"
+  },
+  {
+   "id": "c8",
+   "text": "Walter Willett of Harvard told STAT that at the time the evidence against fat was \"considerably stronger,\" while adding that such funding \"could induce some subtle bias, even if unconscious\""
+  },
+  {
+   "id": "c10",
+   "text": "Hegsted later ran the human nutrition unit at the Department of Agriculture and helped draft the Senate's 1977 Dietary Goals"
+  },
+  {
+   "id": "c11",
+   "text": "The British physiologist John Yudkin argued from 1957 onward that sucrose was at least as important as saturated fat in heart disease"
+  },
+  {
+   "id": "c12",
+   "text": "In 1972 he published Pure, White and Deadly; the publisher of the 2012 edition says Yudkin \"was ignored by the majority of the medical profession and rubbished by the food industry\""
+  },
+  {
+   "id": "c13",
+   "text": "In 2017 Kearns, Glantz and a co-author reported in PLOS Biology on Project 259, an animal study at the University of Birmingham led by W.F.R. Pover"
+  },
+  {
+   "id": "c17",
+   "text": "In 1977 the Senate Select Committee on Nutrition and Human Needs, chaired by George McGovern, set a goal to \"Reduce the consumption of refined and other processed sugars by about 45 percent\""
+  },
+  {
+   "id": "c19",
+   "text": "A numeric sugar limit appeared only in the 2015–2020 edition, \"the first to recommend that we consume less than 10 percent of our daily intake of calories from added sugars\""
+  },
+  {
+   "id": "c20",
+   "text": "Kearns said the findings stood \"in stark contrast to its public position, then and now, that all calories are created equal\""
+  }
+ ],
+ "items": [
+  {
+   "id": "28-01",
+   "claim_id": "c2",
+   "place_after": "In 1965 the sugar industry's research foundation commissioned a review of",
+   "type": "document",
+   "title": "The 1967 review in the New England Journal of Medicine",
+   "caption": "The PubMed record for the first part of the review, \"Dietary fats, carbohydrates and atherosclerotic vascular disease,\" by McGandy, Hegsted and Stare, published July 27, 1967. The record confirms the paper, not who funded it.",
+   "creator": "Robert B. McGandy, D. Mark Hegsted and Fredrick J. Stare",
+   "date": "July 27, 1967",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/5339697/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "McGandy, Hegsted and Stare, N Engl J Med 1967;277:186-192. PubMed 5339697.",
+   "alt": "PubMed record for the 1967 New England Journal of Medicine review"
+  },
+  {
+   "id": "28-02",
+   "claim_id": "c1",
+   "place_after": "In 2016 Cristin Kearns, Laura Schmidt and Stanton Glantz of the",
+   "type": "document",
+   "title": "The 2016 JAMA Internal Medicine analysis",
+   "caption": "The 2016 study, free to read. It documents Project 226, the $6,500 payment and Hickson's \"quite what we had in mind\" letter. The authors also say there is no direct evidence that the industry wrote or changed the manuscript.",
+   "creator": "Cristin E. Kearns, Laura A. Schmidt and Stanton A. Glantz",
+   "date": "2016",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Kearns, Schmidt and Glantz, JAMA Intern Med 2016. doi:10.1001/jamainternmed.2016.5394.",
+   "alt": "Online text of the 2016 JAMA Internal Medicine study"
+  },
+  {
+   "id": "28-03",
+   "claim_id": "c3",
+   "place_after": "In 2016 Cristin Kearns, Laura Schmidt and Stanton Glantz of the",
+   "type": "video",
+   "title": "Cristin Kearns presents the sugar industry documents",
+   "caption": "Cristin Kearns, lead author of the 2016 study, presents the sugar industry documents at a CrossFit Health event on October 13, 2019. CrossFit hosted the talk and published this recording.",
+   "creator": "CrossFit",
+   "date": "October 13, 2019 (lecture)",
+   "source_url": "https://www.youtube.com/watch?v=TkM4XkU2tE4",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/TkM4XkU2tE4",
+   "delivery": "embed",
+   "credit_line": "CrossFit, lecture by Cristin Kearns, October 13, 2019. YouTube.",
+   "alt": "Video of a lecture by Cristin Kearns on sugar industry documents"
+  },
+  {
+   "id": "28-04",
+   "claim_id": "c4",
+   "place_after": "In 2016 Cristin Kearns, Laura Schmidt and Stanton Glantz of the",
+   "type": "document",
+   "title": "The Roger Adams Papers",
+   "caption": "The Roger Adams Papers in the UCSF Industry Documents Library: 1,426 documents from 1942 to 1976, selected from the University of Illinois Archives. The page says Adams served on the sugar foundation's Scientific Advisory Board from 1959 to 1971.",
+   "creator": "University of Illinois Archives; UCSF Industry Documents Library",
+   "date": "1942-1976",
+   "source_url": "https://www.industrydocuments.ucsf.edu/food/collections/roger-adams-papers",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Roger Adams Papers, University of Illinois Archives, via UCSF Industry Documents Library.",
+   "alt": "UCSF Industry Documents Library page for the Roger Adams Papers"
+  },
+  {
+   "id": "28-05",
+   "claim_id": "c6",
+   "place_after": "The review was written by D. Mark Hegsted and Robert McGandy",
+   "type": "video",
+   "title": "PBS NewsHour: how the sugar industry paid experts",
+   "caption": "PBS NewsHour, September 13, 2016. Gwen Ifill talks with New York University nutrition professor Marion Nestle about the sugar industry's payments to Harvard researchers. Ifill notes that disclosing such conflicts was not routine at the time.",
+   "creator": "PBS NewsHour",
+   "date": "September 13, 2016",
+   "source_url": "https://www.youtube.com/watch?v=ylOpXKOJbOY",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/ylOpXKOJbOY",
+   "delivery": "embed",
+   "credit_line": "PBS NewsHour, September 13, 2016. YouTube.",
+   "alt": "PBS NewsHour video segment on sugar industry payments to researchers"
+  },
+  {
+   "id": "28-06",
+   "claim_id": "c8",
+   "place_after": "The published review played down evidence that sucrose was also a",
+   "type": "document",
+   "title": "STAT report with photographs of the \"sugar papers\"",
+   "caption": "STAT's 2016 report carries Walter Willett's comments, the Sugar Association's reply and Hegsted's later career. Its photographs show Cristin Kearns and the documents she calls the \"sugar papers\" in her UCSF office.",
+   "creator": "STAT; photographs by Elizabeth D. Herman",
+   "date": "September 12, 2016",
+   "source_url": "https://www.statnews.com/2016/09/12/sugar-industry-harvard-research/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "STAT, September 12, 2016. Photographs by Elizabeth D. Herman for STAT.",
+   "alt": "STAT news report on the sugar industry and Harvard research"
+  },
+  {
+   "id": "28-07",
+   "claim_id": "c10",
+   "place_after": "The published review played down evidence that sucrose was also a",
+   "type": "document",
+   "title": "Harvard's obituary of D. Mark Hegsted",
+   "caption": "Harvard's 2009 obituary says Hegsted was named administrator of human nutrition at the Department of Agriculture in 1978. It credits him as the originator of the \"Dietary Goals,\" the forerunner of the Dietary Guidelines.",
+   "creator": "Harvard Gazette",
+   "date": "June 2009",
+   "source_url": "https://news.harvard.edu/gazette/story/2009/06/d-mark-hegsted-national-force-in-science-of-human-nutrition-dies",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Harvard Gazette, June 2009.",
+   "alt": "Harvard Gazette obituary of D. Mark Hegsted"
+  },
+  {
+   "id": "28-08",
+   "claim_id": "c11",
+   "place_after": "The British physiologist John Yudkin argued from 1957 onward that sucrose",
+   "type": "image",
+   "title": "John Yudkin",
+   "caption": "John Yudkin (1910-1995), the British physiologist who argued that sugar was a cause of heart disease and wrote Pure, White and Deadly, in a portrait from around 1970.",
+   "creator": "Joanna Spence",
+   "date": "circa 1970",
+   "source_url": "https://commons.wikimedia.org/wiki/File:John_Yudkin.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/John_Yudkin.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Joanna Spence, circa 1970. Courtesy of Michael Yudkin, via Wikimedia Commons. CC BY 4.0.",
+   "alt": "Portrait of John Yudkin"
+  },
+  {
+   "id": "28-09",
+   "claim_id": "c12",
+   "place_after": "The British physiologist John Yudkin argued from 1957 onward that sucrose",
+   "type": "document",
+   "title": "Pure, White and Deadly, 2012 edition",
+   "caption": "Penguin's page for its 2012 edition of Yudkin's book. The publisher says that in 1972 he \"was ignored by the majority of the medical profession and rubbished by the food industry.\" That is the publisher's description.",
+   "creator": "Penguin Books",
+   "date": "November 1, 2012 (edition)",
+   "source_url": "https://www.penguin.co.uk/books/9417/pure-white-and-deadly-by-lustig-john-yudkin-robert/9780241965290",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Penguin Books UK.",
+   "alt": "Penguin web page for Pure, White and Deadly"
+  },
+  {
+   "id": "28-10",
+   "claim_id": "c13",
+   "place_after": "In 2017 Kearns, Glantz and a co-author reported in PLOS Biology",
+   "type": "document",
+   "title": "Project 259 in PLOS Biology, with diagram",
+   "caption": "The 2017 study of Project 259, free to read. Its Figure 1 diagrams the germ-free rat experiment and what was reported to the foundation. The authors say the reason the results were never published is not clear.",
+   "creator": "Cristin E. Kearns, Dorie Apollonio and Stanton A. Glantz",
+   "date": "2017",
+   "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.2003460",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Kearns, Apollonio and Glantz, PLOS Biology 2017. doi:10.1371/journal.pbio.2003460. CC BY 4.0.",
+   "alt": "PLOS Biology article on the sugar industry's Project 259"
+  },
+  {
+   "id": "28-11",
+   "claim_id": "c17",
+   "place_after": "In 1977 the Senate Select Committee on Nutrition and Human Needs",
+   "type": "image",
+   "title": "Title page of the 1977 Dietary Goals",
+   "caption": "Title page of Dietary Goals for the United States, second edition, prepared by the staff of the Senate Select Committee on Nutrition and Human Needs, December 1977. This edition set the goal of cutting refined and processed sugars by about 45 percent.",
+   "creator": "US Senate Select Committee on Nutrition and Human Needs",
+   "date": "December 1977",
+   "source_url": "https://archive.org/details/CAT79715358",
+   "file_url": "https://archive.org/download/CAT79715358/page/n2_w1280.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Senate Select Committee on Nutrition and Human Needs, December 1977. National Agricultural Library, via Internet Archive. Public domain.",
+   "alt": "Title page of Dietary Goals for the United States, Second Edition, December 1977"
+  },
+  {
+   "id": "28-12",
+   "claim_id": "c17",
+   "place_after": "In 1977 the Senate Select Committee on Nutrition and Human Needs",
+   "type": "image",
+   "title": "Senator George McGovern",
+   "caption": "Senator George McGovern in a photograph dated June 30, 1972. He chaired the Senate Select Committee on Nutrition and Human Needs, which issued the Dietary Goals in 1977.",
+   "creator": "Warren K. Leffler",
+   "date": "June 30, 1972",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GeorgeStanleyMcGovern.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/GeorgeStanleyMcGovern.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Warren K. Leffler, June 30, 1972. Library of Congress, ppmsca.19602. Public domain.",
+   "alt": "Senator George McGovern speaking, 1972"
+  },
+  {
+   "id": "28-13",
+   "claim_id": "c19",
+   "place_after": "In 1977 the Senate Select Committee on Nutrition and Human Needs",
+   "type": "document",
+   "title": "The 2015-2020 Dietary Guidelines, executive summary",
+   "caption": "Executive summary of the 2015-2020 Dietary Guidelines for Americans. Page 3 tells Americans to \"consume less than 10 percent of calories per day from added sugars.\"",
+   "creator": "US Department of Health and Human Services and US Department of Agriculture",
+   "date": "March 2016 (this printing)",
+   "source_url": "https://odphp.health.gov/sites/default/files/2019-10/DGA_Executive-Summary.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "HHS and USDA, Dietary Guidelines for Americans 2015-2020, executive summary.",
+   "alt": "Executive summary of the 2015-2020 Dietary Guidelines"
+  },
+  {
+   "id": "28-14",
+   "claim_id": "c20",
+   "place_after": "A study that is never finished leaves nothing to cite, and",
+   "type": "document",
+   "title": "UCSF announcement of the Project 259 study",
+   "caption": "UCSF's November 21, 2017, announcement of the Project 259 study. It carries Cristin Kearns's statement that the findings stood \"in stark contrast\" to the industry's public position on calories, with photographs of Kearns and co-author Stanton Glantz.",
+   "creator": "University of California, San Francisco",
+   "date": "November 21, 2017",
+   "source_url": "https://ucsf.edu/news/2017/11/409116/sugar-industry-suppressed-evidence-health-risks-sucrose",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "University of California, San Francisco, November 21, 2017.",
+   "alt": "UCSF news page on the sugar industry study"
+  }
+ ]
+}

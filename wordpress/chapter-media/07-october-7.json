@@ -1,0 +1,327 @@
+{
+ "claims": [
+  {
+   "id": "c2",
+   "text": "On October 7, 2023, Hamas and allied militants breached the Gaza perimeter, attacked civilian and military targets, and took hostages"
+  },
+  {
+   "id": "c5",
+   "text": "significant reinforcements arrived hours after the initial breaches"
+  },
+  {
+   "id": "c6",
+   "text": "The IDF’s own 2025 inquiry found the Gaza Division overrun for nearly ten hours"
+  },
+  {
+   "id": "c8",
+   "text": "a detailed attack plan obtained by Israeli intelligence more than a year earlier"
+  },
+  {
+   "id": "c9",
+   "text": "Egyptian warnings that, according to the chairman of the U.S. House Foreign Affairs Committee, reached Israel days before (a claim the Prime Minister’s office denied)"
+  },
+  {
+   "id": "c10",
+   "text": "were not acted upon at the level required to prevent or blunt the assault"
+  },
+  {
+   "id": "c11",
+   "text": "The “Hannibal Directive” and related rules of engagement, whose existence has been confirmed in Israeli reporting, authorized the use of force against captured personnel to prevent their removal into Gaza"
+  },
+  {
+   "id": "c15",
+   "text": "Israeli officials have acknowledged in on-the-record statements"
+  },
+  {
+   "id": "c17",
+   "text": "Qatari funds were permitted to enter Gaza for humanitarian and salary purposes with Israeli knowledge and facilitation"
+  },
+  {
+   "id": "c19",
+   "text": "The same funds that sustained the Hamas administration also sustained its military wing"
+  },
+  {
+   "id": "c21",
+   "text": "as a justification for the continued separation of Gaza, as a foil for the Palestinian Authority"
+  },
+  {
+   "id": "c23",
+   "text": "has been articulated by Israeli strategists for more than a decade prior to October 7"
+  }
+ ],
+ "items": [
+  {
+   "id": "07-01",
+   "claim_id": "c2",
+   "place_after": "On October 7, 2023, Hamas and allied militants breached the Gaza perimeter,",
+   "type": "image",
+   "title": "Damaged building in Kibbutz Be'eri",
+   "caption": "A damaged building in Kibbutz Be'eri on October 11, 2023, four days after the Hamas-led attack. Photograph by Israel's Government Press Office.",
+   "creator": "Kobi Gideon, Government Press Office of Israel",
+   "date": "October 11, 2023",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gaza_envelope_after_coordinated_surprise_offensive_on_Israel,_October_2023_(KBG_GPO05).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gaza_envelope_after_coordinated_surprise_offensive_on_Israel%2C_October_2023_%28KBG_GPO05%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Kobi Gideon, Government Press Office of Israel, October 11, 2023. Wikimedia Commons. CC BY-SA 3.0.",
+   "alt": "Damaged building in Kibbutz Be'eri, October 2023"
+  },
+  {
+   "id": "07-02",
+   "claim_id": "c2",
+   "place_after": "On October 7, 2023, Hamas and allied militants breached the Gaza perimeter,",
+   "type": "document",
+   "title": "Human Rights Watch report on October 7",
+   "caption": "Human Rights Watch's 2024 report documents an assault led by Hamas's armed wing, joined by at least four other armed groups, with 251 people taken to Gaza. It found many communities went unprotected for hours. The report describes killings in detail.",
+   "creator": "Human Rights Watch",
+   "date": "July 17, 2024",
+   "source_url": "https://www.hrw.org/report/2024/07/17/i-cant-erase-all-the-blood-from-my-mind/palestinian-armed-groups-october-7",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Human Rights Watch, July 17, 2024.",
+   "alt": "Human Rights Watch report page on the October 7 assault"
+  },
+  {
+   "id": "07-03",
+   "claim_id": "c5",
+   "place_after": "Israeli military doctrine for the Gaza envelope called for rapid reinforcement and containment",
+   "type": "document",
+   "title": "The military's Be'eri inquiry",
+   "caption": "The Israeli military's own Be'eri inquiry says it was \"not prepared for the extensive infiltration scenario.\" Fighters entered from 6:45 a.m., the first soldiers came after 9:00, and larger forces gathered only from 1:30 p.m.",
+   "creator": "Israel Defense Forces",
+   "date": "July 11, 2024",
+   "source_url": "https://www.idf.il/en/mini-sites/710-the-inquiries/all-of-the-710-inquiries/battle-of-kibbutz-beeri-the-inquiry/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Israel Defense Forces, Battle of Kibbutz Be'eri: The Inquiry, July 11, 2024.",
+   "alt": "Israeli military web page with findings on the battle at Kibbutz Be'eri"
+  },
+  {
+   "id": "07-04",
+   "claim_id": "c6",
+   "place_after": "Israeli military doctrine for the Gaza envelope called for rapid reinforcement and containment",
+   "type": "document",
+   "title": "The 2025 military inquiries, reported in full",
+   "caption": "The Times of Israel's account of the military's 2025 inquiries: the Gaza Division was \"defeated\" for nearly ten hours. Only 767 troops were on the border when an attack by over 5,000 began, and troops reached every site only by 4 p.m.",
+   "creator": "The Times of Israel",
+   "date": "February 27, 2025",
+   "source_url": "https://www.timesofisrael.com/767-troops-faced-5000-terrorists-gaza-division-was-overrun-for-hours-idf-oct-7-probe/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Times of Israel, February 27, 2025.",
+   "alt": "News article on the Israeli military's October 7 inquiries"
+  },
+  {
+   "id": "07-06",
+   "claim_id": "c10",
+   "place_after": "Israeli military doctrine for the Gaza envelope called for rapid reinforcement and containment",
+   "type": "document",
+   "title": "Chief of staff accepts responsibility",
+   "caption": "In a statement released February 27, 2025, with the military's inquiries, chief of staff Lt. Gen. Herzi Halevi said: \"I was the commander of the military on October 7th, and I have my own responsibility.\"",
+   "creator": "Israel Defense Forces",
+   "date": "February 27, 2025",
+   "source_url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/february-25-pr/the-chief-of-the-general-staff-regarding-the-idf-s-inquiries/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Israel Defense Forces press release, February 27, 2025.",
+   "alt": "Israeli military press release of February 27, 2025"
+  },
+  {
+   "id": "07-07",
+   "claim_id": "c2",
+   "place_after": "On October 7, 2023, Hamas and allied militants breached the Gaza perimeter,",
+   "type": "image",
+   "title": "The border fence at Nahal Oz, 2015",
+   "caption": "The security fence and a military observation post at Nahal Oz, beside the Gaza Strip, photographed in 2015, eight years before the attack.",
+   "creator": "Shlomo Roded",
+   "date": "2015",
+   "source_url": "https://commons.wikimedia.org/wiki/File:99575_nahal_oz_-_the_security_fence_and_the_idf_observat_PikiWiki_Israel.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/99575_nahal_oz_-_the_security_fence_and_the_idf_observat_PikiWiki_Israel.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Shlomo Roded, 2015. PikiWiki Israel, via Wikimedia Commons. CC BY 2.5.",
+   "alt": "Border fence and military observation post at Nahal Oz"
+  },
+  {
+   "id": "07-10",
+   "claim_id": "c9",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed by Israeli",
+   "type": "image",
+   "title": "Representative Michael McCaul",
+   "caption": "Representative Michael McCaul in an official photograph dated 2013. He chaired the House Foreign Affairs Committee in October 2023.",
+   "creator": "United States Congress",
+   "date": "July 19, 2013",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_McCaul_official_photo.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Michael_McCaul_official_photo.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "United States Congress, 2013. Wikimedia Commons. Public domain.",
+   "alt": "Official photograph of Representative Michael McCaul"
+  },
+  {
+   "id": "07-11",
+   "claim_id": "c9",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed by Israeli",
+   "type": "document",
+   "title": "McCaul on the Egyptian warning",
+   "caption": "The Times of Israel reports McCaul's statement that Egypt warned Israel three days before the attack, along with Netanyahu's denial. The warning itself has not been published.",
+   "creator": "The Times of Israel",
+   "date": "October 11, 2023",
+   "source_url": "https://timesofisrael.com/top-us-lawmaker-affirms-cairo-warned-israel-days-before-onslaught/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Times of Israel, October 11, 2023.",
+   "alt": "News article on Representative McCaul's statement about an Egyptian warning"
+  },
+  {
+   "id": "07-12",
+   "claim_id": "c10",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed by Israeli",
+   "type": "document",
+   "title": "Six failures: the 2025 expert review",
+   "caption": "In November 2025 an expert committee reviewing the military's own inquiries named six main causes, including misreading Hamas, the intelligence failure and poor decisions the night of the attack. It did not examine the political leadership.",
+   "creator": "Ynet",
+   "date": "November 10, 2025",
+   "source_url": "https://www.ynetnews.com/article/rkt4boyxwl",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Ynet, November 10, 2025.",
+   "alt": "News article on the expert review of the October 7 inquiries"
+  },
+  {
+   "id": "07-13",
+   "claim_id": "c11",
+   "place_after": "The “Hannibal Directive” and related rules of engagement, whose existence has been",
+   "type": "document",
+   "title": "UN commission on the Hannibal Directive",
+   "caption": "A UN commission recorded a tank crew member's statement that his crew applied the \"Hannibal Directive.\" It said forces likely did so in at least two other cases, killing up to 14 Israeli civilians. The military's Be'eri inquiry says tank shells fired at a house there harmed no civilians inside it.",
+   "creator": "UN Independent International Commission of Inquiry",
+   "date": "June 14, 2024",
+   "source_url": "https://www.ecoi.net/en/file/local/2110832/g2408664.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "United Nations, A/HRC/56/26, June 14, 2024. Copy at ecoi.net.",
+   "alt": "United Nations report on the October 7 attack and the war in Gaza"
+  },
+  {
+   "id": "07-14",
+   "claim_id": "c17",
+   "place_after": "Israeli officials have acknowledged in on-the-record statements and in Knesset testimony",
+   "type": "video",
+   "title": "Mark Mazzetti on Qatari money and Israel",
+   "caption": "New York Times reporter Mark Mazzetti discusses the Qatari money on MS NOW. The video's title quotes him saying Israel \"allowed millions, even billions of dollars\" to flow to Hamas. Content warning: the video may show destruction and people in distress.",
+   "creator": "MS NOW",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=grqDNWWCUkE",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "MS NOW, YouTube.",
+   "alt": "MS NOW news video: Mark Mazzetti on Qatari money and Israel",
+   "preview": "plain"
+  },
+  {
+   "id": "07-15",
+   "claim_id": "c17",
+   "place_after": "Israeli officials have acknowledged in on-the-record statements and in Knesset testimony",
+   "type": "document",
+   "title": "Letters asking Qatar to keep paying",
+   "caption": "Israel Hayom shows letters published by TIME in October 2026. In one, a 2020 letter from an Israeli National Security Council official stresses the importance of continuing Qatar's \"humanitarian financial assistance\" to Gaza.",
+   "creator": "Israel Hayom, citing TIME",
+   "date": "October 18, 2026",
+   "source_url": "https://www.israelhayom.com/2026/10/18/documents-reveal-netanyahu-government-asked-qatar-to-keep-funding-gaza/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Israel Hayom, October 18, 2026, citing TIME.",
+   "alt": "News article reproducing letters between Israeli officials and Qatar"
+  },
+  {
+   "id": "07-16",
+   "claim_id": "c15",
+   "place_after": "Israeli officials have acknowledged in on-the-record statements and in Knesset testimony",
+   "type": "document",
+   "title": "Netanyahu on the Qatari money, May 2025",
+   "caption": "At a May 21, 2025 press conference, Prime Minister Netanyahu said the Qatari money went in on the recommendation of the Shin Bet and the Mossad. He denied that it enabled the October 7 attack.",
+   "creator": "The Times of Israel",
+   "date": "May 21, 2025",
+   "source_url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-qatargate-probe-will-be-shown-to-be-a-total-libel/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Times of Israel, May 21, 2025.",
+   "alt": "News report of a Netanyahu press conference"
+  },
+  {
+   "id": "07-17",
+   "claim_id": "c19",
+   "place_after": "The same funds that sustained the Hamas administration also sustained its military",
+   "type": "document",
+   "title": "The Shin Bet's 2025 findings",
+   "caption": "NPR reports the Shin Bet's March 2025 finding that Israel let Qatar send millions of dollars to fund Hamas's governing bureaucracy, and that the money was diverted to its military. Qatar calls the accusation false.",
+   "creator": "NPR",
+   "date": "March 5, 2025",
+   "source_url": "https://www.npr.org/2025/03/05/nx-s1-5318591/israel-shin-bet-security-failure-october-7-attack",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "NPR, March 5, 2025.",
+   "alt": "News article on the Shin Bet's October 7 inquiry"
+  },
+  {
+   "id": "07-18",
+   "claim_id": "c21",
+   "place_after": "The political utility of a contained but not eliminated Hamas",
+   "type": "document",
+   "title": "The 2019 \"keep Palestinians divided\" report",
+   "caption": "A March 2019 Jerusalem Post report on Netanyahu's reasoning, headlined as money to Hamas being part of a strategy to keep Palestinians divided. The words come from an unnamed source paraphrasing him, not from a recording or transcript.",
+   "creator": "Lahav Harkov, The Jerusalem Post",
+   "date": "March 12, 2019",
+   "source_url": "https://jpost.com/arab-israeli-conflict/netanyahu-money-to-hamas-part-of-strategy-to-keep-palestinians-divided-583082",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Lahav Harkov, The Jerusalem Post, March 12, 2019.",
+   "alt": "2019 newspaper article on money to Hamas-run Gaza"
+  },
+  {
+   "id": "07-19",
+   "claim_id": "c23",
+   "place_after": "The political utility of a contained but not eliminated Hamas",
+   "type": "document",
+   "title": "Officials on Hamas as useful, 2007 and 2015",
+   "caption": "The Intercept quotes a 2007 US cable in which military intelligence chief Amos Yadlin said Israel would be \"happy\" if Hamas took Gaza, and a 2015 interview in which Bezalel Smotrich called Hamas \"an asset.\"",
+   "creator": "The Intercept",
+   "date": "October 14, 2023",
+   "source_url": "https://theintercept.com/2023/10/14/hamas-israel-palestinian-authority/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The Intercept, October 14, 2023.",
+   "alt": "News article quoting Israeli officials on Hamas"
+  },
+  {
+   "id": "07-20",
+   "claim_id": "c8",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed by Israeli",
+   "type": "document",
+   "title": "The \"Jericho Wall\" attack plan",
+   "caption": "The New York Times reported that Israeli officials had a Hamas battle plan of about 40 pages, called \"Jericho Wall,\" more than a year before the attack. They dismissed it as too ambitious for Hamas to carry out.",
+   "creator": "Ronen Bergman and Adam Goldman, The New York Times",
+   "date": "November 30, 2023",
+   "source_url": "https://www.boston.com/news/world-news/2023/11/30/israel-knew-hamass-attack-plan-more-than-a-year-ago/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Ronen Bergman and Adam Goldman, The New York Times, via Boston.com, November 30, 2023.",
+   "alt": "News article on the Hamas attack plan Israel obtained before October 7"
+  }
+ ]
+}
