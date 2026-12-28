@@ -2,7 +2,7 @@
 $entries = rti_entries();
 $groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
-get_header(); ?>
+get_header(); the_post(); ?>
 <section class="hero wide">
   <div class="hero-art">
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
@@ -14,6 +14,11 @@ get_header(); ?>
   </h1>
 </section>
 <script>document.querySelector('.hero').classList.add('go')</script>
+
+<?php // The text of the Home page itself, such as a quote: Pages > Home.
+if (get_the_content()) : ?>
+<div class="home-text wide"><?php the_content(); ?></div>
+<?php endif; ?>
 
 <div class="home-body band wide">
   <section class="framework" aria-labelledby="framework-title">

@@ -3,9 +3,10 @@
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
 - `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page picture and the site icon (`import.php` runs both).
+- `set-quote.php` puts the Bukele quote on the home page and the picture of his post on the About page, once. After that both are edited in WordPress, under Pages.
 - `add-media.php` puts cited pictures, documents, films and posts beside the text of entries, from one JSON file per entry. Each becomes a "Cited media" block that can be edited in WordPress. Running it again for an entry replaces what it added there, with any edits made to those blocks.
 - `chapter-media/` those JSON files, for entries whose media is live.
-- `media/` the prism at the top of the home page, the first poster, the site icon and the layout the share picture (`public/og.png`) is made from.
+- `media/` the prism at the top of the home page, the first poster, the picture of the Bukele post, the site icon and the layout the share picture (`public/og.png`) is made from.
 - `server/` the PHP and nginx settings.
 
 ## Set up the private copy

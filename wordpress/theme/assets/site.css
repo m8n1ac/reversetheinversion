@@ -175,6 +175,12 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   30% { transform: perspective(var(--depth, 900px)) rotateX(180deg); opacity: 1; }
   100% { transform: perspective(var(--depth, 900px)) rotateX(0); opacity: 1; }
 }
+/* A quote under the headline. */
+.home-text { padding-bottom: 4rem; }
+.home-text blockquote { border-left: 2px solid var(--gold); padding-left: clamp(1.25rem, 3vw, 2rem); }
+.home-text blockquote p { font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.25rem); font-style: italic; line-height: 1.35; text-wrap: pretty; }
+.home-text cite { display: block; margin-top: 1.25rem; font-family: var(--mono); font-size: .875rem; font-style: normal; line-height: 1.6; color: var(--text); }
+.home-text cite a { text-decoration: underline; }
 /* The Covenant site's panel at the end of the home page, in its own colours. */
 @font-face { font-family: 'Cormorant Garamond'; src: url(cormorant-garamond-500.woff2) format('woff2'); font-weight: 500; font-display: swap; }
 .site-panel { display: grid; align-items: center; gap: 1.75rem; padding: clamp(1.5rem, 4vw, 3.5rem); border: 2px solid var(--edge); color: var(--ink); background: var(--ground); transition: box-shadow .25s, border-color .25s; }
