@@ -3,7 +3,8 @@
  * Puts cited media beside the text of entries, from a folder holding one JSON file per entry (<slug>.json):
  *   wp eval-file wordpress/add-media.php /path/to/folder <slug> [<slug> …]
  * Items sit beside their paragraph while there is room near it; the rest go to "More evidence" after the text.
- * Every item needs a place in the text, or nothing in that entry changes. Items added by an earlier run are replaced;
+ * An item about no one passage (empty place_after) also goes there. Any other item needs a place in the text, or nothing
+ * in that entry changes. Items added by an earlier run are replaced;
  * the text itself, and media added by hand in WordPress, stay as they are.
  */
 if (!defined('WP_CLI') || !WP_CLI) exit;
@@ -128,11 +129,12 @@ foreach ($slugs as $slug) {
         if ($b['blockName'] === 'core/paragraph') $paragraphs[] = rti_words($b['innerHTML']);
         return [$b];
     });
-    $places = [];
+    $places = $general = [];
     foreach ($items as $item) {
+        if ($item['delivery'] === 'embed' && !rti_player($item['embed_url'])) WP_CLI::error("{$item['id']}: no player for {$item['embed_url']}");
+        if ($item['place_after'] === '') { $general[] = $item; continue; }
         $found = array_keys(array_filter($paragraphs, fn($p) => str_contains($p, rti_words($item['place_after']))));
         if (count($found) !== 1) WP_CLI::error(sprintf('%s: %d paragraphs contain "%s".', $item['id'], count($found), $item['place_after']));
-        if ($item['delivery'] === 'embed' && !rti_player($item['embed_url'])) WP_CLI::error("{$item['id']}: no player for {$item['embed_url']}");
         $places[$found[0]][] = $item;
     }
 
@@ -147,6 +149,7 @@ foreach ($slugs as $slug) {
         ]),
     ];
     [$beside, $more] = rti_arrange($blocks, $places);
+    $more = [...$more, ...$general];
 
     $n = 0;
     $blocks = rti_map_blocks($blocks, function (array $b) use ($beside, $block, &$n) {
@@ -157,7 +160,7 @@ foreach ($slugs as $slug) {
     if ($more || $by_hand) {
         $open = '<section class="wp-block-group more-media">';
         $heading = parse_blocks("<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">More evidence</h2>\n<!-- /wp:heading -->")[0];
-        $inner = [$heading, ...array_map(fn($item) => $block($item, '', $claims[$item['claim_id']]), $more), ...$by_hand];
+        $inner = [$heading, ...array_map(fn($item) => $block($item, '', $claims[$item['claim_id']] ?? ''), $more), ...$by_hand];
         $blocks[] = [
             'blockName' => 'core/group', 'attrs' => ['tagName' => 'section', 'className' => 'more-media'], 'innerBlocks' => $inner,
             'innerHTML' => "$open</section>", 'innerContent' => [$open, ...array_fill(0, count($inner), null), '</section>'],

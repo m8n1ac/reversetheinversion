@@ -454,6 +454,22 @@
    "delivery": "embed",
    "credit_line": "The National Archives (UK) (@UkNatArchives) on X, February 19, 2017.",
    "alt": "Handwritten page headed Decypher yourself, with lines proposing an alliance to Mexico."
+  },
+  {
+   "id": "04-r1",
+   "claim_id": "c18",
+   "place_after": "Nor did the sinking bring America in. War came 23",
+   "type": "video",
+   "title": "How WWI Changed America: America Goes to War",
+   "caption": "A video from the National WWI Museum and Memorial, in its series \"How WWI Changed America,\" on the country going to war.",
+   "creator": "National WWI Museum and Memorial",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=GyEqUvij4Bo",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/GyEqUvij4Bo",
+   "delivery": "embed",
+   "credit_line": "National WWI Museum and Memorial, YouTube.",
+   "alt": "Video: How WWI Changed America: America Goes to War"
   }
  ]
 }

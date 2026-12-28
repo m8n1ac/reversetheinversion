@@ -349,6 +349,38 @@
    "delivery": "host",
    "credit_line": "Abbie Rowe, December 8, 1941. National Archives. Public domain.",
    "alt": "President Roosevelt signing the declaration of war against Japan"
+  },
+  {
+   "id": "16-14",
+   "claim_id": "c22",
+   "place_after": "Of the eight battleships struck, six were raised, repaired, and",
+   "type": "video",
+   "title": "Original Pearl Harbor news footage",
+   "caption": "Original news footage of the Pearl Harbor attack, posted by The Atlantic.",
+   "creator": "The Atlantic",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=A2kSnlS4xX8",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/A2kSnlS4xX8",
+   "delivery": "embed",
+   "credit_line": "The Atlantic, YouTube.",
+   "alt": "Video: Original Pearl Harbor news footage"
+  },
+  {
+   "id": "16-r1",
+   "claim_id": "",
+   "place_after": "",
+   "type": "x_post",
+   "title": "The December 7, 1941 telegram",
+   "caption": "The National Archives shows the telegram of December 7, 1941: \"Hostilities with Japan commenced with air raid on Pearl.\"",
+   "creator": "@USNatArchives",
+   "date": "December 1, 2026",
+   "source_url": "https://x.com/USNatArchives/status/2127790823513141682",
+   "file_url": "",
+   "embed_url": "https://x.com/USNatArchives/status/2127790823513141682",
+   "delivery": "embed",
+   "credit_line": "US National Archives (@USNatArchives) on X, December 1, 2026.",
+   "alt": "Post by the National Archives showing the telegram that announced the attack on Pearl Harbor"
   }
  ]
 }

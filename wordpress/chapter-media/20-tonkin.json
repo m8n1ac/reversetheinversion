@@ -337,6 +337,38 @@
    "delivery": "link",
    "credit_line": "Associated Press, via The Seattle Times, November 9, 1995.",
    "alt": "Newspaper report of McNamara's 1995 meeting with General Giap"
+  },
+  {
+   "id": "20-r1",
+   "claim_id": "c5",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox",
+   "type": "video",
+   "title": "LBJ and Secretary McNamara: Gulf of Tonkin Tapes",
+   "caption": "Video posted by RetrospectiveReality under the title \"LBJ and Secretary McNamara: Gulf of Tonkin Tapes.\"",
+   "creator": "RetrospectiveReality",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=8q9MyEhm65s",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/8q9MyEhm65s",
+   "delivery": "embed",
+   "credit_line": "RetrospectiveReality, YouTube.",
+   "alt": "Video: LBJ and Secretary McNamara: Gulf of Tonkin Tapes"
+  },
+  {
+   "id": "20-r2",
+   "claim_id": "c5",
+   "place_after": "The engagement of August 2 was real. The destroyer Maddox",
+   "type": "video",
+   "title": "LBJ and Robert McNamara, August 3, 1964, 10:20 a.m.",
+   "caption": "The LBJ Library's posting of a conversation between President Johnson and Robert McNamara, dated August 3, 1964, 10:20 a.m.",
+   "creator": "LBJ Library",
+   "date": "August 3, 1964",
+   "source_url": "https://www.youtube.com/watch?v=9PBC_NH35fw",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/9PBC_NH35fw",
+   "delivery": "embed",
+   "credit_line": "LBJ Library, YouTube.",
+   "alt": "Video: LBJ and Robert McNamara, August 3, 1964, 10:20 a.m."
   }
  ]
 }

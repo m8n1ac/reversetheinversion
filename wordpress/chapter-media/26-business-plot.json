@@ -337,6 +337,38 @@
    "delivery": "embed",
    "credit_line": "United States Marine Corps (@USMC) on X, November 17, 2021.",
    "alt": "Black and white portrait of Smedley Butler in uniform with rows of ribbons, beside a typed letter."
+  },
+  {
+   "id": "26-r1",
+   "claim_id": "c1",
+   "place_after": "In the autumn of 1934 a retired Marine major general",
+   "type": "video",
+   "title": "Universal Newsreel: Gen. Butler bares \"plot\" by fascists",
+   "caption": "A Universal Newsreel posted to the Internet Archive in 2012. Its description there says General Smedley Butler describes a political conspiracy to overthrow President Franklin D. Roosevelt.",
+   "creator": "Universal Studios",
+   "date": "Not stated",
+   "source_url": "https://archive.org/details/UniversalNewsreel-Gen.ButlerBaresplotByFascists",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/UniversalNewsreel-Gen.ButlerBaresplotByFascists",
+   "delivery": "embed",
+   "credit_line": "Universal Newsreel. Internet Archive. Public Domain Mark.",
+   "alt": "Newsreel of General Smedley Butler"
+  },
+  {
+   "id": "26-r2",
+   "claim_id": "c1",
+   "place_after": "In the autumn of 1934 a retired Marine major general",
+   "type": "video",
+   "title": "General Butler bares \"plot\" by fascists",
+   "caption": "The same Universal Newsreel on YouTube, posted by Sal Slade under the title \"Universal Newsreel General Butler bares 'plot' by fascists.\"",
+   "creator": "Universal Newsreel",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=giIyLV2Pxkg",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/giIyLV2Pxkg",
+   "delivery": "embed",
+   "credit_line": "Universal Newsreel, posted by Sal Slade, YouTube.",
+   "alt": "Video: General Butler bares \"plot\" by fascists"
   }
  ]
 }

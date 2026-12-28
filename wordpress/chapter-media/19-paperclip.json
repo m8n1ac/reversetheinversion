@@ -317,6 +317,38 @@
    "delivery": "embed",
    "credit_line": "NASA History Office (@NASAhistory) on X, November 14, 2017.",
    "alt": "Black and white photo of a person in a pressure suit and helmet in a water tank."
+  },
+  {
+   "id": "19-r1",
+   "claim_id": "c11",
+   "place_after": "Hubertus Strughold, who had directed aviation medicine research under the",
+   "type": "image",
+   "title": "Arthur Rudolph",
+   "caption": "Arthur Rudolph, who managed the Saturn V program, holding a model rocket.",
+   "creator": "Not stated",
+   "date": "Not stated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Rudolph.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Arthur_Rudolph.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Undated. Wikimedia Commons, marked there as a NASA work in the public domain.",
+   "alt": "Arthur Rudolph seated at a desk, holding a model rocket, with a second model rocket on a stand beside him"
+  },
+  {
+   "id": "19-r2",
+   "claim_id": "c7",
+   "place_after": "Wernher von Braun had held the rank of Sturmbannführer in",
+   "type": "video",
+   "title": "Color footage of the Dora camp, 1945",
+   "caption": "Color footage shot in Germany in spring 1945 by George Stevens and a US Army Signal Corps unit. The Library of Congress says it shows the Dora camp near Nordhausen, with its inmates, its dead, and the V-2 rocket parts produced there.",
+   "creator": "George Stevens; US Army Signal Corps",
+   "date": "1945",
+   "source_url": "https://www.loc.gov/item/2020600757/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "George Stevens and US Army Signal Corps, 1945. Library of Congress, Stevens (George, Jr.) Collection.",
+   "alt": "Library of Congress page for 1945 color footage that includes the Dora concentration camp"
   }
  ]
 }

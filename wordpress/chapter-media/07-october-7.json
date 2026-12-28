@@ -13,6 +13,10 @@
    "text": "The IDF’s own 2025 inquiry found the Gaza Division overrun for nearly ten hours"
   },
   {
+   "id": "c7",
+   "text": "last-minute Hamas training activity observed by Israeli surveillance"
+  },
+  {
    "id": "c8",
    "text": "a detailed attack plan obtained by Israeli intelligence more than a year earlier"
   },
@@ -322,6 +326,72 @@
    "delivery": "link",
    "credit_line": "Ronen Bergman and Adam Goldman, The New York Times, via Boston.com, November 30, 2023.",
    "alt": "News article on the Hamas attack plan Israel obtained before October 7"
+  },
+  {
+   "id": "07-05",
+   "claim_id": "c6",
+   "place_after": "Israeli military doctrine for the Gaza envelope called for rapid",
+   "type": "video",
+   "title": "Israel admits failures in Oct. 7 attack in new report",
+   "caption": "A CBS News report titled \"Israel admits failures in Oct. 7 attack in new report,\" on the military's findings about its own failures.",
+   "creator": "CBS News",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=b6T3hvR9G_A",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/b6T3hvR9G_A",
+   "delivery": "embed",
+   "credit_line": "CBS News, YouTube.",
+   "alt": "Video: Israel admits failures in Oct. 7 attack in new report"
+  },
+  {
+   "id": "07-08",
+   "claim_id": "c7",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed",
+   "type": "video",
+   "title": "Israeli observation unit claims their Oct. 7 warnings were ignored",
+   "caption": "An ABC News report on members of an Israeli military observation unit who say the warnings they gave before October 7 were ignored.",
+   "creator": "ABC News",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=7zCQYmnOgTE",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/7zCQYmnOgTE",
+   "delivery": "embed",
+   "credit_line": "ABC News, YouTube.",
+   "alt": "Video: Israeli observation unit claims their Oct. 7 warnings were ignored",
+   "preview": "plain"
+  },
+  {
+   "id": "07-09",
+   "claim_id": "c8",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed",
+   "type": "video",
+   "title": "Israeli officials repeatedly dismissed warning signs before Hamas attack, report claims",
+   "caption": "PBS NewsHour interviews New York Times reporter Adam Goldman on the roughly 40-page Hamas attack plan Israel called \"Jericho Wall,\" obtained more than a year earlier, and the analyst's July 2023 warning that was dismissed.",
+   "creator": "PBS NewsHour",
+   "date": "December 1, 2023",
+   "source_url": "https://www.youtube.com/watch?v=iO5bOqZ_eOw",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/iO5bOqZ_eOw",
+   "delivery": "embed",
+   "credit_line": "PBS NewsHour, YouTube.",
+   "alt": "Video: Israeli officials repeatedly dismissed warning signs before Hamas attack, report claims",
+   "preview": "plain"
+  },
+  {
+   "id": "07-r1",
+   "claim_id": "c10",
+   "place_after": "Multiple warning indicators — including last-minute Hamas training activity observed",
+   "type": "x_post",
+   "title": "Halevi on the failure of October 7",
+   "caption": "The Israeli military's post of January 21, 2025, in which its chief of staff, Herzi Halevi, accepts responsibility for \"the IDF's failure on October 7th.\"",
+   "creator": "@IDF",
+   "date": "January 21, 2025",
+   "source_url": "https://x.com/IDF/status/1881697876381761890",
+   "file_url": "",
+   "embed_url": "https://x.com/IDF/status/1881697876381761890",
+   "delivery": "embed",
+   "credit_line": "Israel Defense Forces (@IDF) on X, January 21, 2025.",
+   "alt": "Post by the Israeli military about its chief of staff, Herzi Halevi"
   }
  ]
 }

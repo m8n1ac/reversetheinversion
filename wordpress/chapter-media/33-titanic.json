@@ -103,6 +103,10 @@
   {
    "id": "c39",
    "text": "The ship cost £1,500,000 and was insured for about £1,000,000, with the balance \"carried by the I. M. M. Co.\" under its own scheme"
+  },
+  {
+   "id": "c40",
+   "text": "The earliest one traced so far is in Bill Hughes's book The Secret Terrorists, published in 2002"
   }
  ],
  "items": [
@@ -649,6 +653,38 @@
    "delivery": "embed",
    "credit_line": "The National Archives (UK) (@UkNatArchives) on X, April 28, 2022.",
    "alt": "Typed radio-telegram in purple ink recording a distress call from the Titanic, dated April 14/15, 1912."
+  },
+  {
+   "id": "33-31",
+   "claim_id": "c33",
+   "place_after": "The warnings arrived. The Senate report found that at least",
+   "type": "document",
+   "title": "The Senate hearings, 1912",
+   "caption": "The printed Senate Titanic hearings of 1912, scanned in full. Readers can check the testimony on ice, speed, lifeboats and insurance.",
+   "creator": "US Senate Committee on Commerce",
+   "date": "1912",
+   "source_url": "https://archive.org/details/titanicdisaster00commgoog",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/titanicdisaster00commgoog",
+   "delivery": "embed",
+   "credit_line": "US Senate Committee on Commerce, 1912. Internet Archive.",
+   "alt": "Scanned volume of the 1912 Senate Titanic hearings"
+  },
+  {
+   "id": "33-r1",
+   "claim_id": "c40",
+   "place_after": "This research found no version from 1912 or 1913. The",
+   "type": "document",
+   "title": "Bill Hughes, The Secret Terrorists",
+   "caption": "Bill Hughes's book The Secret Terrorists, the earliest version of the story traced for this entry, as a scan on the Internet Archive.",
+   "creator": "Bill Hughes",
+   "date": "2002",
+   "source_url": "https://archive.org/details/BillHughesTheSecretTerroristsSecretJesuitPlotToTakeOverUSA",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Bill Hughes, The Secret Terrorists. Internet Archive.",
+   "alt": "Internet Archive page for the book The Secret Terrorists"
   }
  ]
 }

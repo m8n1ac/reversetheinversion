@@ -389,6 +389,22 @@
    "delivery": "host",
    "credit_line": "CIA, The Battle for Iran, circa mid-1970s, page 26. National Security Archive, via Wikimedia Commons. Public domain.",
    "alt": "Typed CIA page marked Secret, headed Covert Action, the Genesis of TPAJAX"
+  },
+  {
+   "id": "29-r1",
+   "claim_id": "c1",
+   "place_after": "In August 1953 Iran's prime minister, Mohammad Mosaddeq, was overthrown",
+   "type": "image",
+   "title": "Photographs of the 1953 coup",
+   "caption": "An article about 25 photographs from August and September 1953 that the Guardian published in 2015 as the work of William Arthur Cram. It shows the pictures and looks into who took them.",
+   "creator": "Arash Norouzi, The Mossadegh Project",
+   "date": "January 11, 2016",
+   "source_url": "https://www.mohammadmossadegh.com/news/the-guardian/unseen-photos-of-iran-1953-coup/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Arash Norouzi, The Mossadegh Project, January 11, 2016.",
+   "alt": "Article with photographs of the 1953 coup in Iran"
   }
  ]
 }

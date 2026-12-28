@@ -341,6 +341,38 @@
    "delivery": "link",
    "credit_line": "Folklife Today, American Folklife Center, Library of Congress, December 2024.",
    "alt": "Library of Congress article on the origins of Friday the 13th"
+  },
+  {
+   "id": "13-18",
+   "claim_id": "c12",
+   "place_after": "The Julian calendar had drifted by approximately ten days by",
+   "type": "video",
+   "title": "The Pope who established our modern calendar",
+   "caption": "A video from the Catholic broadcaster EWTN about the Pope who established the modern calendar.",
+   "creator": "EWTN Jubilee",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=YmfuvnCFBIE",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/YmfuvnCFBIE",
+   "delivery": "embed",
+   "credit_line": "EWTN Jubilee, YouTube.",
+   "alt": "Video: The Pope who established our modern calendar"
+  },
+  {
+   "id": "13-r1",
+   "claim_id": "c3",
+   "place_after": "The International Fixed Calendar (also called the 13-month or Eastman",
+   "type": "image",
+   "title": "Moses B. Cotsworth, 1928",
+   "caption": "Moses B. Cotsworth holds a January 1928 calendar page with the 29th, 30th and 31st crossed out, leaving a month of 28 days.",
+   "creator": "Times Wide World Photos",
+   "date": "January 28, 1928",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Moses_B_Cotsworth_1928.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Moses_B_Cotsworth_1928.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Times Wide World Photos, in Midweek Pictorial, February 1928. AI-upscaled copy, Wikimedia Commons. Public domain.",
+   "alt": "Moses B. Cotsworth, with glasses and a goatee, holding a January 1928 calendar page with its last three days crossed out"
   }
  ]
 }
