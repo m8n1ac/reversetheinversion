@@ -321,6 +321,38 @@
    "delivery": "link",
    "credit_line": "FBI Records: The Vault, COINTELPRO.",
    "alt": "FBI Vault page for the COINTELPRO files"
+  },
+  {
+   "id": "06-r1",
+   "claim_id": "",
+   "place_after": "",
+   "type": "x_post",
+   "title": "House Oversight on the JFK records",
+   "caption": "A post about the JFK assassination records from the House Oversight Committee majority, November 30, 2026.",
+   "creator": "@GOPoversight",
+   "date": "November 30, 2026",
+   "source_url": "https://x.com/GOPoversight/status/2127440958614847607",
+   "file_url": "",
+   "embed_url": "https://x.com/GOPoversight/status/2127440958614847607",
+   "delivery": "embed",
+   "credit_line": "House Oversight Committee majority (@GOPoversight) on X, November 30, 2026.",
+   "alt": "Post by the House Oversight Committee majority about the JFK records"
+  },
+  {
+   "id": "06-r2",
+   "claim_id": "",
+   "place_after": "",
+   "type": "x_post",
+   "title": "National Archives on the JFK records release",
+   "caption": "The National Archives announces its release of records on the assassination of President Kennedy, March 20, 2025.",
+   "creator": "@USNatArchives",
+   "date": "March 20, 2025",
+   "source_url": "https://x.com/USNatArchives/status/1902830912787616149",
+   "file_url": "",
+   "embed_url": "https://x.com/USNatArchives/status/1902830912787616149",
+   "delivery": "embed",
+   "credit_line": "US National Archives (@USNatArchives) on X, March 20, 2025.",
+   "alt": "Post by the National Archives announcing the release of JFK assassination records"
   }
  ]
 }

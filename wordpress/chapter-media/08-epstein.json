@@ -5,6 +5,10 @@
    "text": "Jeffrey Epstein was arrested in July 2019 on federal sex-trafficking charges"
   },
   {
+   "id": "c2",
+   "text": "He died in the Metropolitan Correctional Center on August 10, 2019"
+  },
+  {
    "id": "c4",
    "text": "The circumstances of his death, the identity of his clients and protectors, and the disposition of his records remain only partially disclosed"
   },
@@ -389,6 +393,38 @@
    "delivery": "embed",
    "credit_line": "Miami Herald (@MiamiHerald) on X, February 21, 2019.",
    "alt": "Text post by the Miami Herald reporting the February 2019 ruling."
+  },
+  {
+   "id": "08-03",
+   "claim_id": "c2",
+   "place_after": "Jeffrey Epstein was arrested in July 2019 on federal sex-trafficking",
+   "type": "image",
+   "title": "\"Metropolitan Correctional Center New York\"",
+   "caption": "A photograph from Manhattan's Civic Center, taken on January 13, 2026. The photographer titled it \"Metropolitan Correctional Center New York.\"",
+   "creator": "Kidfly182",
+   "date": "January 13, 2026",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Correctional_Center_New_York.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Metropolitan_Correctional_Center_New_York.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Kidfly182, January 13, 2026. Wikimedia Commons. CC BY 4.0.",
+   "alt": "Upper floors of a brown office-style building with wide bands of windows, under a blue sky"
+  },
+  {
+   "id": "08-11",
+   "claim_id": "c14",
+   "place_after": "Epstein's 2008 non-prosecution agreement in Florida was negotiated with the",
+   "type": "document",
+   "title": "The non-prosecution agreement, first page",
+   "caption": "The first page of Epstein's agreement with the US Attorney's Office in South Florida, then led by Alexander Acosta. It was signed on September 24, 2007. Epstein pleaded guilty in state court in June 2008.",
+   "creator": "US Attorney's Office, Southern District of Florida",
+   "date": "September 24, 2007",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Non-Prosecution_Agreement_of_Jeffrey_Epstein_by_Alexander_Acosta.pdf?page=1",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Non-Prosecution_Agreement_of_Jeffrey_Epstein_by_Alexander_Acosta.pdf/page1-960px-Non-Prosecution_Agreement_of_Jeffrey_Epstein_by_Alexander_Acosta.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Attorney's Office, Southern District of Florida, September 24, 2007. Public domain.",
+   "alt": "First page of the Epstein non-prosecution agreement"
   }
  ]
 }

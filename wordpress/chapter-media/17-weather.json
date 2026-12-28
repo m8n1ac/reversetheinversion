@@ -346,6 +346,38 @@
    "delivery": "embed",
    "credit_line": "UAE Research Program for Rain Enhancement Science (@UAEREP) on X, May 23, 2018.",
    "alt": "Infographic of a cloud seeding flare with its ingredients labeled and a small aircraft."
+  },
+  {
+   "id": "17-r1",
+   "claim_id": "",
+   "place_after": "",
+   "type": "video",
+   "title": "Cloud seeding in UAE - BBC News",
+   "caption": "Video posted by Howard Johnson under the title \"Cloud seeding in UAE - BBC News.\"",
+   "creator": "Howard Johnson",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=bKs16Al52r4",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/bKs16Al52r4",
+   "delivery": "embed",
+   "credit_line": "Howard Johnson, YouTube.",
+   "alt": "Video: Cloud seeding in UAE - BBC News"
+  },
+  {
+   "id": "17-r2",
+   "claim_id": "c22",
+   "place_after": "Stratospheric aerosol injection — the deliberate release of reflective particles",
+   "type": "x_post",
+   "title": "EPA Administrator on sulfur dioxide releases",
+   "caption": "EPA Administrator Lee Zeldin's post of April 15, 2025, about a private startup releasing sulfur dioxide \"into the sky.\"",
+   "creator": "@epaleezeldin",
+   "date": "April 15, 2025",
+   "source_url": "https://x.com/epaleezeldin/status/1912224960803746021",
+   "file_url": "",
+   "embed_url": "https://x.com/epaleezeldin/status/1912224960803746021",
+   "delivery": "embed",
+   "credit_line": "Lee Zeldin, EPA Administrator (@epaleezeldin) on X, April 15, 2025.",
+   "alt": "Post by EPA Administrator Lee Zeldin about a startup releasing sulfur dioxide"
   }
  ]
 }

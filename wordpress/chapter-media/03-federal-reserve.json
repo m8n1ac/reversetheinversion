@@ -365,6 +365,22 @@
    "delivery": "link",
    "credit_line": "Scott G. Alvarez, testimony, September 25, 2009. Board of Governors of the Federal Reserve System.",
    "alt": "Federal Reserve Board page with 2009 testimony on audits of the Fed"
+  },
+  {
+   "id": "03-r1",
+   "claim_id": "c1",
+   "place_after": "In November 1910 a group of the most powerful bankers",
+   "type": "video",
+   "title": "Return to Jekyll Island: Introduction (Segment 1)",
+   "caption": "The first segment of \"Return to Jekyll Island,\" a video series from the Federal Reserve Bank of Atlanta.",
+   "creator": "Atlanta Fed",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=lfMY4XqvwBw",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/lfMY4XqvwBw",
+   "delivery": "embed",
+   "credit_line": "Atlanta Fed, YouTube.",
+   "alt": "Video: Return to Jekyll Island: Introduction (Segment 1)"
   }
  ]
 }

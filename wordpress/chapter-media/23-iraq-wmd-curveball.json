@@ -257,6 +257,22 @@
    "delivery": "link",
    "credit_line": "WMD Commission, letter to the President, March 31, 2005. Archived by the National Archives.",
    "alt": "Web text of the commission's letter to President Bush"
+  },
+  {
+   "id": "23-01",
+   "claim_id": "c1",
+   "place_after": "On February 5, 2003, the Secretary of State told the",
+   "type": "video",
+   "title": "Feb. 5, 2003: Colin Powell on WMD",
+   "caption": "ABC News looks back at February 5, 2003, the day Secretary of State Colin Powell put the case about Iraqi weapons to the United Nations Security Council.",
+   "creator": "ABC News",
+   "date": "February 5, 2003",
+   "source_url": "https://www.youtube.com/watch?v=FTeJWQMpX0E",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/FTeJWQMpX0E",
+   "delivery": "embed",
+   "credit_line": "ABC News, YouTube.",
+   "alt": "Video: Feb. 5, 2003: Colin Powell on WMD"
   }
  ]
 }

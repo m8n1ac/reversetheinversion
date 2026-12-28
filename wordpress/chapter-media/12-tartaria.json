@@ -373,6 +373,22 @@
    "delivery": "embed",
    "credit_line": "Griffin Museum of Science and Industry, Chicago (@msichicago) on X, May 1, 2017.",
    "alt": "Black and white photograph of domed, columned exposition buildings reflected in a lagoon."
+  },
+  {
+   "id": "12-09",
+   "claim_id": "c6",
+   "place_after": "Photographs of the 1893 World's Columbian Exposition in Chicago and",
+   "type": "video",
+   "title": "Wonders of the 1893 World's Fair",
+   "caption": "A City of Chicago TV video named for \"Opening the Vaults: Wonders of the 1893 World's Fair,\" an exhibition at Chicago's Field Museum that opened in 2013.",
+   "creator": "City of Chicago TV",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=ZritFT7vvOk",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/ZritFT7vvOk",
+   "delivery": "embed",
+   "credit_line": "City of Chicago TV, YouTube.",
+   "alt": "Video: Wonders of the 1893 World's Fair"
   }
  ]
 }

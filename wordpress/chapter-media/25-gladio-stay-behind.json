@@ -330,6 +330,54 @@
    "credit_line": "Il Piccolo, via YouTube.",
    "alt": "Video of Felice Casson at a Peteano commemoration",
    "preview": "plain"
+  },
+  {
+   "id": "25-03",
+   "claim_id": "c4",
+   "place_after": "In July 1990 Judge Felice Casson, investigating a 1972 massacre,",
+   "type": "document",
+   "title": "SIFAR report on Operation Gladio, 1959",
+   "caption": "A scan catalogued as the Italian military intelligence service's report on Operation Gladio, dated June 1, 1959. Its text refers to an accord with the American service dated November 26, 1956. In Italian.",
+   "creator": "Servizio Informazioni delle Forze Armate (SIFAR)",
+   "date": "1959",
+   "source_url": "https://archive.org/details/sifarreportgladio",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/sifarreportgladio",
+   "delivery": "embed",
+   "credit_line": "SIFAR, 1959. Internet Archive. Public Domain Mark.",
+   "alt": "Scanned typed Italian report on Operation Gladio"
+  },
+  {
+   "id": "25-10",
+   "claim_id": "c11",
+   "place_after": "In November 1990 a Swiss parliamentary commission of inquiry confirmed",
+   "type": "image",
+   "title": "P-26 container",
+   "caption": "A container described by its photographer as belonging to P-26, photographed on October 20, 2018. Wikimedia Commons files it under the Rein artillery fort in Switzerland.",
+   "creator": "Gestrandete 4,5-Volt-Taschenlampenbatterie",
+   "date": "October 20, 2018",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Container_P-26.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Container_P-26.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Gestrandete 4,5-Volt-Taschenlampenbatterie, 2018. Wikimedia Commons. CC BY-SA 4.0.",
+   "alt": "Metal storage container described as belonging to P-26"
+  },
+  {
+   "id": "25-r1",
+   "claim_id": "c1",
+   "place_after": "In July 1990 Judge Felice Casson, investigating a 1972 massacre,",
+   "type": "image",
+   "title": "Giulio Andreotti, Senate portrait",
+   "caption": "A portrait of Giulio Andreotti from the Italian Senate, dated between 1987 and 1991. He was prime minister when Judge Casson asked for the archives.",
+   "creator": "Senato della Repubblica",
+   "date": "Between 1987 and 1991",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Giulio_Andreotti.jpg",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Senato della Repubblica, 1987 to 1991. Wikimedia Commons.",
+   "alt": "Wikimedia Commons page for a Senate portrait of Giulio Andreotti"
   }
  ]
 }

@@ -261,6 +261,22 @@
    "delivery": "embed",
    "credit_line": "AP Archive, \"SYND 30 1 76 Senator Frank Church on CIA Control.\" YouTube.",
    "alt": "Newsreel footage of Senator Frank Church speaking about the CIA"
+  },
+  {
+   "id": "14-r1",
+   "claim_id": "c2",
+   "place_after": "Between the founding of the Central Intelligence Agency in 1947",
+   "type": "video",
+   "title": "William Colby Church Committee Hearing",
+   "caption": "Video posted by Adam Fitzgerald under the title \"William Colby Church Committee Hearing (Senate Select Committee To Study Governmental Operations).\"",
+   "creator": "Adam Fitzgerald",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=V8fCFcRHeqA",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/V8fCFcRHeqA",
+   "delivery": "embed",
+   "credit_line": "Adam Fitzgerald, YouTube.",
+   "alt": "Video: William Colby Church Committee Hearing"
   }
  ]
 }

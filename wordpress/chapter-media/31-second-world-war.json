@@ -17,6 +17,10 @@
    "text": "The regime answered with its own nationwide boycott of Jewish businesses on April 1."
   },
   {
+   "id": "c11",
+   "text": "Emigrants could move part of their property to Palestine in the form of German goods"
+  },
+  {
    "id": "c12",
    "text": "SS officer Alfred Naujocks swore at Nuremberg that around August 10, 1939, Reinhard Heydrich ordered him to simulate a Polish attack on the radio station at Gleiwitz."
   },
@@ -75,6 +79,10 @@
   {
    "id": "c29",
    "text": "Their report of January 13, 1944, titled \"Report to the Secretary on the Acquiescence of This Government in the Murder of the Jews,\""
+  },
+  {
+   "id": "c30",
+   "text": "Nine days later Roosevelt created the War Refugee Board"
   }
  ],
  "items": [
@@ -414,6 +422,54 @@
    "delivery": "embed",
    "credit_line": "United States Holocaust Memorial Museum (@HolocaustMuseum) on X, April 1, 2022.",
    "alt": "Black and white photo of a crowd outside a shop with a German boycott poster and two uniformed men."
+  },
+  {
+   "id": "31-06",
+   "claim_id": "c11",
+   "place_after": "The boycott also split Jewish opinion. On August 25, 1933,",
+   "type": "document",
+   "title": "A Paltreu document, 1939",
+   "caption": "A fee request dated April 27, 1939, from Paltreu, the trustee office through which Jews emigrating from Nazi Germany could recover some of their assets on reaching Palestine.",
+   "creator": "Palästina Treuhandstelle (Paltreu)",
+   "date": "April 27, 1939",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paltreu1.jpg",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Paltreu, April 27, 1939. Wikimedia Commons, from Hebrew Wikipedia.",
+   "alt": "Wikimedia Commons page for a 1939 Paltreu document"
+  },
+  {
+   "id": "31-20",
+   "claim_id": "c27",
+   "place_after": "On December 17, 1942, the Allied governments said it publicly.",
+   "type": "document",
+   "title": "Polish government brochure, 1942",
+   "caption": "A page from the Polish government-in-exile's brochure \"The Mass Extermination of Jews in German Occupied Poland.\" It speaks of the \"solemn declaration\" the Allied governments had made that morning.",
+   "creator": "Republic of Poland, Ministry of Foreign Affairs",
+   "date": "1942",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Mass_Extermination_of_Jews_in_German_Occupied.pdf?page=9",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Mass_Extermination_of_Jews_in_German_Occupied.pdf/page9-500px-The_Mass_Extermination_of_Jews_in_German_Occupied.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Republic of Poland, Ministry of Foreign Affairs, 1942. Wikimedia Commons. Public domain.",
+   "alt": "Printed page from a 1942 Polish government brochure"
+  },
+  {
+   "id": "31-r1",
+   "claim_id": "c30",
+   "place_after": "Eight weeks later, on February 10, 1943, a State Department",
+   "type": "x_post",
+   "title": "Executive Order 9417",
+   "caption": "The archives of the American Jewish Joint Distribution Committee posted Executive Order 9417, which created the War Refugee Board, on January 22, 2025.",
+   "creator": "@JDCArchives",
+   "date": "January 22, 2025",
+   "source_url": "https://x.com/JDCArchives/status/1882190992104886685",
+   "file_url": "",
+   "embed_url": "https://x.com/JDCArchives/status/1882190992104886685",
+   "delivery": "embed",
+   "credit_line": "JDC Archives (@JDCArchives) on X, January 22, 2025.",
+   "alt": "Post by the JDC Archives with Executive Order 9417 and a photograph of refugee children"
   }
  ]
 }
