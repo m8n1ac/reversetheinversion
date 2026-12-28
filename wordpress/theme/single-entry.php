@@ -33,7 +33,7 @@ $next = $i !== false ? ($all[$i + 1] ?? null) : null;
           <li id="source-<?php echo $k + 1; ?>">
             <span class="num"><?php echo $k + 1; ?></span>
             <div>
-              <a href="<?php echo esc_url($s['url']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($s['title']); ?></a>
+              <?php if ($s['url']) : ?><a href="<?php echo esc_url($s['url']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($s['title']); ?></a><?php else : ?><span class="source-title"><?php echo esc_html($s['title']); ?></span><?php endif; ?>
               <?php foreach ($s['also'] as $a) : ?> · <a class="also" href="<?php echo esc_url($a['url']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($a['title']); ?></a><?php endforeach; ?>
               <p><span class="kind<?php echo in_array($s['kind'], RTI_DOCUMENTARY, true) ? ' kind-gold' : ''; ?>"><?php echo esc_html(RTI_SOURCE_KINDS[$s['kind']]); ?></span> <span><?php echo esc_html($s['supports']); ?></span></p>
             </div>

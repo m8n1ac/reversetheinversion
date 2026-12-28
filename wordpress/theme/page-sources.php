@@ -21,7 +21,7 @@ get_header(); ?>
         <h2 id="src-<?php echo $e->post_name; ?>"><a href="<?php echo esc_url(get_permalink($e)); ?>#sources"><span class="num"><?php echo rti_pad($e->menu_order); ?></span> <?php echo esc_html(get_the_title($e)); ?></a></h2>
         <ol>
           <?php foreach ($sources as $s) : ?>
-            <li data-kind="<?php echo $s['kind']; ?>"><a href="<?php echo esc_url($s['url']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($s['title']); ?></a>
+            <li data-kind="<?php echo $s['kind']; ?>"><?php if ($s['url']) : ?><a href="<?php echo esc_url($s['url']); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($s['title']); ?></a><?php else : ?><span class="source-title"><?php echo esc_html($s['title']); ?></span><?php endif; ?>
               <p><span class="tiny"><?php echo esc_html(RTI_SOURCE_KINDS[$s['kind']]); ?></span> <?php echo esc_html($s['supports']); ?></p></li>
           <?php endforeach; ?>
         </ol>

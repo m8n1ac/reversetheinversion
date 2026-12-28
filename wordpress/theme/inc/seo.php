@@ -86,7 +86,7 @@ function rti_json_ld(string $url, string $img): array {
     ];
     if ($is_entry) {
         $article['alternativeHeadline'] = rti_meta($post->ID, 'subtitle');
-        $article['citation'] = array_map(fn($s) => ['@type' => 'CreativeWork', 'name' => $s['title'], 'url' => $s['url']], rti_sources($post->ID));
+        $article['citation'] = array_map(fn($s) => array_filter(['@type' => 'CreativeWork', 'name' => $s['title'], 'url' => $s['url']]), rti_sources($post->ID));
     } else {
         $article['datePublished'] = get_the_date('c', $post);
         $article['dateModified'] = get_the_modified_date('c', $post);
