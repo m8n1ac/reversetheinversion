@@ -6,6 +6,7 @@
 - `set-standard.php` loads the short "Standard" text of entries from a JSON file (its comment gives the format). An entry with one gets a Standard / Extended switch, Standard first; the entry's own text is the Extended view.
 - `set-files.php` renames "The Archive" to "The Files" in the text of the About page, once.
 - `set-quote.php` puts the Bukele quote on the home page and the picture of his post on the About page, once. After that both are edited in WordPress, under Pages.
+- `set-source-links.php` replaces four dead source links in entries 17, 35 and 38 with working pages, once.
 - `add-media.php` puts cited pictures, documents, films and posts beside the text of entries, from one JSON file per entry. Each becomes a "Cited media" block that can be edited in WordPress. Running it again for an entry replaces what it added there, with any edits made to those blocks.
 - `chapter-media/` those JSON files, for entries whose media is live.
 - `media/` the prism at the top of the home page, the first poster, the picture of the Bukele post, the site icon and the layout the share picture (`public/og.png`) is made from.
