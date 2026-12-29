@@ -1,0 +1,102 @@
+{
+ "35-jet-fuel": {
+  "35-12": {
+   "source": "https://archive.org/details/in.ernet.dli.2015.345259",
+   "set": {
+    "title": [
+     "The Samarangana Sutradhara itself",
+     "The 1924 edition's preface"
+    ],
+    "caption": [
+     "The Sanskrit text in its 1924 printed edition, volume 1. Chapter 31 is the chapter on machines. Its contents list includes the making of a vimana that moves through the sky.",
+     "The editor's preface to the Samarangana Sutradhara, printed edition of 1924, volume 1. It says the 31st chapter describes a \"wooden bird-machine travelling in the sky\" and a \"wooden vimana machine flying in the air.\""
+    ],
+    "source": [
+     "https://archive.org/details/in.ernet.dli.2015.345259",
+     "https://archive.org/details/in.ernet.dli.2015.345259/page/n5"
+    ],
+    "credit": [
+     "Samarangana Sutradhara, vol. 1, ed. T. Ganapati Sastri, 1924. Internet Archive.",
+     "Samarangana Sutradhara, vol. 1, ed. T. Ganapati Sastri, 1924. Internet Archive. Public domain."
+    ],
+    "alt": [
+     "Scanned pages of a printed Sanskrit book",
+     "Printed page headed Preface, in English with a few Sanskrit words, listing the book's manuscripts and its machines"
+    ],
+    "embed": [
+     "https://archive.org/embed/in.ernet.dli.2015.345259",
+     ""
+    ]
+   },
+   "picture": {
+    "id": "35-12",
+    "type": "document",
+    "title": "The 1924 edition's preface",
+    "alt": "Printed page headed Preface, in English with a few Sanskrit words, listing the book's manuscripts and its machines",
+    "file_url": "https://iiif.archive.org/image/iiif/3/in.ernet.dli.2015.345259%2F2015.345259.Samarangana-Sutradhara_jp2.zip%2F2015.345259.Samarangana-Sutradhara_jp2%2F2015.345259.Samarangana-Sutradhara_0005.jp2/full/1200,/0/default.jpg"
+   }
+  }
+ },
+ "36-frequency-440-bells": {
+  "36-18": {
+   "source": "https://commons.wikimedia.org/wiki/File:The_removal_of_5000_kg_bell_from_St_Volodymyr%27s_Cathedral_Kiev_USSR_1930.jpg",
+   "set": {
+    "preview": [
+     "",
+     "whole"
+    ]
+   }
+  }
+ },
+ "37-linen": {
+  "37-04": {
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron,_omringd_door_verschillende_hoofddeksels,_RP-P-1916-387.jpg",
+   "set": {
+    "preview": [
+     "",
+     "whole"
+    ]
+   }
+  }
+ },
+ "38-vatican-three-popes": {
+  "38-11": {
+   "source": "https://commons.wikimedia.org/wiki/File:Pergamino_de_chinon.jpg",
+   "set": {
+    "preview": [
+     "",
+     "whole"
+    ]
+   }
+  },
+  "38-29": {
+   "source": "https://commons.wikimedia.org/wiki/File:Minerval_insignia.png",
+   "set": {
+    "preview": [
+     "",
+     "whole"
+    ]
+   }
+  }
+ },
+ "39-bohemian-grove": {
+  "39-07": {
+   "source": "https://topdocumentaryfilms.com/dark-secrets-inside-bohemian-grove/",
+   "set": {
+    "date": [
+     "Not stated on the page read",
+     ""
+    ]
+   }
+  },
+  "39-15": {
+   "source": "https://commons.wikimedia.org/wiki/File:Minerval_insignia.png",
+   "set": {
+    "preview": [
+     "",
+     "whole"
+    ]
+   }
+  }
+ }
+}

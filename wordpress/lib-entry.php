@@ -60,3 +60,21 @@ function rti_import_entry(array $e, string $date): int {
     wp_update_post(wp_slash(['ID' => $id, 'post_content' => implode("\n\n", $blocks)])); // last, so the search text includes everything
     return $id;
 }
+
+/** The Media Library id of an item's file, downloaded once. */
+function rti_media_file(array $item, int $post_id): int {
+    $known = get_posts(['post_type' => 'attachment', 'post_status' => 'inherit', 'meta_key' => '_rti_media_file', 'meta_value' => $item['file_url'], 'fields' => 'ids', 'numberposts' => 1]);
+    if ($known) return $known[0];
+    $tmp = download_url($item['file_url'], 120);
+    if (is_wp_error($tmp)) WP_CLI::error("{$item['id']}: " . $tmp->get_error_message());
+    $whole = fn($limit) => $item['type'] === 'document' ? false : $limit; // a tall page shrunk to WordPress's limit can't be read
+    add_filter('big_image_size_threshold', $whole);
+    $name = sanitize_file_name(urldecode(basename(wp_parse_url($item['file_url'], PHP_URL_PATH))));
+    $name = mb_substr(pathinfo($name, PATHINFO_FILENAME), 0, 100) . '.' . pathinfo($name, PATHINFO_EXTENSION); // WordPress refuses a file whose address passes 255 characters
+    $id = media_handle_sideload(['name' => $name, 'tmp_name' => $tmp], $post_id, $item['title']);
+    remove_filter('big_image_size_threshold', $whole);
+    if (is_wp_error($id)) WP_CLI::error("{$item['id']}: " . $id->get_error_message());
+    update_post_meta($id, '_rti_media_file', wp_slash($item['file_url']));
+    update_post_meta($id, '_wp_attachment_image_alt', wp_slash($item['alt']));
+    return $id;
+}
