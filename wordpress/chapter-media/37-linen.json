@@ -1,0 +1,502 @@
+{
+ "claims": [
+  {
+   "id": "c2",
+   "text": "In 2024 flax made up about 0.3 percent of all the fiber produced, and polyester, which is made from oil, made up 59 percent"
+  },
+  {
+   "id": "c3",
+   "text": "Dyed flax fibers from a cave in Georgia suggest that people were weaving wild flax more than 30,000 years ago"
+  },
+  {
+   "id": "c4",
+   "text": "Egypt wrapped its dead in linen as a sign of light and purity"
+  },
+  {
+   "id": "c6",
+   "text": "Priests entering the inner court \"shall be clothed with linen garments; and no wool shall come upon them,\" and nothing they wore could be something \"that causeth sweat\""
+  },
+  {
+   "id": "c7",
+   "text": "Above the linen the high priest wore a robe hung with golden bells"
+  },
+  {
+   "id": "c11",
+   "text": "In an email of 2012 she wrote that the technician was Ivanne Farr and that a retired Texas A&M professor had designed the instrument"
+  },
+  {
+   "id": "c13",
+   "text": "In a version online in 2009, which Yellen confirmed as her own in the comments, silk stood at 10 and polyester at zero"
+  },
+  {
+   "id": "c15",
+   "text": "Philip Callahan is quoted as saying that flax cloth acts as an antenna and that, laid on a wound, it \"greatly accelerated the healing process\""
+  },
+  {
+   "id": "c16",
+   "text": "He was an insect scientist at the US Department of Agriculture"
+  },
+  {
+   "id": "c17",
+   "text": "In 2013 Britain's National Physical Laboratory shone terahertz radiation, trillions of waves a second, through wool, cotton, linen and silk"
+  },
+  {
+   "id": "c18",
+   "text": "In 1955 the physicist Eiichi Fukada showed that wood produces a small electric charge under stress and traced it to the crystals of cellulose lined up along the grain"
+  },
+  {
+   "id": "c19",
+   "text": "Flax is a cellulose fiber too"
+  },
+  {
+   "id": "c20",
+   "text": "In 1992 a team in Cairo tested underwear on 21 men. Polyester built up a charge on the skin and cotton built up none"
+  },
+  {
+   "id": "c22",
+   "text": "On linen bedding they woke fewer times and spent less time in the lightest stage of sleep than on cotton sheets over a polyester pad"
+  },
+  {
+   "id": "c24",
+   "text": "They also reported that the body's antioxidant status fell in polyester clothes and not in plant-fiber ones"
+  },
+  {
+   "id": "c25",
+   "text": "A separate Polish pilot study bandaged long-standing leg ulcers with linen from genetically modified flax"
+  },
+  {
+   "id": "c28",
+   "text": "It found bisphenols, chemicals that can mimic hormones, in every one. The more cotton a garment held, the less it tended to have of the best-known one, BPA"
+  },
+  {
+   "id": "c34",
+   "text": "Belfast ended the century as \"the linen capital of the world\""
+  },
+  {
+   "id": "c36",
+   "text": "made it an offence to process flax after January 12, 1918, without the Board's permit"
+  },
+  {
+   "id": "c38",
+   "text": "Fighter planes flew on the cloth"
+  },
+  {
+   "id": "c41",
+   "text": "war and revolution had cut that off"
+  },
+  {
+   "id": "c44",
+   "text": "The government was left with 43 million yards of linen, unbleached and of unusual size, and it sold the lot to one man for £4,000,000"
+  },
+  {
+   "id": "c45",
+   "text": "The chemical and fashion companies together brought in synthetics"
+  },
+  {
+   "id": "c50",
+   "text": "The flax industry of Oregon lived on government subsidies, and it \"could not survive when the government removed subsidies after World War II\""
+  }
+ ],
+ "items": [
+  {
+   "id": "37-01",
+   "claim_id": "c2",
+   "place_after": "Until the eighteenth century linen was, by one account, the most",
+   "type": "document",
+   "title": "Materials Market Report 2025",
+   "caption": "Textile Exchange's Materials Market Report 2025. It gives flax a market share of \"around 0.3% in 2024\" and polyester 59 percent of global fiber production.",
+   "creator": "Textile Exchange",
+   "date": "September 2025",
+   "source_url": "https://www.textileexchange.org/resources/materials-market-report-2025/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Textile Exchange, Materials Market Report 2025.",
+   "alt": "Textile Exchange web page for the Materials Market Report 2025"
+  },
+  {
+   "id": "37-02",
+   "claim_id": "c4",
+   "place_after": "It is among the oldest cloths known. Dyed flax fibers from",
+   "type": "image",
+   "title": "Egyptian mummy cloth, about 2350 B.C.",
+   "caption": "A sample of linen mummy cloth from Egypt, dated about 2353 to 2323 B.C., in the reign of King Unis. The cloth is more than 4,000 years old.",
+   "creator": "Unknown weaver, Egypt, Old Kingdom, Dynasty 5",
+   "date": "circa 2353-2323 B.C.",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sample_of_Cloth_MET_DP274442.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sample_of_Cloth_MET_DP274442.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Metropolitan Museum of Art, Open Access. CC0.",
+   "alt": "Square sample of brown ancient Egyptian linen with frayed edges"
+  },
+  {
+   "id": "37-03",
+   "claim_id": "c3",
+   "place_after": "It is among the oldest cloths known. Dyed flax fibers from",
+   "type": "document",
+   "title": "The oldest known fibers",
+   "caption": "Harvard's report of September 10, 2009, on flax fibers found in a cave in the Republic of Georgia. It says the fibers are \"more than 34,000 years old\" and that some had been dyed. The study appeared in Science.",
+   "creator": "Amy Lavoie, Harvard Gazette",
+   "date": "September 10, 2009",
+   "source_url": "https://news.harvard.edu/gazette/story/2009/09/oldest-known-fibers-discovered/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Harvard Gazette, September 10, 2009.",
+   "alt": "Harvard Gazette report on ancient flax fibers from Georgia"
+  },
+  {
+   "id": "37-04",
+   "claim_id": "c7",
+   "place_after": "The Hebrew scriptures are just as exact. Priests entering the inner",
+   "type": "image",
+   "title": "Aaron in the high priest's robes",
+   "caption": "Aaron in the high priest's dress, in a Dutch Bible dictionary print of 1725 to 1731. Bells hang from the hem of the robe, above the under-tunic. It is an artist's picture of the garments described in Exodus.",
+   "creator": "Anonymous engraver; published by William Smith, R. and G. Wetstein and S. Luchtmans",
+   "date": "1725-1731",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron,_omringd_door_verschillende_hoofddeksels,_RP-P-1916-387.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/A%C3%A4ron%2C_omringd_door_verschillende_hoofddeksels%2C_RP-P-1916-387.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Rijksmuseum, RP-P-1916-387. CC0.",
+   "alt": "Engraving of Aaron in high priest's robes with breastplate, turban and a hem hung with small bells"
+  },
+  {
+   "id": "37-05",
+   "claim_id": "c6",
+   "place_after": "The Hebrew scriptures are just as exact. Priests entering the inner",
+   "type": "document",
+   "title": "Ezekiel 44:17-18",
+   "caption": "Ezekiel 44:17-18 in the King James Version. Priests entering the inner court are to wear linen garments, linen bonnets and linen breeches, with no wool, and nothing that causes sweat.",
+   "creator": "King James Version",
+   "date": "1611 translation",
+   "source_url": "https://www.biblegateway.com/passage/?search=Ezekiel%2044%3A17-18&version=KJV",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Ezekiel 44:17-18, King James Version. Bible Gateway.",
+   "alt": "Online text of Ezekiel 44:17-18"
+  },
+  {
+   "id": "37-06",
+   "claim_id": "c11",
+   "place_after": "Nearly every version leads back to one test. In 2003 Heidi",
+   "type": "document",
+   "title": "\"Frequency of Fabric,\" with the 2012 Yellen email",
+   "caption": "A document posted by the Sound Healing Research Foundation. It prints Heidi Yellen's email dated February 10, 2012, naming Ivanne Farr, Bob Graham and the Ag-Environ machine, and the words credited to Philip Callahan about flax cloth on a wound.",
+   "creator": "Sound Healing Research Foundation",
+   "date": "Posted 2024; email of February 10, 2012",
+   "source_url": "https://soundhealingresearchfoundation.org/wp-content/uploads/2024/08/Frequency-of-Fabric.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Sound Healing Research Foundation, \"Frequency of Fabric.\"",
+   "alt": "PDF page on the frequency of fabric with a 2012 email"
+  },
+  {
+   "id": "37-07",
+   "claim_id": "c13",
+   "place_after": "The results are the ones everybody quotes: linen and wool at",
+   "type": "document",
+   "title": "The 2009 version, with Yellen's own comment",
+   "caption": "The version posted on May 20, 2009. It lists linen at 5,000, silk at 10 and polyester at zero. In a comment on June 2, 2009, Heidi Crawford-Yellen wrote: \"My husband and I are the authors of the article that you have posted.\"",
+   "creator": "Fabrics-Store blog; comment by Heidi Crawford-Yellen",
+   "date": "May 20, 2009; comment June 2, 2009",
+   "source_url": "https://blog.fabrics-store.com/2009/05/20/linen-the-preferred-fabric-for-clothing-of-healing-healthy-living-and-well-being/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Fabrics-Store blog, May 20, 2009.",
+   "alt": "2009 blog post on linen with reader comments"
+  },
+  {
+   "id": "37-08",
+   "claim_id": "c15",
+   "place_after": "A second name often appears beside it. Philip Callahan is quoted",
+   "type": "document",
+   "title": "Callahan's patent for a flax and wool cloth",
+   "caption": "US Patent 5,247,933, granted September 28, 1993, to Philip S. Callahan and Harry Kornberg: \"Photonic ionic cloth radio amplifier.\" It describes a cloth of flax and wool, soaked in salt solution, partly dried and laid on the skin to pick up radio signals.",
+   "creator": "Philip S. Callahan and Harry Kornberg",
+   "date": "September 28, 1993",
+   "source_url": "https://patents.google.com/patent/US5247933A/en",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US Patent 5,247,933, September 28, 1993. Google Patents.",
+   "alt": "Google Patents page for US Patent 5,247,933"
+  },
+  {
+   "id": "37-09",
+   "claim_id": "c17",
+   "place_after": "Cloth does interact with waves and with charge. In 2013 Britain's",
+   "type": "document",
+   "title": "Fabric \"signatures\" in terahertz light",
+   "caption": "The National Physical Laboratory's announcement of August 8, 2013. Terahertz radiation passed through wool, cotton, linen, silk and mixed fibers, and each fabric's profile was distinct, \"essentially giving it a signature.\"",
+   "creator": "National Physical Laboratory",
+   "date": "August 8, 2013",
+   "source_url": "https://www.eurekalert.org/news-releases/764913",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Physical Laboratory, via EurekAlert, August 8, 2013.",
+   "alt": "News release on terahertz testing of fabrics"
+  },
+  {
+   "id": "37-10",
+   "claim_id": "c19",
+   "place_after": "Plant fiber can also make electricity. In 1955 the physicist Eiichi",
+   "type": "image",
+   "title": "A flax fiber under the electron microscope",
+   "caption": "Flax fiber, the raw material of linen, seen through a scanning electron microscope. The picture was made by CSIRO, Australia's national science agency.",
+   "creator": "CSIRO",
+   "date": "October 29, 2008",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7231_Flax_fibre.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/CSIRO_ScienceImage_7231_Flax_fibre.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "CSIRO, ScienceImage 7231, via Wikimedia Commons. CC BY 3.0.",
+   "alt": "Scanning electron microscope image of a flax fiber"
+  },
+  {
+   "id": "37-11",
+   "claim_id": "c18",
+   "place_after": "Plant fiber can also make electricity. In 1955 the physicist Eiichi",
+   "type": "document",
+   "title": "Piezoelectricity of Wood, 1955",
+   "caption": "Eiichi Fukada's 1955 paper in the Journal of the Physical Society of Japan. He measured electric effects in wood under stress and proposed that they come from crystals of cellulose aligned along the grain.",
+   "creator": "Eiichi Fukada",
+   "date": "1955",
+   "source_url": "https://www.jstage.jst.go.jp/article/jpsj1946/10/2/10_2_149/_article",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "E. Fukada, J. Phys. Soc. Japan 10 (1955), 149-154. J-STAGE.",
+   "alt": "J-STAGE page for the 1955 paper Piezoelectricity of Wood"
+  },
+  {
+   "id": "37-12",
+   "claim_id": "c20",
+   "place_after": "The clearest measurements are about static. In 1992 a team in",
+   "type": "document",
+   "title": "Static charge measured on 21 volunteers",
+   "caption": "The PubMed record of a 1992 study by A. Shafik and others in Andrologia. In 21 healthy volunteers, readings taken an hour after dressing were highest on polyester underpants and less than half as high on a polyester and cotton mix. None were detected on cotton.",
+   "creator": "A. Shafik, I. H. Ibrahim and E. M. el-Sayed",
+   "date": "1992",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/1503251/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Shafik and others, Andrologia, 1992. PubMed 1503251.",
+   "alt": "PubMed record of a 1992 study of static charge from fabrics"
+  },
+  {
+   "id": "37-13",
+   "claim_id": "c22",
+   "place_after": "Linen has a real advantage in heat. In a Japanese study",
+   "type": "document",
+   "title": "Linen bedding and sleep in the heat",
+   "caption": "A 2024 review in the Journal of Sleep Research. It reports a 2013 Japanese study by Okamoto-Mizuno and others: eight young men napping at 29 °C averaged 7.9 awakenings on linen against 11.1 on cotton sheets over polyester pads, and 17.8 minutes of the lightest sleep against 23.7.",
+   "creator": "X. Li, M. Halaki and C. M. Chow",
+   "date": "2024",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11596996/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Li, Halaki and Chow, Journal of Sleep Research 33(6), 2024. CC BY 4.0.",
+   "alt": "Open-access review of bedding fibers and sleep"
+  },
+  {
+   "id": "37-14",
+   "claim_id": "c24",
+   "place_after": "Researchers in Poland, one of the old flax countries, have looked",
+   "type": "document",
+   "title": "Polish research slides on linen and the body",
+   "caption": "Slides from Poland, dated 2010. Slide 3 says volunteers' total antioxidant status \"decreased significantly\" when they wore polyester clothes. Slide 2 shows sample muscle recordings: normal activity after natural-fiber clothing, changed activity after polyester clothing.",
+   "creator": "Not named in the slides",
+   "date": "2010",
+   "source_url": "https://icac.org/wp-content/uploads/2025/01/zimniewska.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Slides on natural fibers, 2010. International Cotton Advisory Committee.",
+   "alt": "Slides on natural fibers and human physiology"
+  },
+  {
+   "id": "37-15",
+   "claim_id": "c28",
+   "place_after": "The evidence does not all point one way. In a test",
+   "type": "image",
+   "title": "BPA and cotton content in clothes",
+   "caption": "Figure 2 of a 2024 study of T-shirts and socks by M. Jurikova and others. It charts the bisphenols BPA and BPS in 29 textile samples. BPA was highest in the 5 samples with 20 to 50 percent cotton and lowest in the 9 samples with 81 to 100 percent.",
+   "creator": "M. Jurikova, D. Dvorakova, K. Bechynska and J. Pulkrabova",
+   "date": "2024",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415442/",
+   "file_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/025c/11415442/3e97ecadc739/11356_2024_34904_Fig2_HTML.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Jurikova and others, Environ Sci Pollut Res 31 (2024), 55663-55675, Figure 2. CC BY 4.0.",
+   "alt": "Box chart of BPA and BPS levels in clothing grouped by cotton content, with BPA lower at higher cotton content"
+  },
+  {
+   "id": "37-16",
+   "claim_id": "c34",
+   "place_after": "The first blow was price. In 1721 Britain had banned the",
+   "type": "image",
+   "title": "Ewart's linen factory, Belfast",
+   "caption": "Power looms at Ewart's linen factory on Crumlin Road, Belfast, about 1897, from the National Library of Ireland. The Open University says that by the end of the 19th century Belfast \"was the linen capital of the world.\"",
+   "creator": "Photograph marked \"W.L.\"",
+   "date": "circa 1897",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ewarts_Linen_Factory_(6558825989).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ewarts_Linen_Factory_%286558825989%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "National Library of Ireland, L_ROY_02408, circa 1897. No known copyright restrictions.",
+   "alt": "Rows of belt-driven looms weaving white linen in a Belfast factory"
+  },
+  {
+   "id": "37-17",
+   "claim_id": "c36",
+   "place_after": "The second blow was an order. In 1917, the year in",
+   "type": "document",
+   "title": "The Flax (Restriction of Consumption) Order, 1917",
+   "caption": "The order in the London Gazette, dated December 27, 1917. From January 12, 1918, no one could process flax without \"a permit issued by or on behalf of the Flax Control Board.\" Breaking it was an offence under the Defence of the Realm Regulations.",
+   "creator": "War Office, for the Army Council",
+   "date": "December 27, 1917",
+   "source_url": "https://www.thegazette.co.uk/London/issue/30449/page/13581/data.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "The London Gazette, issue 30449, page 13581.",
+   "alt": "London Gazette page printing the flax order of December 27, 1917"
+  },
+  {
+   "id": "37-18",
+   "claim_id": "c38",
+   "place_after": "The second blow was an order. In 1917, the year in",
+   "type": "image",
+   "title": "Sewing linen for airplanes, 1917",
+   "caption": "A US Army Signal Corps card with a photograph of a woman sewing linen for airplanes. The handwritten note says \"Sewing linen covering on planes,\" and the card is stamped December 1917.",
+   "creator": "US Army Signal Corps",
+   "date": "December 1917",
+   "source_url": "https://commons.wikimedia.org/wiki/File:111-SC-474_-_Woman_working_in_an_airplane_factory_-_Sewing_linen_covering_-_NARA_-_55162277.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/111-SC-474_-_Woman_working_in_an_airplane_factory_-_Sewing_linen_covering_-_NARA_-_55162277.jpg/1920px-111-SC-474_-_Woman_working_in_an_airplane_factory_-_Sewing_linen_covering_-_NARA_-_55162277.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Army Signal Corps, 1917. National Archives, 111-SC-474, NAID 55162277. Public domain.",
+   "alt": "Woman at a sewing machine surrounded by large folds of white airplane linen, mounted on a 1917 record card"
+  },
+  {
+   "id": "37-19",
+   "claim_id": "c44",
+   "place_after": "Peace did not bring the cloth back. Before the war Russia",
+   "type": "document",
+   "title": "43 million yards sold to one man",
+   "caption": "Deputy Minister of Munitions Mr. Kellaway tells the House of Commons on June 24, 1919, that the Ministry had commitments for 43,000,000 yards of linen and had decided \"to sell this linen for £4,000,000 to one man,\" a Mr. Martin.",
+   "creator": "House of Commons",
+   "date": "June 24, 1919",
+   "source_url": "https://hansard.parliament.uk/commons/1919-06-24/debates/5a30adb2-eeaf-4204-8880-878109e9fbdf/MrKellawaySStatement",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Hansard, House of Commons, June 24, 1919.",
+   "alt": "Hansard page of the June 24, 1919, debate on linen stocks"
+  },
+  {
+   "id": "37-20",
+   "claim_id": "c45",
+   "place_after": "The third blow came from industry. The chemical and fashion companies",
+   "type": "image",
+   "title": "DuPont's \"Test Tube Girl,\" 1940",
+   "caption": "A page from a 1940 DuPont promotional booklet. The \"Test Tube Girl\" wears a rayon dress and gloves and nylon hose, under the headline \"Miss America Garbed by Chemistry.\" The figure debuted at the 1940 New York World's Fair.",
+   "creator": "E. I. du Pont de Nemours & Company",
+   "date": "1940",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%22The_Test_Tube_Girl%22_-_DPLA_-_68c2fc423819db8cc8b48649ab5d33cf.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/%22The_Test_Tube_Girl%22_-_DPLA_-_68c2fc423819db8cc8b48649ab5d33cf.jpg/1920px-%22The_Test_Tube_Girl%22_-_DPLA_-_68c2fc423819db8cc8b48649ab5d33cf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "E. I. du Pont de Nemours & Company, 1940. Science History Institute, via the Digital Public Library of America and Wikimedia Commons. Public domain.",
+   "alt": "1940 DuPont booklet page showing a smiling woman in a patterned dress inside a giant test tube"
+  },
+  {
+   "id": "37-21",
+   "claim_id": "c45",
+   "place_after": "The third blow came from industry. The chemical and fashion companies",
+   "type": "video",
+   "title": "DuPont television commercial: the Seaford nylon plant",
+   "caption": "An early DuPont television commercial about its nylon plant at Seaford, Delaware, published by the Hagley Museum and Library. Hagley says these spots ran in the 1950s during DuPont's program Cavalcade of America.",
+   "creator": "DuPont Company",
+   "date": "1950s",
+   "source_url": "https://www.youtube.com/watch?v=3iPIREH6eAc",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/3iPIREH6eAc",
+   "delivery": "embed",
+   "credit_line": "DuPont Company, 1950s. Hagley Museum and Library, YouTube.",
+   "alt": "DuPont television commercial on nylon making in Seaford, Delaware"
+  },
+  {
+   "id": "37-22",
+   "claim_id": "c50",
+   "place_after": "The third blow came from industry. The chemical and fashion companies",
+   "type": "image",
+   "title": "An Oregon flax mill, 1943",
+   "caption": "The Benton County Flax Mill in Oregon, September 1943. The Oregon Encyclopedia, which uses this photograph, says the state's flax industry \"could not survive when the government removed subsidies after World War II.\"",
+   "creator": "Oregon State University",
+   "date": "September 1943",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Benton_County_Flax_Mill,_September_1943_(6218698972).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Benton_County_Flax_Mill%2C_September_1943_%286218698972%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Oregon State University Special Collections and Archives, FX203-9-43. No known copyright restrictions.",
+   "alt": "Black-and-white photograph of wooden flax mill buildings beside a country road"
+  },
+  {
+   "id": "37-23",
+   "claim_id": "c16",
+   "place_after": "A second name often appears beside it. Philip Callahan is quoted",
+   "type": "document",
+   "title": "Callahan in the USDA magazine, 1966",
+   "caption": "Page 3 of the US Department of Agriculture's magazine Agricultural Research, February 1966. The article \"Do Moths Use Radar?\" reports the work of \"an ARS scientist, P. S. Callahan\" at Tifton, Georgia, on how moths sense radiation. ARS is the department's Agricultural Research Service.",
+   "creator": "Agricultural Research Service, US Department of Agriculture",
+   "date": "February 1966",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agricultural_research_(IA_CAT90891937159).pdf?page=5",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Agricultural_research_%28IA_CAT90891937159%29.pdf/page5-1280px-Agricultural_research_%28IA_CAT90891937159%29.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Agricultural Research 14(8), February 1966, page 3. US Department of Agriculture. Public domain.",
+   "alt": "1966 magazine page titled Do Moths Use Radar, with a photograph of a striped moth in flight"
+  },
+  {
+   "id": "37-24",
+   "claim_id": "c41",
+   "place_after": "Peace did not bring the cloth back. Before the war Russia",
+   "type": "document",
+   "title": "The linen industry, 1914-18",
+   "caption": "Philip Ollerenshaw's 1999 article on the linen industry in the First World War, in Business History. After the 1917 Russian Revolution, it says, \"only from the end of 1921 did Baltic flax, and from 1922 Russian flax, begin to reappear on the world market.\"",
+   "creator": "Philip Ollerenshaw",
+   "date": "January 1999",
+   "source_url": "https://go.gale.com/ps/i.do?asid=6327df52&id=GALE%7CA54194956&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "P. Ollerenshaw, Business History 41(1), January 1999. Gale Academic OneFile.",
+   "alt": "Journal article on the European linen industry, 1914-18"
+  },
+  {
+   "id": "37-25",
+   "claim_id": "c25",
+   "place_after": "Researchers in Poland, one of the old flax countries, have looked",
+   "type": "document",
+   "title": "Flax bandages on leg ulcers, 2010",
+   "caption": "The PubMed record of a 2010 pilot study from the University of Wroclaw. Linen bandages from modified flax were used on long-standing leg ulcers for 12 weeks. Patients reported less pain, and the authors wrote that the bandage \"might yield a more rapid rate of healing\" and called for further study.",
+   "creator": "K. Skorkowska-Telichowska and others",
+   "date": "2010",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/20419874/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Skorkowska-Telichowska and others, Wound Repair and Regeneration 18(2), 2010, 168-179. PubMed 20419874.",
+   "alt": "PubMed record of a 2010 pilot study of flax dressings"
+  }
+ ]
+}

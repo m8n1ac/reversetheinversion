@@ -1,0 +1,522 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "An A above middle C vibrates 440 times a second"
+  },
+  {
+   "id": "c5",
+   "text": "France fixed it at 435 in 1859, and a meeting in Vienna chose that pitch as the first international standard in 1885"
+  },
+  {
+   "id": "c7",
+   "text": "J.C. Deagan, who built tuned bells and percussion in Chicago"
+  },
+  {
+   "id": "c10",
+   "text": "the government's radio station WWV began to broadcast a 440 tone"
+  },
+  {
+   "id": "c12",
+   "text": "it could reach 440 that way but not 439, which is a prime number"
+  },
+  {
+   "id": "c15",
+   "text": "A list in the papers of the physicist Vern Knudsen does show three German delegates"
+  },
+  {
+   "id": "c19",
+   "text": "What did change them is equal temperament, the system that divides the octave into twelve identical steps so that one keyboard can play in every key"
+  },
+  {
+   "id": "c21",
+   "text": "Giuseppe Verdi is part of the story too"
+  },
+  {
+   "id": "c23",
+   "text": "In 1988 a petition asked the Italian government to lower the standard to 432"
+  },
+  {
+   "id": "c25",
+   "text": "the soprano Renata Tebaldi campaigned for it"
+  },
+  {
+   "id": "c27",
+   "text": "For Prince there is a real record"
+  },
+  {
+   "id": "c28",
+   "text": "Prince replied \"The Gold Standard,\" with a link to an article on why music should be converted to 432"
+  },
+  {
+   "id": "c31",
+   "text": "his doctor was convicted of involuntary manslaughter"
+  },
+  {
+   "id": "c33",
+   "text": "They were removed by order, again and again"
+  },
+  {
+   "id": "c36",
+   "text": "Between 1939 and 1945 the Nazi state took more than 175,000 bells from Germany and the countries it occupied, and more than 150,000 of them were destroyed"
+  },
+  {
+   "id": "c38",
+   "text": "After the war about 12,000 survivors stood in yards at Hamburg"
+  },
+  {
+   "id": "c43",
+   "text": "The regimes that melted bells needed bronze"
+  },
+  {
+   "id": "c45",
+   "text": "A century later Ernst Chladni scattered sand on metal plates and drew a violin bow along the edge"
+  },
+  {
+   "id": "c46",
+   "text": "The sand ran to the still lines and formed figures"
+  },
+  {
+   "id": "c47",
+   "text": "In 1619 Johannes Kepler wrote out the songs of the planets from their speeds"
+  },
+  {
+   "id": "c48",
+   "text": "In the underground temple of Hal Saflieni in Malta, researchers found a chamber that resonates at 70 and 114 hertz"
+  },
+  {
+   "id": "c49",
+   "text": "The figures come from the plate as much as from the note, because the shape of the plate, among other things, changes them"
+  },
+  {
+   "id": "c50",
+   "text": "In October 2023 the FDA cleared a machine that destroys liver tumors with ultrasound"
+  },
+  {
+   "id": "c51",
+   "text": "In ten healthy people, humming raised the nitric oxide in the nose fifteenfold compared with quiet breathing out"
+  },
+  {
+   "id": "c52",
+   "text": "In 43 cancer patients a stringed instrument tuned to 432 lowered it by 3 beats against 1 at 443"
+  }
+ ],
+ "items": [
+  {
+   "id": "36-01",
+   "claim_id": "c1",
+   "place_after": "Almost everything you hear is tuned to one number",
+   "type": "image",
+   "title": "A 440 hertz tuning fork",
+   "caption": "A modern Wittner tuning fork made to sound A at 440 hertz. The note is stamped on its stem.",
+   "creator": "Édouard Hue",
+   "date": "November 17, 2013",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Diapason_Wittner_%C3%A0_branches_carr%C3%A9es_%C3%A0_440_Hz.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Diapason_Wittner_%C3%A0_branches_carr%C3%A9es_%C3%A0_440_Hz.jpg/1920px-Diapason_Wittner_%C3%A0_branches_carr%C3%A9es_%C3%A0_440_Hz.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Édouard Hue, 2013. Wikimedia Commons. CC BY-SA 3.0.",
+   "alt": "Metal tuning fork stamped A 440 on the stem, with a one euro coin beside it for scale"
+  },
+  {
+   "id": "36-02",
+   "claim_id": "c5",
+   "place_after": "There was no single A for most of history",
+   "type": "document",
+   "title": "Plenty of pitches",
+   "caption": "Historian Fanny Gribenski's short history of pitch, written for Nature Physics. It records France fixing A at 435, Vienna adopting it as the first international standard in 1885, and A 440 coming to the United States in 1917.",
+   "creator": "Fanny Gribenski",
+   "date": "2020",
+   "source_url": "https://pure.mpg.de/pubman/item/item_3195091_10/component/file_3345554/gribenski_2020_plenty.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Fanny Gribenski, \"Plenty of pitches,\" Nature Physics, 2020. Max Planck Society repository.",
+   "alt": "Article page titled Plenty of pitches"
+  },
+  {
+   "id": "36-03",
+   "claim_id": "c7",
+   "place_after": "The figure itself is older than any modern plot",
+   "type": "image",
+   "title": "Deagan tuning bar stamped A = 440",
+   "caption": "A tuning bar from J.C. Deagan's Chicago firm, made about 1920 to 1940. It is stamped \"A = 440,\" \"Guaranteed official pitch A. F. of M. 1917\" and \"Adopted by U. S. Gov't. 1920.\"",
+   "creator": "J.C. Deagan, Inc.",
+   "date": "1920-1940 ca.",
+   "source_url": "https://emuseum.nmmusd.org/objects/9440/tuning-bar",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "J.C. Deagan, Inc., Chicago, about 1920 to 1940. Arne B. Larson Collection, National Music Museum, object 04997.",
+   "alt": "Metal tuning bar stamped with the pitch A = 440 and the maker's name"
+  },
+  {
+   "id": "36-04",
+   "claim_id": "c10",
+   "place_after": "The figure itself is older than any modern plot",
+   "type": "document",
+   "title": "How to receive 440 from WWV, 1937",
+   "caption": "A May 12, 1937 circular from the National Bureau of Standards. It tells musicians and instrument makers how to receive the \"American standard of musical pitch, 440 cycles per second,\" sent by its radio station WWV.",
+   "creator": "National Bureau of Standards",
+   "date": "May 12, 1937",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular498.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Bureau of Standards letter circular, May 12, 1937. NIST. Public domain.",
+   "alt": "Typed 1937 government circular about radio frequency broadcasts"
+  },
+  {
+   "id": "36-05",
+   "claim_id": "c12",
+   "place_after": "Broadcasting then drove the rest",
+   "type": "document",
+   "title": "A brief history of the 440 standard",
+   "caption": "Lynn Cavanagh's history of the 440 standard. It covers the push by broadcasters, the London conference of May 1939, and the BBC's crystal-controlled tuning note, which could make 440 but not the prime number 439.",
+   "creator": "Lynn Cavanagh",
+   "date": "Not stated",
+   "source_url": "https://www.wam.hr/sadrzaj/us/Cavanagh_440Hz.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Lynn Cavanagh, paper on the establishment of A 440 as concert pitch.",
+   "alt": "First page of a paper on the history of concert pitch"
+  },
+  {
+   "id": "36-06",
+   "claim_id": "c15",
+   "place_after": "Objections were real. In 1950 the French musician",
+   "type": "document",
+   "title": "The delegates at London, 1939",
+   "caption": "Lead Stories cites the Vern Knudsen papers at UCLA for who attended in 1939: five French, three Italian, one Dutch, nine British and three German delegates. The article also shows a table from Nature, May 27, 1939, on the national reports.",
+   "creator": "Lead Stories",
+   "date": "October 31, 2022",
+   "source_url": "https://leadstories.com/hoax-alert/2022/10/fact-check-tuning-standard-of-a-440-hz-was-not-driven-by-nazi-and-rockefeller-desire-for-discord.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Lead Stories, October 2022, citing the Vern Oliver Knudsen papers, UCLA, and Nature, May 27, 1939.",
+   "alt": "Article with a table of 1939 national reports on musical pitch"
+  },
+  {
+   "id": "36-07",
+   "claim_id": "c19",
+   "place_after": "There is a stronger case that modern music is out of tune",
+   "type": "video",
+   "title": "Why it's impossible to tune a piano",
+   "caption": "A short hand-drawn film from the physics channel minutephysics on why a piano cannot be tuned to pure intervals in every key. It ends at equal temperament, where every key is spaced from the next by the same ratio.",
+   "creator": "minutephysics",
+   "date": "September 17, 2015",
+   "source_url": "https://www.youtube.com/watch?v=1Hqm0dYKUx4",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/1Hqm0dYKUx4",
+   "delivery": "embed",
+   "credit_line": "minutephysics, YouTube.",
+   "alt": "Animated video about piano tuning"
+  },
+  {
+   "id": "36-08",
+   "claim_id": "c21",
+   "place_after": "Giuseppe Verdi is part of the story too",
+   "type": "image",
+   "title": "Giuseppe Verdi, 1886",
+   "caption": "Giuseppe Verdi, painted by Giovanni Boldini in 1886, two years after the letter on pitch.",
+   "creator": "Giovanni Boldini",
+   "date": "1886",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Giuseppe_Verdi_by_Giovanni_Boldini.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Giovanni Boldini, 1886. Wikimedia Commons. Public domain.",
+   "alt": "Portrait of Giuseppe Verdi in a top hat and scarf"
+  },
+  {
+   "id": "36-09",
+   "claim_id": "c25",
+   "place_after": "A century later the singers took it up again",
+   "type": "image",
+   "title": "Renata Tebaldi, 1962",
+   "caption": "The soprano Renata Tebaldi singing at the Grand Gala du Disque on September 28, 1962. In 1988 she spoke at a conference on musical pitch and lamented the loss of vocal color.",
+   "creator": "Jack de Nijs / Anefo",
+   "date": "September 28, 1962",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Gala_du_Disque_,_Renata_Tebaldi,_Bestanddeelnr_914-3532.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Grand_Gala_du_Disque_%2C_Renata_Tebaldi%2C_Bestanddeelnr_914-3532.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Jack de Nijs / Anefo, 1962. Nationaal Archief, 914-3532. CC0.",
+   "alt": "Renata Tebaldi in a dark gown and long white gloves, singing beside a conductor and orchestra"
+  },
+  {
+   "id": "36-10",
+   "claim_id": "c23",
+   "place_after": "A century later the singers took it up again",
+   "type": "document",
+   "title": "Pitch Battles",
+   "caption": "Colin Dickey's essay in The Believer tells the story of the 1988 petition for 432, signed by Domingo, Pavarotti, Nilsson and other opera stars. It also quotes Robert Dussaut's 1950 complaint about the London conference.",
+   "creator": "Colin Dickey",
+   "date": "Not stated",
+   "source_url": "https://thebeliever.net/?p=40762",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Colin Dickey, \"Pitch Battles,\" The Believer.",
+   "alt": "Magazine essay titled Pitch Battles"
+  },
+  {
+   "id": "36-11",
+   "claim_id": "c27",
+   "place_after": "For Prince there is a real record",
+   "type": "image",
+   "title": "Prince on stage, 1986",
+   "caption": "Prince performing at Forest National in Brussels, Belgium, in 1986.",
+   "creator": "Yves Lorson",
+   "date": "1986",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prince_Brussels_1986.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1920px-Prince_Brussels_1986.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Yves Lorson, 1986. Wikimedia Commons. CC BY 2.0.",
+   "alt": "Black and white photograph of Prince on stage in a jacket and tie, singing into a microphone"
+  },
+  {
+   "id": "36-12",
+   "claim_id": "c28",
+   "place_after": "For Prince there is a real record",
+   "type": "document",
+   "title": "The one question Prince answered",
+   "caption": "A news report from October 1, 2014, the day after Prince's Facebook session. It prints the question about 432 hertz and his reply, \"The Gold Standard,\" with the article he linked to.",
+   "creator": "Live for Live Music",
+   "date": "October 1, 2014",
+   "source_url": "https://liveforlivemusic.com/news/prince-joins-facebook-hosts-qa-doesnt-respond-for-over-an-hour-answers-only-one-question/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Live for Live Music, October 1, 2014.",
+   "alt": "News article on Prince's Facebook question session"
+  },
+  {
+   "id": "36-13",
+   "claim_id": "c31",
+   "place_after": "For Michael Jackson this research found nothing",
+   "type": "video",
+   "title": "Jackson's doctor found guilty",
+   "caption": "Associated Press courtroom video of November 7, 2011, when Michael Jackson's personal physician, Conrad Murray, was found guilty of involuntary manslaughter.",
+   "creator": "Associated Press",
+   "date": "November 7, 2011",
+   "source_url": "https://www.youtube.com/watch?v=Df37VGLO6cQ",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/Df37VGLO6cQ",
+   "delivery": "embed",
+   "credit_line": "Associated Press, YouTube.",
+   "alt": "Conrad Murray seated in court, with sheriff's deputies behind him"
+  },
+  {
+   "id": "36-14",
+   "claim_id": "c33",
+   "place_after": "They were removed by order, again and again",
+   "type": "document",
+   "title": "Order to seize bronze bells, 1917",
+   "caption": "Printed rules from the Saarlouis district, March 1917, for the seizure and expropriation of bronze bells in Germany. Owners had to report each bell in group A, B or C, and ownership passed to the military treasury.",
+   "creator": "Kreisausschuß Saarlouis",
+   "date": "March 17, 1917",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ausfuehrungsbestimmungen_Beschlagnahme_Glocken_1917.pdf?page=1",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ausfuehrungsbestimmungen_Beschlagnahme_Glocken_1917.pdf/page1-960px-Ausfuehrungsbestimmungen_Beschlagnahme_Glocken_1917.pdf.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Kreisausschuß Saarlouis, March 17, 1917. Wikimedia Commons. Public domain.",
+   "alt": "Printed German notice in two columns, headed \"Glocken aus Bronze,\" meaning bells of bronze"
+  },
+  {
+   "id": "36-15",
+   "claim_id": "c38",
+   "place_after": "Between 1939 and 1945 the Nazi state took more than 175,000",
+   "type": "image",
+   "title": "Seized bells at Hamburg, 1947",
+   "caption": "Church bells in Hamburg's free port in 1947. The original caption says the Nazis seized them during the war to melt them down, and that efforts were now under way to identify them and give them back to their churches.",
+   "creator": "Unknown",
+   "date": "1947",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H26751,_Hamburg,_Glockenlager_im_Freihafen.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-H26751%2C_Hamburg%2C_Glockenlager_im_Freihafen.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Bundesarchiv, Bild 183-H26751, 1947. CC BY-SA 3.0 DE.",
+   "alt": "Dozens of church bells stacked in a yard, some of them broken"
+  },
+  {
+   "id": "36-16",
+   "claim_id": "c36",
+   "place_after": "Between 1939 and 1945 the Nazi state took more than 175,000",
+   "type": "document",
+   "title": "When the Nazis took all the bells",
+   "caption": "The National Bell Festival's history of the wartime seizures, with its count of the bells taken and destroyed and the four classes they were sorted into. Its cover picture is a 1944 National Archives photograph of an American officer inspecting seized Belgian bells.",
+   "creator": "National Bell Festival",
+   "date": "Not stated",
+   "source_url": "https://www.bells.org/blog/when-nazis-took-all-bells",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "National Bell Festival, \"When the Nazis Took All the Bells,\" Bells.org.",
+   "alt": "Article on seized church bells with a wartime photograph"
+  },
+  {
+   "id": "36-17",
+   "claim_id": "c33",
+   "place_after": "In all these cases the stated reason was metal",
+   "type": "video",
+   "title": "A devout city becomes godless, 1929",
+   "caption": "A 1929 Soviet newsreel that shows the church bells of Vladimir being taken down and a crowd around a fallen bell. It presents the closing of the city's churches as something the workers had asked for.",
+   "creator": "Sovkinozhurnal, no. 14",
+   "date": "1929",
+   "source_url": "https://soviethistory.msu.edu/1929/churches-closed/churches-closed-video/a-devout-city-becomes-godless-1929/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Sovkinozhurnal no. 14, 1929. Russian State Film and Photo Archive, via Seventeen Moments in Soviet History.",
+   "alt": "Black and white newsreel of church bells being removed in Vladimir"
+  },
+  {
+   "id": "36-18",
+   "claim_id": "c43",
+   "place_after": "A bell reaches everyone in a town at once, without permission",
+   "type": "image",
+   "title": "Taking down a bell in Kyiv, 1930",
+   "caption": "Activists remove the five-ton bell of St. Volodymyr's Cathedral in Kyiv, from a Soviet magazine of January 5, 1930. The printed caption said the precious metal would be used much more effectively elsewhere.",
+   "creator": "Samarina",
+   "date": "January 5, 1930",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_removal_of_5000_kg_bell_from_St_Volodymyr%27s_Cathedral_Kiev_USSR_1930.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_removal_of_5000_kg_bell_from_St_Volodymyr%27s_Cathedral_Kiev_USSR_1930.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Samarina, Projector magazine, January 5, 1930. Wikimedia Commons. Public domain.",
+   "alt": "Men working around a large bell in an arched opening of a cathedral, below a carved cross"
+  },
+  {
+   "id": "36-19",
+   "claim_id": "c45",
+   "place_after": "Sound does draw shapes. On July 8, 1680",
+   "type": "image",
+   "title": "Chladni's book on sound, 1787",
+   "caption": "Title page of Ernst Chladni's \"Discoveries in the Theory of Sound,\" Leipzig, 1787, issued with eleven engraved plates. This copy is in the library of the American Institute of Physics.",
+   "creator": "Ernst Chladni",
+   "date": "1787",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chladni-1.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Chladni-1.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Ernst Chladni, 1787. Niels Bohr Library & Archives, American Institute of Physics. Public domain.",
+   "alt": "Title page in German blackletter, dated Leipzig 1787"
+  },
+  {
+   "id": "36-20",
+   "claim_id": "c46",
+   "place_after": "Sound does draw shapes. On July 8, 1680",
+   "type": "video",
+   "title": "Chladni's plate",
+   "caption": "Chladni's plate shown by Roger Bowley for the physics channel Sixty Symbols, who call it one of the prettiest physics demonstrations. They drive the plate without the traditional violin bow.",
+   "creator": "Sixty Symbols",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=dTReFclu_PU",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/dTReFclu_PU",
+   "delivery": "embed",
+   "credit_line": "Sixty Symbols, YouTube.",
+   "alt": "A square black metal plate with white grains on it, in a physics laboratory"
+  },
+  {
+   "id": "36-21",
+   "claim_id": "c47",
+   "place_after": "The older tradition had reached the same meeting point through number",
+   "type": "image",
+   "title": "Kepler's Harmony of the World, 1619",
+   "caption": "Title page of Johannes Kepler's \"Harmony of the World,\" printed at Linz in 1619. It announces a fifth book on the harmonies of the heavenly motions.",
+   "creator": "Johannes Kepler",
+   "date": "1619",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harmonices_Mundi_0001-lg.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Harmonices_Mundi_0001-lg.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Johannes Kepler, 1619. Posner Library, Carnegie Mellon University, via Wikimedia Commons. Public domain.",
+   "alt": "Latin title page of Harmonices Mundi, dated 1619"
+  },
+  {
+   "id": "36-22",
+   "claim_id": "c48",
+   "place_after": "Builders may have worked with sound long before that",
+   "type": "image",
+   "title": "The Oracle Chamber, Hal Saflieni",
+   "caption": "Wall paintings in the Oracle Chamber of the Hal Saflieni Hypogeum in Malta. Researchers measured a double resonance in this room, at 70 and 114 hertz, and a male voice could set it off.",
+   "creator": "xiquinhosilva",
+   "date": "April 6, 2011",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hal_Saflieni_Hypogeum_%E2%80%93_Wall_paintings_in_the_Oracle_Chamber.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hal_Saflieni_Hypogeum_%E2%80%93_Wall_paintings_in_the_Oracle_Chamber.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "xiquinhosilva, 2011. Wikimedia Commons. CC BY 2.0.",
+   "alt": "Red painted discs and curling lines on the wall of an underground stone chamber"
+  },
+  {
+   "id": "36-23",
+   "claim_id": "c49",
+   "place_after": "One caution belongs here. The figures come from the plate",
+   "type": "image",
+   "title": "Four plates, four patterns",
+   "caption": "Four metal plates of different shapes, each with its own sand figure, in the mathematics collection of the University of São Paulo.",
+   "creator": "Rodrigo Tetsuo Argenton",
+   "date": "December 9, 2016",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chladni_plate_10.jpg",
+   "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chladni_plate_10.jpg/1920px-Chladni_plate_10.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Rodrigo Tetsuo Argenton, 2016. Matemateca IME-USP. Exhibit by Estes Objethos Atelier. CC BY-SA 4.0.",
+   "alt": "Four brass plates on wooden handles, one square, one star shaped and two with other outlines, each with sand gathered in curved lines"
+  },
+  {
+   "id": "36-24",
+   "claim_id": "c50",
+   "place_after": "Medicine uses both every day. In October 2023",
+   "type": "video",
+   "title": "What is histotripsy?",
+   "caption": "Michigan Engineering explains histotripsy, an ultrasound cancer treatment developed at the University of Michigan and cleared by the FDA. Controlled sound waves create tiny bubbles that destroy the targeted tissue.",
+   "creator": "Michigan Engineering",
+   "date": "Not stated",
+   "source_url": "https://www.youtube.com/watch?v=ksq-yYrwkSM",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/ksq-yYrwkSM",
+   "delivery": "embed",
+   "credit_line": "Michigan Engineering, YouTube.",
+   "alt": "Ultrasound device in a water tank beside a woman speaking, with the words Histotripsy Cancer Treatment"
+  },
+  {
+   "id": "36-25",
+   "claim_id": "c51",
+   "place_after": "Your own voice does something measurable",
+   "type": "document",
+   "title": "Humming and nitric oxide, 2002",
+   "caption": "The 2002 study \"Humming Greatly Increases Nasal Nitric Oxide.\" In ten healthy people, nitric oxide in the nose rose about 15-fold during humming compared with quiet breathing out.",
+   "creator": "Eddie Weitzberg and Jon O. N. Lundberg",
+   "date": "July 15, 2002",
+   "source_url": "https://academic.oup.com/ajrccm/article-abstract/166/2/144/8516787",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Weitzberg and Lundberg, American Journal of Respiratory and Critical Care Medicine, 2002.",
+   "alt": "Abstract page of a medical study on humming"
+  },
+  {
+   "id": "36-26",
+   "claim_id": "c52",
+   "place_after": "On 432 itself the evidence is small, partly encouraging and mixed",
+   "type": "document",
+   "title": "432 against 443 in cancer patients",
+   "caption": "The 2025 study of sound sessions in cancer patients, with 43 analyzed. Heart rate fell by a median of 3 beats a minute with the instrument tuned to 432 hertz and by 1 beat at 443.",
+   "creator": "Anna Hohneck and others",
+   "date": "January 22, 2025",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11755923/",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Hohneck and others, BMC Complementary Medicine and Therapies, 2025. CC BY 4.0.",
+   "alt": "First page of a clinical study comparing 432 and 443 hertz"
+  }
+ ]
+}
