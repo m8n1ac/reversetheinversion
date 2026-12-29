@@ -1,20 +1,12 @@
 {
  "claims": [
   {
-   "id": "c1",
-   "text": "The standard model asserts a spherical, rotating Earth and crewed lunar landings between 1969 and 1972"
-  },
-  {
    "id": "c3",
    "text": "Observers on the Michigan shore have repeatedly photographed the Chicago skyline across Lake Michigan at distances where standard curvature calculations predict the lower portions of the buildings should be obscured"
   },
   {
    "id": "c6",
    "text": "The Antarctic Treaty of 1959"
-  },
-  {
-   "id": "c10",
-   "text": "That six crewed lunar landings occurred between 1969 and 1972"
   },
   {
    "id": "c11",
@@ -35,22 +27,6 @@
  ],
  "items": [
   {
-   "id": "02-01",
-   "claim_id": "c1",
-   "place_after": "The standard model asserts a spherical, rotating Earth and crewed lunar landings",
-   "type": "image",
-   "title": "The Blue Marble",
-   "caption": "The Earth, photographed on December 7, 1972 by the Apollo 17 crew on their way to the Moon, from about 18,300 miles away. Africa, the Arabian Peninsula and Antarctica are visible on a round, fully lit globe.",
-   "creator": "NASA/Apollo 17 crew (Harrison Schmitt or Ron Evans)",
-   "date": "December 7, 1972",
-   "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "NASA/Apollo 17 crew, December 7, 1972. Public domain.",
-   "alt": "The full, round Earth from space, with Africa and Antarctica visible"
-  },
-  {
    "id": "02-02",
    "claim_id": "c3",
    "place_after": "Observers on the Michigan shore have repeatedly photographed the Chicago skyline",
@@ -67,28 +43,12 @@
    "alt": "Lake Michigan with the Chicago skyline faint on the horizon"
   },
   {
-   "id": "02-03",
-   "claim_id": "c3",
-   "place_after": "Observers on the Michigan shore have repeatedly photographed the Chicago skyline",
-   "type": "video",
-   "title": "ABC57 report: the Lake Michigan mirage",
-   "caption": "ABC57's 2016 report on Joshua Nowicki's Chicago skyline photo. From Warren Dunes, Michigan, 53 miles away, only a dozen or so of the tallest buildings can normally be seen. Notre Dame's Dr. Mark Rennie says cold air over the lake bends the light down toward the viewer, a mirage.",
-   "creator": "ABC57 (WBND)",
-   "date": "April 29, 2016",
-   "source_url": "https://www.abc57.com/news/skyline-skepticism-the-lake-michigan-mirage",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "ABC57 News, \"Skyline Skepticism: The Lake Michigan Mirage,\" April 29, 2016.",
-   "alt": "ABC57 news report about the Chicago skyline seen from Michigan"
-  },
-  {
    "id": "02-04",
    "claim_id": "c6",
    "place_after": "The Antarctic Treaty of 1959 restricts unauthorized travel and resource activity",
    "type": "document",
    "title": "The Antarctic Treaty, Articles V to VII",
-   "caption": "The Treaty's own text. Article VII gives inspectors \"complete freedom of access at any time to any or all areas of Antarctica\" and allows aerial observation anywhere. Article V bans nuclear explosions and radioactive waste disposal.",
+   "caption": "The Treaty's own text, Articles V to VII. Article V bans nuclear explosions and radioactive waste disposal. Article VII covers inspections.",
    "creator": "Contracting parties; published by the United Nations",
    "date": "Signed December 1, 1959; published 1961",
    "source_url": "https://commons.wikimedia.org/wiki/File:UN_Treaty_Series_-_vol_402.pdf?page=88",
@@ -131,60 +91,12 @@
    "alt": "A marker on snow at the South Pole surrounded by national flags"
   },
   {
-   "id": "02-07",
-   "claim_id": "c10",
-   "place_after": "That six crewed lunar landings occurred between 1969 and 1972, that telemetry",
-   "type": "image",
-   "title": "Eugene Cernan on the Moon",
-   "caption": "Eugene Cernan on the Moon in December 1972, during the last Apollo landing. Harrison Schmitt took the picture, and his reflection can just be made out in Cernan's helmet.",
-   "creator": "NASA / Harrison H. Schmitt",
-   "date": "December 13, 1972",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_17_Cernan_on_moon.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Apollo_17_Cernan_on_moon.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "NASA / Harrison H. Schmitt, December 13, 1972. Public domain.",
-   "alt": "Astronaut Eugene Cernan in a spacesuit beside a US flag on the Moon"
-  },
-  {
-   "id": "02-08",
-   "claim_id": "c10",
-   "place_after": "That six crewed lunar landings occurred between 1969 and 1972, that telemetry",
-   "type": "image",
-   "title": "The Apollo 17 site from lunar orbit",
-   "caption": "The Apollo 17 landing site, photographed from orbit by NASA's Lunar Reconnaissance Orbiter in August 2011. NASA's labels mark the lander's descent stage, the rover and the science equipment left behind in 1972.",
-   "creator": "NASA Lunar Reconnaissance Orbiter",
-   "date": "August 2011 (released September 2011)",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_17_landing_site,_labeled.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Apollo_17_landing_site%2C_labeled.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "NASA Lunar Reconnaissance Orbiter, 2011. Public domain.",
-   "alt": "Orbital view of the Apollo 17 landing site with labels"
-  },
-  {
-   "id": "02-09",
-   "claim_id": "c10",
-   "place_after": "That six crewed lunar landings occurred between 1969 and 1972, that telemetry",
-   "type": "video",
-   "title": "Restored Apollo 11 moonwalk",
-   "caption": "NASA's restored video of the first moonwalk, by the Apollo 11 crew in July 1969.",
-   "creator": "NASA",
-   "date": "July 1969 (footage)",
-   "source_url": "https://www.youtube.com/watch?v=S9HdPi9Ikhk",
-   "file_url": "",
-   "embed_url": "https://www.youtube-nocookie.com/embed/S9HdPi9Ikhk",
-   "delivery": "embed",
-   "credit_line": "NASA, \"Restored Apollo 11 Moonwalk.\" YouTube.",
-   "alt": "Black and white video of the Apollo 11 moonwalk"
-  },
-  {
    "id": "02-10",
    "claim_id": "c11",
    "place_after": "That six crewed lunar landings occurred between 1969 and 1972, that telemetry",
    "type": "image",
    "title": "Under the Apollo 11 lander",
-   "caption": "The ground under Apollo 11's lander, photographed by Buzz Aldrin to record what the engine's plume did. A radial pattern of scouring is visible, along with a gouge left by a landing probe.",
+   "caption": "The ground under Apollo 11's lander, photographed by Buzz Aldrin on July 20, 1969.",
    "creator": "Buzz Aldrin, NASA",
    "date": "July 20, 1969",
    "source_url": "https://commons.wikimedia.org/wiki/File:AS11-40-5921.jpg",
@@ -192,23 +104,7 @@
    "embed_url": "",
    "delivery": "host",
    "credit_line": "Buzz Aldrin, NASA, July 20, 1969. AS11-40-5921. Public domain.",
-   "alt": "Lunar soil under the Apollo 11 descent stage, with streaks from the engine plume"
-  },
-  {
-   "id": "02-11",
-   "claim_id": "c18",
-   "place_after": "The Artemis program carried astronauts around the Moon in April 2026",
-   "type": "image",
-   "title": "Earthset from Artemis II",
-   "caption": "The Earth setting behind the Moon, photographed through Orion's window on April 6, 2026 during the Artemis II flyby. Clouds over Australia and Oceania are visible on the day side.",
-   "creator": "NASA",
-   "date": "April 6, 2026",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Earthset_%28art002e009288%29.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "NASA, April 6, 2026. art002e009288. Public domain.",
-   "alt": "A partly lit Earth setting behind the cratered edge of the Moon"
+   "alt": "Lunar soil under the Apollo 11 descent stage"
   },
   {
    "id": "02-12",

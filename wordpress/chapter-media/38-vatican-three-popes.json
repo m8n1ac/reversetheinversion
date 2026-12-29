@@ -73,10 +73,6 @@
    "text": "In October 1798 he wrote that the doctrines of the Illuminati had spread in the United States, and that \"no one is more fully satisfied of this fact than I am.\""
   },
   {
-   "id": "c59",
-   "text": "The anger created the country's first third party"
-  },
-  {
    "id": "c60",
    "text": "John Quincy Adams wrote of the Morgan affair: \"These crimes I allege were committed by the fraternity.\""
   },
@@ -405,7 +401,7 @@
    "place_after": "George Washington believed the reports.",
    "type": "document",
    "title": "George Washington on the Illuminati, October 24, 1798",
-   "caption": "George Washington to the Rev. G. W. Snyder, Mount Vernon, October 24, 1798. The second paragraph holds the sentence quoted here. The third says he did not believe that the lodges in this country had, as societies, spread these ideas.",
+   "caption": "George Washington to the Rev. G. W. Snyder, Mount Vernon, October 24, 1798. The second paragraph holds the sentence quoted here.",
    "creator": "George Washington",
    "date": "October 24, 1798",
    "source_url": "https://www.loc.gov/resource/mgw4.113_0364_0367/",
@@ -414,22 +410,6 @@
    "delivery": "host",
    "credit_line": "George Washington to G. W. Snyder, October 24, 1798. Library of Congress, George Washington Papers, Series 4.",
    "alt": "Handwritten letter page headed Mount Vernon, October 1798"
-  },
-  {
-   "id": "38-20",
-   "claim_id": "c59",
-   "place_after": "America had its own case.",
-   "type": "image",
-   "title": "Anti-Masonic Apron, 1831",
-   "caption": "\"Antimasonic Apron,\" a print of 1831 made to defend the Masons soon after the Antimasonic party's national convention in Baltimore. It draws the new party as a three-headed \"Hydra of Antimasonry.\"",
-   "creator": "W. Cammeyer, publisher",
-   "date": "1831",
-   "source_url": "https://www.loc.gov/item/2003690779/",
-   "file_url": "https://tile.loc.gov/storage-services/service/pnp/pga/04600/04601v.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "Anti-Masonic Apron, W. Cammeyer, 1831. Library of Congress, Prints and Photographs Division.",
-   "alt": "Black and white print framed like an apron, with a stepped pyramid and eagle on one side and a three-headed monster on the other"
   },
   {
    "id": "38-21",

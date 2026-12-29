@@ -8,6 +8,7 @@
 - `set-quote.php` puts the Bukele quote on the home page and the picture of his post on the About page, once. After that both are edited in WordPress, under Pages.
 - `set-source-links.php` replaces four dead source links in entries 17, 35 and 38 with working pages, once.
 - `add-media.php` puts cited pictures, documents, films and posts beside the text of entries, from one JSON file per entry. Each becomes a "Cited media" block that can be edited in WordPress. Running it again for an entry replaces what it added there, with any edits made to those blocks.
+- `apply-media-changes.php` removes or recaptions cited media by item id where it sits, from a file like `media-changes-20261229.json`; a dry run unless `apply` is given.
 - `chapter-media/` those JSON files, for entries whose media is live.
 - `media/` the prism at the top of the home page, the first poster, the picture of the Bukele post, the site icon and the layout the share picture (`public/og.png`) is made from.
 - `server/` the PHP and nginx settings.
