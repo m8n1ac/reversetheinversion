@@ -125,10 +125,10 @@ function rti_main_theme(int $id): ?WP_Term {
     return $themes[0] ?? null;
 }
 
-/** Entries grouped by main theme, in theme order, each group by the year its story starts: [[WP_Term|null, entries], …]. Entries with no theme come last. */
+/** Entries grouped by main theme, the themes in alphabetical order, each group by the year its story starts: [[WP_Term|null, entries], …]. Entries with no theme come last. */
 function rti_groups(array $entries): array {
     $groups = [];
-    foreach (get_terms(['taxonomy' => 'entry_theme', 'orderby' => 'term_id']) as $t) $groups[$t->term_id] = [$t, []];
+    foreach (get_terms(['taxonomy' => 'entry_theme', 'orderby' => 'name']) as $t) $groups[$t->term_id] = [$t, []];
     $groups[0] = [null, []];
     $year = fn($e) => (int) (rti_meta($e->ID, 'year_start') ?: 9999);
     usort($entries, fn($a, $b) => $year($a) <=> $year($b) ?: $a->menu_order <=> $b->menu_order);

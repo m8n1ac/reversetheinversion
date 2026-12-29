@@ -57,7 +57,7 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Mono is the site's annotation voice: labels, metadata, fine print. */
-.eyebrow, .back, .tiny, .topic, .chip, .num, .kind, .band-title, .segment-count, .q-label, .years, .century, .more, .prev-next, .site-foot, .nav-links, .wordmark, .entry-n { font-family: var(--mono); }
+.eyebrow, .back, .tiny, .topic, .chip, .num, .kind, .map-go, .band-title, .segment-count, .q-label, .years, .century, .more, .prev-next, .site-foot, .nav-links, .wordmark, .entry-n { font-family: var(--mono); }
 .eyebrow { font-size: .75rem; text-transform: uppercase; letter-spacing: .3em; color: var(--gold); margin-bottom: 1rem; }
 .tiny { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .topic { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-top: .375rem; }
@@ -175,28 +175,22 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   30% { transform: perspective(var(--depth, 900px)) rotateX(180deg); opacity: 1; }
   100% { transform: perspective(var(--depth, 900px)) rotateX(0); opacity: 1; }
 }
+/* A small box under the headline, never wider than it, that leads to the 3D map on the Firmament site. */
+.hero-lead { position: relative; width: fit-content; max-width: 100%; }
+.map-box { display: grid; grid-template-columns: minmax(8rem, 2fr) minmax(0, 3fr); align-items: center; width: 0; min-width: min(100%, 34rem); margin-top: 2.25rem; background: var(--surface); border: 1px solid var(--border); transition: border-color .2s; }
+.map-box:hover { color: inherit; border-color: var(--gold); }
+.map-box img { width: 100%; height: 100%; object-fit: cover; }
+.map-words { padding: 1rem 1.25rem; }
+.map-words strong { display: block; font-size: 1.1875rem; line-height: 1.35; text-wrap: balance; }
+.map-go { display: block; margin-top: .625rem; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); }
+@media (max-width: 599.98px) { .hero-lead { width: 100%; } }
+@media (max-width: 1199.98px) { .map-words { padding: .75rem .875rem; } .map-words strong { font-size: 1.0625rem; } }
 /* A quote under the headline. */
 .home-text { padding-bottom: 4rem; }
 .home-text blockquote { border-left: 2px solid var(--gold); padding-left: clamp(1.25rem, 3vw, 2rem); }
 .home-text blockquote p { font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.25rem); font-style: italic; line-height: 1.35; text-wrap: pretty; }
 .home-text cite { display: block; margin-top: 1.25rem; font-family: var(--mono); font-size: .875rem; font-style: normal; line-height: 1.6; color: var(--text); }
 .home-text cite a { text-decoration: underline; }
-/* The Covenant site's panel at the end of the home page, in its own colours. */
-@font-face { font-family: 'Cormorant Garamond'; src: url(cormorant-garamond-500.woff2) format('woff2'); font-weight: 500; font-display: swap; }
-.site-panel { display: grid; align-items: center; gap: 1.75rem; padding: clamp(1.5rem, 4vw, 3.5rem); border: 2px solid var(--edge); color: var(--ink); background: var(--ground); transition: box-shadow .25s, border-color .25s; }
-.site-panel:hover { color: var(--ink); box-shadow: 0 0 0 2px var(--edge); }
-.site-panel h2 { font: 500 1rem/1 'Cormorant Garamond', var(--serif); color: var(--title); }
-.site-kicker { font-family: var(--mono); font-size: .8125rem; text-transform: uppercase; letter-spacing: .14em; line-height: 1.5; text-wrap: balance; color: var(--title); }
-.site-line { font-size: 1.125rem; line-height: 1.55; text-wrap: pretty; max-width: 36em; }
-.site-enter { display: inline-flex; align-items: center; justify-content: center; gap: .75em; min-height: 3.5rem; padding: .75rem 1.5rem; font-family: var(--mono); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; text-align: center; background: var(--button); color: var(--on-button); }
-.site-enter span { transition: translate .25s; }
-.site-panel:hover .site-enter span { translate: .3em; }
-.covenant { --edge: #a8492c; --title: #e9dfc6; --ink: #cfc8b8; --button: #8f3a1f; --on-button: #fbf6ea; --ground: #17110e; }
-[data-theme='light'] .covenant { --edge: #8f3a1f; --title: #1f1b14; --ink: #4a4436; --ground: #fbf6e8; }
-.covenant h2 { font-size: clamp(2rem, 8vw, 3rem); margin-block: .5rem .75rem; }
-.covenant { padding-block: clamp(1.5rem, 3vw, 2.25rem); }
-@media (max-width: 767.98px) { .site-panel .site-enter { width: 100%; padding-inline: .5rem; font-size: clamp(.8125rem, 4vw, 1rem); letter-spacing: .04em; } }
-@media (min-width: 768px) { .covenant { grid-template-columns: 1fr auto; } }
 .band { padding-block: 4.5rem; position: relative; }
 .band::before { content: ''; position: absolute; inset: 0 var(--gutter) auto; border-top: 1px solid var(--border); }
 .band .band-title { margin-bottom: 2.5rem; }
@@ -383,14 +377,17 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 /* ── End of an entry ──────────────────────────────────────────────── */
 .end-section { margin-top: 4.5rem; padding-top: 2.5rem; border-top: 1px solid var(--border); }
 .end-section .band-title { margin-bottom: 2rem; }
-.source-list { display: grid; gap: 1.5rem; }
+/* Two columns, read down the left one and then the right. Beside an entry's media the section uses both margins too. */
+@media (min-width: 768px) { .source-list { columns: 2; column-gap: 3rem; } }
+.source-list li { break-inside: avoid; padding-bottom: 1.125rem; line-height: 1.45; }
 .source-list li, .related li { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: 1rem; }
-.source-list li:target { outline: 1px solid var(--gold); outline-offset: .75rem; }
-.source-list .num { text-align: right; padding-top: .125rem; }
+.source-list li:target { background: linear-gradient(var(--gold), var(--gold)) 0 0 / 2px calc(100% - 1.125rem) no-repeat; }
+.source-list li { align-items: baseline; }
+.source-list .num { text-align: right; }
 .source-list .also { color: var(--muted); }
-.source-list p { margin-top: .5rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .375rem .75rem; font-size: .9375rem; color: var(--muted); }
-.kind { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; border: 1px solid var(--border); padding: .125rem .5rem; }
-.kind-gold { color: var(--gold); border-color: var(--gold); }
+.source-list p { margin-top: .1875rem; font-size: .875rem; color: var(--muted); }
+.kind { margin-right: .5rem; font-size: .6875rem; text-transform: uppercase; letter-spacing: .08em; }
+.kind-gold { color: var(--gold); }
 .related { display: grid; gap: 1.5rem; }
 .related a { font-weight: 700; }
 .related p { margin-top: .25rem; color: var(--muted); font-size: .9375rem; }
@@ -467,7 +464,7 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
   .has-media .content { --inset: 0rem; display: flow-root; }
   .has-media .q { --inset: calc(2rem + 2px); }
   .beside { display: block; }
-  .content .more-media { margin-inline: calc(-1 * (var(--side) + var(--gap))); }
+  :is(.content .more-media, .has-media #sources) { margin-inline: calc(-1 * (var(--side) + var(--gap))); }
   .beside .frame.picture img { max-height: calc(var(--side) * .75); }
   .content .beside .ev { display: block; width: var(--side); margin: .5rem 0 2rem; }
   .content .beside .ev:not(.ev-link) figcaption { margin-top: .75rem; } /* level with the paragraph's first line */

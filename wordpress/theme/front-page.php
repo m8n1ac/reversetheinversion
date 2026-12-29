@@ -8,10 +8,19 @@ get_header(); the_post(); ?>
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
     the_post_thumbnail('full', ['loading' => 'eager', 'fetchpriority' => 'high', 'decoding' => 'sync', 'sizes' => '(max-width: 1023px) 80vw, 45rem']); echo "\n"; ?>
   </div>
-  <h1 aria-label="Reverse the Inversion">
-    <span class="hero-top hero-rise" aria-hidden="true">REVERSE THE</span>
-    <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
-  </h1>
+  <div class="hero-lead">
+    <h1 aria-label="Reverse the Inversion">
+      <span class="hero-top hero-rise" aria-hidden="true">REVERSE THE</span>
+      <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
+    </h1>
+    <a class="map-box" href="https://firmament.reversetheinversion.com/map/">
+      <img src="<?php echo esc_url(get_theme_file_uri('assets/firmament-map.webp')); ?>" width="820" height="547" alt="The flat world map ringed by ice, under the dome of the firmament">
+      <span class="map-words">
+        <strong>The single largest inversion of all time</strong>
+        <span class="map-go">The Firmament map<span aria-hidden="true">&nbsp;&rarr;</span></span>
+      </span>
+    </a>
+  </div>
 </section>
 <script>document.querySelector('.hero').classList.add('go')</script>
 
@@ -22,7 +31,7 @@ if (get_the_content()) : ?>
 
 <div class="home-body band wide">
   <section class="framework" aria-labelledby="framework-title">
-    <h2 id="framework-title" class="band-title">The Framework <span>/</span> every entry, three questions</h2>
+    <h2 id="framework-title" class="band-title">Framework</h2>
     <ol class="questions">
       <?php foreach (RTI_QUESTIONS as $key => $question) : ?>
         <li><span class="num"><?php echo $numerals[$key]; ?>.</span><p><?php echo $question; ?></p></li>
@@ -30,8 +39,8 @@ if (get_the_content()) : ?>
     </ol>
   </section>
 
-  <section aria-labelledby="archive-title">
-    <h2 id="archive-title" class="band-title">The Archive <span>/</span> <?php echo count($entries); ?> entries</h2>
+  <section aria-labelledby="files-title">
+    <h2 id="files-title" class="band-title">The Files <span>/</span> <?php echo count($entries); ?> entries</h2>
     <nav class="group-nav" aria-label="Jump to a group">
       <ul class="chips">
         <?php foreach ($groups as [$theme, $list]) : ?>
@@ -57,17 +66,5 @@ if (get_the_content()) : ?>
     </section>
     <?php endforeach; ?>
   </section>
-</div>
-
-<?php // The Covenant site in its own words and colours. Firmament has the button in the menu bar. ?>
-<div class="wide">
-  <a class="site-panel covenant" href="https://covenant.reversetheinversion.com/" aria-labelledby="covenant-title">
-    <div class="site-text">
-      <p class="site-kicker">A Theological Rebuttal to Modern Dispensationalism</p>
-      <h2 id="covenant-title">The Covenant Fulfilled</h2>
-      <p class="site-line">A comprehensive theological rebuttal to modern dispensationalist claims on Israel’s ongoing election</p>
-    </div>
-    <span class="site-enter">Enter The Covenant <span aria-hidden="true">&rarr;</span></span>
-  </a>
 </div>
 <?php get_footer();

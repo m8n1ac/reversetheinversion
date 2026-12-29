@@ -5,10 +5,10 @@ defined('ABSPATH') || exit;
 // The menu bar, in this order. The footer lists the same links and then RTI_FOOT_NAV.
 const RTI_NAV = [
     '/timeline/' => 'Timeline',
-    '/sources/'  => 'Sources',
-    '/episodes/' => 'Archive',
+    '/episodes/' => 'Data',
     '/blog/'     => 'Blog',
     '/media/'    => 'Media',
+    '/sources/'  => 'Sources',
     '/search/'   => 'Search',
 ];
 const RTI_FOOT_NAV = [

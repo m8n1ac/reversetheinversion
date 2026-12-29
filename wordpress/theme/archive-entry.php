@@ -1,6 +1,6 @@
 <?php get_header(); global $wp_query; ?>
 <div class="sheet wide">
-  <?php rti_page_header('The Archive', 'Entries', count($wp_query->posts) . ' entries. Three questions each. <em>Examine in any order. The record is interconnected.</em>'); ?>
+  <?php rti_page_header('Data', 'Entries', count($wp_query->posts) . ' entries. Three questions each. <em>Examine in any order. The record is interconnected.</em>'); ?>
   <nav class="theme-filter" aria-label="Themes">
     <p class="tiny">Browse by theme</p>
     <ul class="chips">

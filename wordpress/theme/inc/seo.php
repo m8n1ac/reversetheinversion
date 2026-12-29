@@ -6,7 +6,7 @@ add_filter('document_title_separator', fn() => '—');
 add_filter('document_title_parts', function (array $parts): array {
     $title = match (true) {
         is_front_page() => 'Home',
-        is_post_type_archive('entry') => 'Archive',
+        is_post_type_archive('entry') => 'Data',
         is_post_type_archive('video') => 'Media',
         default => $parts['title'],
     };
@@ -91,7 +91,7 @@ function rti_json_ld(string $url, string $img): array {
         $article['datePublished'] = get_the_date('c', $post);
         $article['dateModified'] = get_the_modified_date('c', $post);
     }
-    $crumbs = [['Home', home_url('/')], $is_entry ? ['Archive', home_url('/episodes/')] : ['Blog', home_url('/blog/')], [$title, $url]];
+    $crumbs = [['Home', home_url('/')], $is_entry ? ['Data', home_url('/episodes/')] : ['Blog', home_url('/blog/')], [$title, $url]];
     return [$article, ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => array_map(
         fn($c, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $c[0], 'item' => $c[1]], $crumbs, array_keys($crumbs)
     )]];
