@@ -284,7 +284,8 @@
    "embed_url": "",
    "delivery": "host",
    "credit_line": "The Chinon parchment, August 1308. Vatican Archives, via Wikimedia Commons. Public domain.",
-   "alt": "Large brown parchment filled with dense medieval handwriting, with decorated notary signs near the bottom"
+   "alt": "Large brown parchment filled with dense medieval handwriting, with decorated notary signs near the bottom",
+   "preview": "whole"
   },
   {
    "id": "38-12",
@@ -572,7 +573,8 @@
    "embed_url": "",
    "delivery": "host",
    "credit_line": "Adam Weishaupt, Das verbesserte System der Illuminaten, Frankfurt and Leipzig, 1788, title page. Via Wikimedia Commons. Public domain.",
-   "alt": "German title page in old type with a round emblem of an owl perched on an open book"
+   "alt": "German title page in old type with a round emblem of an owl perched on an open book",
+   "preview": "whole"
   }
  ]
 }
