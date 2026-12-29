@@ -9,6 +9,12 @@ $all = rti_entries();
 $i = array_search($entry->ID, array_column($all, 'ID'), true);
 $prev = $i ? $all[$i - 1] : null;
 $next = $i !== false ? ($all[$i + 1] ?? null) : null;
+$short = post_password_required() ? '' : rti_standard_html($entry);
+$full = apply_filters('the_content', get_the_content());
+if ($short) {
+    $full = rti_part_ids($full);
+    rti_view_bar(rti_minutes($short), rti_minutes($full));
+}
 ?>
 <article class="sheet read<?php if (rti_has_media()) echo ' has-media'; ?>">
   <header class="entry-head">
@@ -23,7 +29,16 @@ $next = $i !== false ? ($all[$i + 1] ?? null) : null;
     </div>
   </header>
 
-  <div class="content"><?php the_content(); ?></div>
+  <?php if ($short) : ?>
+    <div class="content view-standard">
+      <?php echo $short; ?>
+      <div class="view-end">
+        <p>That's the short version. The full text has every detail.</p>
+        <button type="button" data-view-set="extended">Switch to Extended <small><?php echo rti_minutes($full); ?> min read</small></button>
+      </div>
+    </div>
+  <?php endif; ?>
+  <div class="content<?php if ($short) echo ' view-extended'; ?>"><?php echo $full; ?></div>
 
   <?php if ($sources) : ?>
     <section id="sources" class="end-section" aria-labelledby="sources-heading">

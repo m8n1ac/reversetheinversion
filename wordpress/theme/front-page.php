@@ -14,7 +14,7 @@ get_header(); the_post(); ?>
       <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
     </h1>
     <a class="map-box" href="https://firmament.reversetheinversion.com/map/">
-      <img src="<?php echo esc_url(get_theme_file_uri('assets/firmament-map.webp')); ?>" width="820" height="547" alt="The flat world map ringed by ice, under the dome of the firmament">
+      <img src="<?php echo esc_url(get_theme_file_uri('assets/firmament-map.webp')); ?>" width="820" height="547" alt="A hammered golden firmament holds back the waters above, with sun, moon and stars over a flat earth set on pillars in the great deep">
       <span class="map-words">
         <strong>The single largest inversion of all time</strong>
         <span class="map-go">The Firmament map<span aria-hidden="true">&nbsp;&rarr;</span></span>

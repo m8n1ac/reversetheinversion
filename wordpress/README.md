@@ -3,6 +3,7 @@
 - `theme/` the site's theme. No plugins are needed.
 - `content.json` the archive exported from the Astro site by `export-content.mjs`.
 - `import.php` loads `content.json` into a new WordPress, once. `add-entries.php` adds more entries from a file in the same format, and `lib-entry.php` is what both use. `set-groups.php` fills in the home page groups, and `set-home.php` sets the tagline, the home page picture and the site icon (`import.php` runs both).
+- `set-standard.php` loads the short "Standard" text of entries from a JSON file (its comment gives the format). An entry with one gets a Standard / Extended switch, Standard first; the entry's own text is the Extended view.
 - `set-files.php` renames "The Archive" to "The Files" in the text of the About page, once.
 - `set-quote.php` puts the Bukele quote on the home page and the picture of his post on the About page, once. After that both are edited in WordPress, under Pages.
 - `add-media.php` puts cited pictures, documents, films and posts beside the text of entries, from one JSON file per entry. Each becomes a "Cited media" block that can be edited in WordPress. Running it again for an entry replaces what it added there, with any edits made to those blocks.

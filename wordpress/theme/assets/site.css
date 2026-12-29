@@ -361,6 +361,27 @@ sup.cite { font-family: var(--mono); font-size: .68em; line-height: 0; margin-le
 .content .q-label { margin: 0 0 1rem; font-size: .8125rem; font-weight: 700; line-height: 1.6; text-transform: uppercase; letter-spacing: .2em; color: var(--accent); }
 @media (min-width: 640px) { .content .q { padding-left: 2rem; } }
 
+/* Standard and Extended: the short view and the full text, with the switch under the header.
+   Without scripts there is no data-view, so the full text shows and the switch doesn't. */
+html:not([data-view]) :is(.view-bar, .content.view-standard), [data-view='standard'] .content.view-extended, [data-view='extended'] .content.view-standard,
+[data-view='standard'] .note-extended, [data-view='extended'] .note-standard { display: none; }
+html:has(.view-bar) { scroll-padding-top: 9rem; }
+.view-bar { position: sticky; top: 4rem; z-index: 40; background: var(--surface); border-bottom: 1px solid var(--border); }
+.admin-bar .view-bar { top: calc(4rem + 32px); }
+.view-bar > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .5rem; }
+.view-note { font-size: .9375rem; font-style: italic; color: var(--muted); }
+.view-switch { display: flex; margin-left: auto; border: 1px solid var(--gold); }
+.view-switch button, .view-end button { min-height: 2.5rem; padding-inline: 1rem; font-family: var(--mono); font-size: .8125rem; text-transform: uppercase; letter-spacing: .08em; }
+.view-switch button[aria-pressed='true'] { background: var(--gold); color: var(--bg); }
+.view-switch small, .view-end small { margin-left: .375rem; font-size: .75rem; text-transform: none; letter-spacing: 0; }
+@media (max-width: 639.98px) { .view-note { display: none; } .view-switch { width: 100%; } .view-switch button { flex: 1; } }
+.content .full-detail a { display: inline-block; padding-block: .5rem; font-family: var(--mono); font-size: .8125rem; text-transform: uppercase; letter-spacing: .12em; text-decoration: none; }
+.content blockquote cite { display: block; margin-top: .75rem; font-family: var(--mono); font-size: .8125rem; font-style: normal; color: var(--muted); }
+.content .view-end { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+.view-end p { margin-bottom: 1.25rem; font-style: italic; color: var(--muted); }
+.view-end button { border: 1px solid var(--gold); color: var(--gold); padding-block: .5rem; }
+.view-end button:hover { background: var(--gold); color: var(--bg); }
+
 /* Document scans */
 .content .scan { border: 1px solid var(--border); background: var(--surface); padding: 1rem; }
 .content .scan > a { display: block; max-width: 28rem; margin-inline: auto; }

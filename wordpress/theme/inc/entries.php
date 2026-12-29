@@ -79,8 +79,8 @@ function rti_segment_template(): array {
     return ['core/group', ['tagName' => 'section', 'className' => 'segment'], $inner];
 }
 
-/** Block markup for one segment. $texts hold inline HTML. */
-function rti_segment_markup(?string $heading, string $conditioned, array $truth, string $why): string {
+/** Block markup for one segment. $texts hold inline HTML; $lead and $tail are blocks before and after the truth paragraphs, $foot ends the segment. */
+function rti_segment_markup(?string $heading, string $conditioned, array $truth, string $why, string $lead = '', string $tail = '', string $foot = ''): string {
     $paras = ['conditioned' => [$conditioned], 'truth' => $truth, 'why' => [$why]];
     $out = "<!-- wp:group {\"tagName\":\"section\",\"className\":\"segment\"} -->\n<section class=\"wp-block-group segment\">";
     if ($heading !== null) {
@@ -89,10 +89,12 @@ function rti_segment_markup(?string $heading, string $conditioned, array $truth,
     foreach (RTI_QUESTIONS as $key => $label) {
         $out .= "<!-- wp:group {\"className\":\"q q-$key\"} -->\n<div class=\"wp-block-group q q-$key\">"
             . "<!-- wp:heading {\"level\":3,\"className\":\"q-label\"} -->\n<h3 class=\"wp-block-heading q-label\">$label</h3>\n<!-- /wp:heading -->\n\n"
+            . ($key === 'truth' ? $lead : '')
             . implode("\n\n", array_map(fn($p) => "<!-- wp:paragraph -->\n<p>$p</p>\n<!-- /wp:paragraph -->", $paras[$key]))
+            . ($key === 'truth' ? $tail : '')
             . "</div>\n<!-- /wp:group -->\n\n";
     }
-    return rtrim($out) . "</section>\n<!-- /wp:group -->";
+    return rtrim($out) . "$foot</section>\n<!-- /wp:group -->";
 }
 
 /** All published entries in number order. */

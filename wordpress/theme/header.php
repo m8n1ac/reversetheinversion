@@ -2,7 +2,8 @@
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
-<script>if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';</script>
+<script>if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+document.documentElement.dataset.view = location.hash.startsWith('#part-') || localStorage.getItem('view') === 'extended' ? 'extended' : 'standard';</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0a">
 <?php wp_head(); ?>
