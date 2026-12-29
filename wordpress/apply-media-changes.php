@@ -2,11 +2,13 @@
 /**
  * Takes out or recaptions cited media in entries, found by item id, without moving anything or touching the text:
  *   wp eval-file wordpress/apply-media-changes.php /path/to/changes.json [apply]
- * The file is {slug: {id: {"source": url, "set": null to remove, or {attribute: [old, new]}}}}.
+ * The file is {slug: {id: {"source": url, "set": null to remove, or {attribute: [old, new]}, "picture"?: item}}}.
+ * An item under "picture" (as in the chapter media files) has its picture downloaded and put on the block.
  * Without "apply" it only reports. A block with another source, or an attribute that is neither old nor new,
  * was edited since the change was written: it is left alone and listed as SKIPPED.
  */
 if (!defined('WP_CLI') || !WP_CLI) exit;
+require __DIR__ . '/lib-entry.php';
 
 /** The blocks with the changes made. $seen collects the ids found. */
 function rti_change_media(array $blocks, array $changes, string $slug, array &$seen): array {
@@ -68,6 +70,11 @@ $apply = ($args[1] ?? '') === 'apply';
 foreach (json_decode(file_get_contents($file), true, 512, JSON_THROW_ON_ERROR) as $slug => $changes) {
     $entry = get_page_by_path($slug, OBJECT, 'entry') ?? WP_CLI::error("No entry at /episode/$slug/.");
     $before = parse_blocks($entry->post_content);
+    foreach ($changes as $ref => $change) {
+        if (!isset($change['picture'])) continue;
+        if ($apply) $changes[$ref]['set']['picture'] = ['', rti_media_file($change['picture'], $entry->ID)];
+        else WP_CLI::log("to download $slug $ref: {$change['picture']['file_url']}");
+    }
     $seen = [];
     $after = rti_change_media($before, $changes, $slug, $seen);
     if ($gone = array_diff(array_keys($changes), array_keys($seen))) WP_CLI::log("not on the page $slug: " . implode(' ', $gone));
