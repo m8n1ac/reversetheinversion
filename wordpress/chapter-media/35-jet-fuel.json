@@ -1,0 +1,526 @@
+{
+ "claims": [
+  {
+   "id": "c1",
+   "text": "the government projects that flew or ran engines without jet fuel"
+  },
+  {
+   "id": "c2",
+   "text": "A 747-400ER can carry 423,708 pounds of fuel, and the empty airplane weighs 406,900"
+  },
+  {
+   "id": "c3",
+   "text": "It weighs about 394,088 pounds empty, and with its optional tail tank it holds 57,065 US gallons, or 382,335 pounds"
+  },
+  {
+   "id": "c5",
+   "text": "More than a third of a 747's fuel is somewhere else, in a tank inside the body between the wings and in another in the tail"
+  },
+  {
+   "id": "c6",
+   "text": "A large refueling truck carries 10,000 gallons and is rated at 800 to 1,000 gallons a minute"
+  },
+  {
+   "id": "c7",
+   "text": "At large airports it runs through pipes buried under the taxiways to a hatch in the ground at the gate, and the vehicle beside the wing often carries little or no fuel of its own"
+  },
+  {
+   "id": "c10",
+   "text": "On the A380 the ten wing tanks hold 299,848 liters, or 92 percent, and the tail holds most of the rest"
+  },
+  {
+   "id": "c12",
+   "text": "On December 13, 1879, the city of Nantes in France opened a tramway that ran on compressed air, and the last of its air trams ran in 1917"
+  },
+  {
+   "id": "c13",
+   "text": "In the same year, 1879, the French engineer Victor Tatin flew a model airplane driven by compressed air"
+  },
+  {
+   "id": "c17",
+   "text": "The Chennakeshava temple at Belur, in Karnataka, was consecrated in 1117 under the Hoysala kings"
+  },
+  {
+   "id": "c18",
+   "text": "The temples have pillars that were turned on a lathe, and UNESCO's file credits their detailed carving to \"fully exploring and exploiting the qualities of schist,\" a soft stone"
+  },
+  {
+   "id": "c22",
+   "text": "describes two wooden flying craft, a \"light\" one shaped like a huge bird and a \"heavy\" one shaped like a temple. Both have a fire chamber that heats a container of mercury, which makes the craft rise"
+  },
+  {
+   "id": "c24",
+   "text": "In Hero of Alexandria's Pneumatics a fire lit on an altar opens the doors of a temple by itself"
+  },
+  {
+   "id": "c27",
+   "text": "The Roman writer Aulus Gellius, in the second century AD, said that it flew, \"moved by a current of air enclosed and hidden within it.\" Four researchers who studied the passage in 2025 concluded that it was driven by compressed air"
+  },
+  {
+   "id": "c29",
+   "text": "Its Rukma Vimana is a cylinder topped by a cone, with vertical ducts and fans"
+  },
+  {
+   "id": "c32",
+   "text": "NASA's SERT II spacecraft, launched on February 3, 1970, carried two engines that ran on liquid mercury"
+  },
+  {
+   "id": "c35",
+   "text": "\"For the first time in the world, the heat of fissioning uranium alone powered an airplane engine.\""
+  },
+  {
+   "id": "c36",
+   "text": "Government auditors put the cost at about $1,040 million over 15 years. The aim, in their words, was \"overcoming the range and endurance limitations of chemically powered aircraft\""
+  },
+  {
+   "id": "c37",
+   "text": "A converted bomber even carried a working reactor as cargo on 47 flights, to test how to shield a crew from it"
+  },
+  {
+   "id": "c38",
+   "text": "On February 13, 1957, over Lake Erie, two government pilots switched one engine of a B-57 bomber from jet fuel to liquid hydrogen"
+  },
+  {
+   "id": "c39",
+   "text": "The Tupolev Tu-155 first flew on April 15, 1988, with one of its three engines running on liquid hydrogen"
+  },
+  {
+   "id": "c41",
+   "text": "On September 17, 1987, a one-eighth-scale airplane, 4.5 meters across, flew in Canada for more than 20 minutes \"solely on microwave power,\" beamed up from the ground. On October 5 it flew for an hour"
+  },
+  {
+   "id": "c43",
+   "text": "In July 2016 the piloted Solar Impulse 2 finished a trip around the world, about 40,000 kilometers in 16 months with 16 stops, without using any fuel"
+  },
+  {
+   "id": "c44",
+   "text": "Under the Invention Secrecy Act of 1951 the government can order that a patent application not be published, if an agency believes that disclosing the invention would be \"detrimental to the national security\""
+  },
+  {
+   "id": "c45",
+   "text": "At the end of fiscal year 2026 there were 6,653 of these orders in effect, 123 of them new that year"
+  },
+  {
+   "id": "c46",
+   "text": "included solar cells that were more than 20 percent efficient. It also included energy conversion systems with efficiencies \"in excess of 70-80%\""
+  }
+ ],
+ "items": [
+  {
+   "id": "35-01",
+   "claim_id": "c1",
+   "place_after": "Stand at an airport window and the story looks too small",
+   "type": "video",
+   "title": "Film report on the atomic airplane",
+   "caption": "A once-secret film report on the US aircraft nuclear propulsion program, covering 1956 to 1958. The narrator describes a jet engine at the Idaho test station running entirely on reactor heat. The film is now declassified.",
+   "creator": "US aircraft nuclear propulsion program",
+   "date": "Covers 1956 to 1958",
+   "source_url": "https://www.youtube.com/watch?v=V-8q8INxQEY",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/V-8q8INxQEY",
+   "delivery": "embed",
+   "credit_line": "US aircraft nuclear propulsion program film, 1956 to 1958. Digitized by What is Nuclear?",
+   "alt": "Color film about jet engines run on the heat of a nuclear reactor"
+  },
+  {
+   "id": "35-02",
+   "claim_id": "c2",
+   "place_after": "Start with the weight.",
+   "type": "image",
+   "title": "The 747-400ER",
+   "caption": "A Qantas 747-400ER, the long-range model, at Los Angeles in 2013. Boeing's manual gives this model up to 423,708 pounds of usable fuel and an empty operating weight of 406,900 pounds.",
+   "creator": "JBabinski380",
+   "date": "September 2, 2013",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Qantas_747-400ER_at_LAX._(12608653085)_(2).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Qantas_747-400ER_at_LAX._%2812608653085%29_%282%29.jpg/1920px-Qantas_747-400ER_at_LAX._%2812608653085%29_%282%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "JBabinski380, 2013. CC BY 2.0, via Wikimedia Commons.",
+   "alt": "A white and red Qantas jumbo jet being towed at Los Angeles airport at night"
+  },
+  {
+   "id": "35-03",
+   "claim_id": "c3",
+   "place_after": "The standard 747-400 comes within 3 percent of the same line.",
+   "type": "document",
+   "title": "Boeing's own weight and fuel tables",
+   "caption": "Boeing's planning manual for the 747-400. Page 2-3 lists an empty weight of 394,088 pounds and 57,065 gallons of usable fuel with the tail tank. Page 2-12 lists the 747-400ER.",
+   "creator": "Boeing",
+   "date": "Revision F, December 2024",
+   "source_url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Boeing, 747-400 Airplane Characteristics for Airport Planning, Rev F.",
+   "alt": "Boeing manual with 747-400 weight and fuel tables"
+  },
+  {
+   "id": "35-04",
+   "claim_id": "c5",
+   "place_after": "\"In the wings\" is not the whole answer either.",
+   "type": "image",
+   "title": "The tank inside the body",
+   "caption": "A drawing from a US National Transportation Safety Board report. It marks the 747's center wing fuel tank, a box inside the body of the airplane between the two wings, and shows its beams and spars.",
+   "creator": "National Transportation Safety Board",
+   "date": "Report AAR-00/03, 2000",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Center_Wing_Fuel_Tank.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Center_Wing_Fuel_Tank.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "National Transportation Safety Board, report AAR-00/03. Public domain.",
+   "alt": "Line drawing of a jumbo jet with the center fuel tank marked between the wings"
+  },
+  {
+   "id": "35-05",
+   "claim_id": "c6",
+   "place_after": "Not a jet this size, and not in one trip.",
+   "type": "document",
+   "title": "A 10,000-gallon refueling truck",
+   "caption": "The maker's specification for a large airport refueling truck. It lists a capacity of 10,000 US gallons and a flow rate of 800 to 1,000 gallons a minute.",
+   "creator": "Garsite",
+   "date": "Undated",
+   "source_url": "https://pdf.aeroexpo.online/pdf/garsite/10-000-gallon-jet-refueler/168696-11795.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Garsite, 10,000 Gallon Jet Refueler specification, via AeroExpo.",
+   "alt": "Product sheet for a large jet refueling truck"
+  },
+  {
+   "id": "35-06",
+   "claim_id": "c7",
+   "place_after": "The real supply is out of sight.",
+   "type": "document",
+   "title": "Fuel from under the pavement",
+   "caption": "An aviation writer explains how it works at large airports. Fuel is piped under the taxiways to a hydrant beneath a hatch at the gate, and the vehicle beside the wing connects the hydrant to the airplane.",
+   "creator": "Mike Arnot, The Points Guy",
+   "date": "December 25, 2019",
+   "source_url": "https://thepointsguy.com/news/how-aircraft-get-refueled",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Mike Arnot, The Points Guy, December 25, 2019.",
+   "alt": "Article about how airliners are fueled from underground pipes"
+  },
+  {
+   "id": "35-07",
+   "claim_id": "c10",
+   "place_after": "The tanks. For the 747-400 with General Electric engines",
+   "type": "document",
+   "title": "The A380's certified fuel tanks",
+   "caption": "Europe's aviation regulator lists the A380's tanks one by one. The ten wing tanks add up to 299,848 liters, the tail tank holds 23,698, and the total usable fuel is 324,339 liters.",
+   "creator": "European Union Aviation Safety Agency",
+   "date": "Issue 17, August 5, 2026",
+   "source_url": "https://www.easa.europa.eu/en/downloads/7309/en",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "EASA, A380 type certificate data sheet.",
+   "alt": "Regulator's data sheet listing the A380 fuel tanks"
+  },
+  {
+   "id": "35-08",
+   "claim_id": "c12",
+   "place_after": "Air has moved machines before.",
+   "type": "image",
+   "title": "An air tram in Nantes, 1907",
+   "caption": "A postcard of the Place du Commerce in Nantes. Wikimedia Commons describes it as showing one of the city's Mékarski compressed-air trams and dates it to 1907.",
+   "creator": "Artaud-Nozais, Nantes (publisher)",
+   "date": "1907",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nantes_Tramway_Place-du_Commerce_1907.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nantes_Tramway_Place-du_Commerce_1907.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Postcard, Artaud-Nozais, Nantes, 1907. Public domain, via Wikimedia Commons.",
+   "alt": "Old postcard of a city square with a tram, people in long coats, a horse cart and a steam locomotive"
+  },
+  {
+   "id": "35-09",
+   "claim_id": "c13",
+   "place_after": "It has flown, too. In the same year, 1879,",
+   "type": "image",
+   "title": "Tatin's compressed-air airplane",
+   "caption": "Victor Tatin's 1879 model airplane at the Musée de l'Air et de l'Espace near Paris. The metal tube that forms its body is the tank that held the compressed air for its two propellers.",
+   "creator": "Uploadalt",
+   "date": "Airplane dated 1879",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Tatin_aeroplane_1879.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Victor_Tatin_aeroplane_1879.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Uploadalt, photographed at the Musée de l'Air et de l'Espace. CC BY-SA 3.0, via Wikimedia Commons.",
+   "alt": "Model airplane with cloth wings, two propellers and a silver tube for a body"
+  },
+  {
+   "id": "35-10",
+   "claim_id": "c17",
+   "place_after": "This is the design at the heart of the claim.",
+   "type": "document",
+   "title": "India's file on the temple",
+   "caption": "India's nomination file to UNESCO for the Hoysala temples. It says the Belur temple was consecrated in 1117, describes lathe-turned pillars in its hall, and counts hundreds of artists' signatures across the Hoysala temples.",
+   "creator": "Government of India",
+   "date": "Nomination file",
+   "source_url": "https://whc.unesco.org/document/192643",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Sacred Ensembles of the Hoysalas, nomination file, UNESCO World Heritage Centre.",
+   "alt": "Nomination file for the Hoysala temples of India"
+  },
+  {
+   "id": "35-11",
+   "claim_id": "c18",
+   "place_after": "The people who made it had machines.",
+   "type": "image",
+   "title": "The pillars at Belur",
+   "caption": "Stone pillars inside the Chennakeshava temple at Belur, photographed in 2006. The photographer's title calls them lathe-turned, and India's file to UNESCO uses the same term for pillars in this hall.",
+   "creator": "Dineshkannambadi",
+   "date": "June 23, 2006",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lathe_turned_pillars_at_Chennakeshava_temple_in_Belur.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lathe_turned_pillars_at_Chennakeshava_temple_in_Belur.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Dineshkannambadi, 2006. CC BY-SA 3.0, via Wikimedia Commons.",
+   "alt": "Dark stone pillars with polished rings inside a temple hall"
+  },
+  {
+   "id": "35-12",
+   "claim_id": "c22",
+   "place_after": "In Sanskrit one word, vimana, names both a flying palace",
+   "type": "document",
+   "title": "The Samarangana Sutradhara itself",
+   "caption": "The Sanskrit text in its 1924 printed edition, volume 1. Chapter 31 is the chapter on machines. Its contents list includes the making of a vimana that moves through the sky.",
+   "creator": "King Bhojadeva (attributed); T. Ganapati Sastri, editor",
+   "date": "1924",
+   "source_url": "https://archive.org/details/in.ernet.dli.2015.345259",
+   "file_url": "",
+   "embed_url": "https://archive.org/embed/in.ernet.dli.2015.345259",
+   "delivery": "embed",
+   "credit_line": "Samarangana Sutradhara, vol. 1, ed. T. Ganapati Sastri, 1924. Internet Archive.",
+   "alt": "Scanned pages of a printed Sanskrit book"
+  },
+  {
+   "id": "35-13",
+   "claim_id": "c24",
+   "place_after": "The Greeks had the same parts.",
+   "type": "image",
+   "title": "Temple doors opened by fire",
+   "caption": "The drawing for Hero of Alexandria's temple doors opened by a fire on an altar, from the 1851 English edition of the Pneumatics. The text beside it ends by saying that some use quicksilver in place of water.",
+   "creator": "Bennet Woodcroft edition, translated by Joseph George Greenwood",
+   "date": "1851",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Heron_-_automatische_Tempelt%C3%BCr.png",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Heron_-_automatische_Tempelt%C3%BCr.png",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "The Pneumatics of Hero of Alexandria, London, 1851. Public domain, via Wikimedia Commons.",
+   "alt": "Engraving of an altar, a globe, a hanging bucket and ropes that turn two temple doors"
+  },
+  {
+   "id": "35-14",
+   "claim_id": "c27",
+   "place_after": "In the same book, steam leaves a hollow ball",
+   "type": "document",
+   "title": "The 2025 study of the wooden dove",
+   "caption": "Four Western Sydney University researchers studied what Aulus Gellius wrote about the wooden dove. Their 2025 paper quotes the passage and concludes that the dove was driven by compressed air pumped into a hollow body.",
+   "creator": "Christopher Matthew, Miroslav Filipovic, Sasha Alexander and Gaetano Gargiulo",
+   "date": "March 28, 2025",
+   "source_url": "https://researchers-admin.westernsydney.edu.au/ws/portalfiles/portal/267665538/The_first_rocket_or_a_child_s_toy_Archytas_dove_-_an_issue_of_interpretation.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Matthew and others, International Journal for the History of Engineering & Technology, 2025.",
+   "alt": "Research paper on the flying wooden dove of Archytas"
+  },
+  {
+   "id": "35-15",
+   "claim_id": "c29",
+   "place_after": "The famous drawings came later.",
+   "type": "document",
+   "title": "The 1974 study of the Vaimanika Shastra",
+   "caption": "In this critical study, five Indian Institute of Science engineers examine the text's origin and the engineering of its craft. From the 20th-century drawing they give the Rukma as a cylinder and cone, 100 feet across at the base, the cone 80 feet high, with vertical ducts and fans.",
+   "creator": "H. S. Mukunda, S. M. Deshpande, H. R. Nagendra, A. Prabhu and S. P. Govindaraju",
+   "date": "1974",
+   "source_url": "https://cgpl.iisc.ac.in/oldwebcontent/site/Portals/0/Publications/ReferedJournal/ACriticalStudyOfTheWorkVaimanikaShastra.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Mukunda and others, A Critical Study of the Work \"Vymanika Shastra\", Indian Institute of Science, 1974.",
+   "alt": "Engineering paper that examines the Vaimanika Shastra and its craft"
+  },
+  {
+   "id": "35-16",
+   "claim_id": "c32",
+   "place_after": "Mercury did become an engine fuel in the end.",
+   "type": "image",
+   "title": "SERT II's thrusters under test",
+   "caption": "NASA's SERT II, with both of its thrusters, in Tank 5 at the Lewis Research Center in 1968. NASA traces the design to an ion engine that used liquid mercury. It was launched in 1970, and one thruster ran for 18,000 hours before its propellant ran out in 1981.",
+   "creator": "Paul Riedel, NASA",
+   "date": "August 29, 1968",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SPACE_ELECTRIC_ROCKET_TEST,_SERT_II_IN_TANK_5_(GRC-1968-C-03031).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/SPACE_ELECTRIC_ROCKET_TEST%2C_SERT_II_IN_TANK_5_%28GRC-1968-C-03031%29.jpg/1920px-SPACE_ELECTRIC_ROCKET_TEST%2C_SERT_II_IN_TANK_5_%28GRC-1968-C-03031%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NASA/Paul Riedel, 1968. GRC-1968-C-03031. Public domain.",
+   "alt": "Two workers in white coats beside spacecraft hardware with two round thrusters in a large metal test chamber"
+  },
+  {
+   "id": "35-17",
+   "claim_id": "c35",
+   "place_after": "Governments did it, and wrote it down.",
+   "type": "image",
+   "title": "The crew and the reactor engine",
+   "caption": "Workers with the Heat Transfer Reactor Experiment in Idaho. Idaho National Laboratory says the experiment showed in 1955 that the heat of fissioning uranium alone could power an airplane engine.",
+   "creator": "Idaho National Laboratory",
+   "date": "Undated",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Heat_Transfer_Reactor_Experiment_3.jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Heat_Transfer_Reactor_Experiment_3.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Idaho National Laboratory. CC BY 2.0, via Wikimedia Commons.",
+   "alt": "Dozens of men, many in hard hats, in front of a tall machine of pipes and ducts"
+  },
+  {
+   "id": "35-18",
+   "claim_id": "c36",
+   "place_after": "That was no hobby project.",
+   "type": "document",
+   "title": "The auditors' report",
+   "caption": "The government's own auditors on the atomic airplane. They put the total cost at about $1,040 million as of June 30, 1961, after 15 years, and describe the aim as getting past the range limits of chemically powered aircraft.",
+   "creator": "US General Accounting Office",
+   "date": "February 28, 1963",
+   "source_url": "https://www.gao.gov/assets/b-146759.pdf",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "US General Accounting Office, B-146759, February 28, 1963. Public domain.",
+   "alt": "Government audit report on the nuclear airplane program"
+  },
+  {
+   "id": "35-19",
+   "claim_id": "c37",
+   "place_after": "That was no hobby project.",
+   "type": "image",
+   "title": "The bomber that carried a reactor",
+   "caption": "The Convair NB-36H, with a B-50 flying beside it, in 1955. This bomber was refitted to carry a working nuclear reactor as cargo in its bomb bay, and made 47 test flights.",
+   "creator": "US Air Force",
+   "date": "1955",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NB-36H_with_B-50,_1955_-_DF-SC-83-09332.jpeg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/NB-36H_with_B-50%2C_1955_-_DF-SC-83-09332.jpeg/1920px-NB-36H_with_B-50%2C_1955_-_DF-SC-83-09332.jpeg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "US Air Force, 1955. DF-SC-83-09332. Public domain.",
+   "alt": "A very large bomber in flight with a smaller bomber beside it"
+  },
+  {
+   "id": "35-20",
+   "claim_id": "c38",
+   "place_after": "On February 13, 1957, over Lake Erie,",
+   "type": "image",
+   "title": "The bomber that burned hydrogen",
+   "caption": "The hydrogen fuel system that government researchers fitted to a Martin B-57B, in a diagram dated February 21, 1957. NASA's record says the plane took off on jet fuel and switched to liquid hydrogen over Lake Erie that month.",
+   "creator": "NACA Lewis Flight Propulsion Laboratory",
+   "date": "February 21, 1957",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Diagram_of_a_Hydrogen_Fuel_System_on_NACA%E2%80%99s_Martin_B-57B_Canberra_(GRC-1957-C-44419).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Diagram_of_a_Hydrogen_Fuel_System_on_NACA%E2%80%99s_Martin_B-57B_Canberra_%28GRC-1957-C-44419%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "NACA/NASA Glenn Research Center, 1957. GRC-1957-C-44419. Public domain.",
+   "alt": "Drawing of a jet bomber with its wingtip tanks, fuel pipes and one engine shown in cutaway"
+  },
+  {
+   "id": "35-21",
+   "claim_id": "c39",
+   "place_after": "On February 13, 1957, over Lake Erie,",
+   "type": "image",
+   "title": "The Tu-155 in storage",
+   "caption": "The Tupolev Tu-155 at Zhukovsky, near Moscow, in August 2012. The photographer notes that it was built as a Tu-154, tested first on hydrogen and later on natural gas, and made at least 100 test flights.",
+   "creator": "Alan Wilson",
+   "date": "August 12, 2012",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-155_(Tu-154)_CCCP-85035_(8603001268).jpg",
+   "file_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Tupolev_Tu-155_%28Tu-154%29_CCCP-85035_%288603001268%29.jpg/1920px-Tupolev_Tu-155_%28Tu-154%29_CCCP-85035_%288603001268%29.jpg",
+   "embed_url": "",
+   "delivery": "host",
+   "credit_line": "Alan Wilson, 2012. CC BY-SA 2.0, via Wikimedia Commons.",
+   "alt": "A white and blue three-engine Soviet jet airliner parked on grass"
+  },
+  {
+   "id": "35-22",
+   "claim_id": "c41",
+   "place_after": "The power has even left the airplane altogether.",
+   "type": "document",
+   "title": "The airplane that flew on microwaves",
+   "caption": "The Friends of CRC, named for Canada's Communications Research Centre, tell the story of SHARP. The airplane flew for over 20 minutes solely on microwave power, then for an hour on October 5, 1987. The page has a photograph of it in flight.",
+   "creator": "George Jull, Friends of CRC",
+   "date": "1997",
+   "source_url": "https://friendsofcrc.ca/Projects/SHARP/sharp.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Friends of CRC, SHARP project page.",
+   "alt": "Web page about a model airplane powered by a microwave beam"
+  },
+  {
+   "id": "35-23",
+   "claim_id": "c43",
+   "place_after": "In July 2016 the piloted Solar Impulse 2",
+   "type": "video",
+   "title": "Solar Impulse 2 comes home",
+   "caption": "Euronews reports the landing of Solar Impulse 2 at the end of its fuel-free trip around the world. The journey began and ended in Abu Dhabi and finished on July 26, 2016.",
+   "creator": "Euronews",
+   "date": "July 26, 2016",
+   "source_url": "https://www.youtube.com/watch?v=llZ5GTxPnhY",
+   "file_url": "",
+   "embed_url": "https://www.youtube-nocookie.com/embed/llZ5GTxPnhY",
+   "delivery": "embed",
+   "credit_line": "Euronews, via YouTube.",
+   "alt": "News video of the solar airplane Solar Impulse 2 arriving home"
+  },
+  {
+   "id": "35-24",
+   "claim_id": "c44",
+   "place_after": "There is a law for keeping inventions quiet.",
+   "type": "document",
+   "title": "The law on secret inventions",
+   "caption": "The statute itself, Title 35, section 181 of the United States Code. It provides for an invention to be kept secret and the patent withheld when publication might be detrimental to the national security.",
+   "creator": "US Congress",
+   "date": "Current code",
+   "source_url": "https://www.law.cornell.edu/uscode/text/35/181",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "35 U.S.C. 181, via the Legal Information Institute, Cornell.",
+   "alt": "Text of the United States law on secrecy of inventions"
+  },
+  {
+   "id": "35-25",
+   "claim_id": "c45",
+   "place_after": "There is a law for keeping inventions quiet.",
+   "type": "document",
+   "title": "The count of secrecy orders",
+   "caption": "The yearly count of invention secrecy orders, collected by the Federation of American Scientists. For fiscal year 2026 it lists 6,653 orders in effect and 123 new ones.",
+   "creator": "Federation of American Scientists",
+   "date": "Fiscal year 2026",
+   "source_url": "https://sgp.fas.org/othergov/invention/stats.html",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Federation of American Scientists, Invention Secrecy Activity.",
+   "alt": "Table of invention secrecy orders by year"
+  },
+  {
+   "id": "35-26",
+   "claim_id": "c46",
+   "place_after": "Energy has been on the list.",
+   "type": "document",
+   "title": "The 1971 screening list",
+   "caption": "The list used to pick inventions for a secrecy review, first issued in January 1971 and now declassified. Page 14 names solar generators over 20 percent efficient and energy conversion in excess of 70 to 80 percent.",
+   "creator": "Armed Services Patent Advisory Board",
+   "date": "January 1971, with later amendments",
+   "source_url": "https://sgp.fas.org/othergov/invention/pscrl.pdf#page=14",
+   "file_url": "",
+   "embed_url": "",
+   "delivery": "link",
+   "credit_line": "Armed Services Patent Advisory Board, January 1971. Federation of American Scientists.",
+   "alt": "Typed government list of invention categories"
+  }
+ ]
+}
