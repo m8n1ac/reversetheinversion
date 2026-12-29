@@ -4,7 +4,7 @@ usort($dated, fn($a, $b) => (int) rti_meta($a->ID, 'year_start') <=> (int) rti_m
 $century = null;
 get_header(); ?>
 <div class="sheet wide">
-  <?php rti_page_header('The Archive', get_the_title(), 'Each entry placed by the years of the events it documents.'); ?>
+  <?php rti_page_header('The Files', get_the_title(), 'Each entry placed by the years of the events it documents.'); ?>
   <ol class="timeline">
     <?php foreach ($dated as $e) :
         $from = (int) rti_meta($e->ID, 'year_start');

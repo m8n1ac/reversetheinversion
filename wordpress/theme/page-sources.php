@@ -5,7 +5,7 @@ $kinds = array_count_values(array_column(array_merge(...array_column($groups, 1)
 $total = array_sum($kinds);
 get_header(); ?>
 <div class="sheet wide">
-  <?php rti_page_header('The Archive', get_the_title(), "$total documents cited across " . rti_plural(count($groups), 'entry', 'entries') . '.'); ?>
+  <?php rti_page_header('The Files', get_the_title(), "$total documents cited across " . rti_plural(count($groups), 'entry', 'entries') . '.'); ?>
   <div class="theme-filter" role="group" aria-label="Filter by type">
     <p class="tiny">Show</p>
     <ul class="chips">

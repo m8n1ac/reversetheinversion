@@ -29,14 +29,14 @@ require __DIR__ . '/set-groups.php';
 // ── Pages ──
 $q = fn(string $key, string $label, string $text) => "<!-- wp:group {\"className\":\"q q-$key\"} -->\n<div class=\"wp-block-group q q-$key\"><!-- wp:heading {\"level\":3,\"className\":\"q-label\"} -->\n<h3 class=\"wp-block-heading q-label\">$label</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>$text</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->";
 $about = implode("\n\n", [
-    "<!-- wp:paragraph {\"className\":\"kicker\"} -->\n<p class=\"kicker\">The Archive</p>\n<!-- /wp:paragraph -->",
+    "<!-- wp:paragraph {\"className\":\"kicker\"} -->\n<p class=\"kicker\">The Files</p>\n<!-- /wp:paragraph -->",
     "<!-- wp:heading {\"level\":1,\"className\":\"statement\"} -->\n<h1 class=\"wp-block-heading statement\">Everything you were taught.<br><em>The record, reconsidered.</em></h1>\n<!-- /wp:heading -->",
     "<!-- wp:paragraph -->\n<p><strong>REVERSE THE INVERSION</strong> is a structured archive of alternative historical accounts. Each entry isolates a major institutional or scientific narrative and reconstructs the case against the received version using the same three-question structure.</p>\n<!-- /wp:paragraph -->",
     "<!-- wp:heading {\"className\":\"section-label\"} -->\n<h2 class=\"wp-block-heading section-label\">The Method / three questions, fixed order</h2>\n<!-- /wp:heading -->",
     $q('conditioned', 'I. What were we conditioned to believe?', 'The official or mainstream account as transmitted through education, media, and institutional channels. This section states the narrative that the majority of the population accepts as settled.'),
     $q('truth', 'II. What is the actual truth?', 'The counter-record: documents, physical observations, timelines, and institutional actions that contradict or undermine the conditioned account. Presented as the operative reality.'),
     $q('why', 'III. Why?', 'The structural incentives, mechanisms of suppression, and beneficiaries that explain why the conditioned account persists and why the counter-record is excluded from official channels.'),
-    "<!-- wp:paragraph -->\n<p><a href=\"/episodes/\">Enter the Archive →</a></p>\n<!-- /wp:paragraph -->",
+    "<!-- wp:paragraph -->\n<p><a href=\"/episodes/\">Enter the Files →</a></p>\n<!-- /wp:paragraph -->",
 ]);
 $pages = [];
 foreach ([

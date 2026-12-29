@@ -3,7 +3,7 @@ $q = is_string($_GET['q'] ?? null) ? mb_substr(trim(wp_check_invalid_utf8(wp_uns
 $results = $q === '' ? [] : rti_search($q);
 get_header(); ?>
 <div class="sheet wide">
-  <?php rti_page_header('The Archive', get_the_title()); ?>
+  <?php rti_page_header('The Files', get_the_title()); ?>
   <form class="search-form" role="search" action="/search/" method="get">
     <label class="sr-only" for="q">Search the archive</label>
     <input type="search" id="q" name="q" value="<?php echo esc_attr($q); ?>" placeholder="Search entries, sources, videos and blog posts"<?php if ($q === '') echo ' autofocus'; ?>>
