@@ -9,10 +9,6 @@
    "text": "whose processing steps are not fully disclosed"
   },
   {
-   "id": "c13",
-   "text": "As of 2026, more than five decades after the last Apollo landing, no human has returned to the lunar surface"
-  },
-  {
    "id": "c14",
    "text": "The Artemis program has experienced repeated schedule slips and cost overruns"
   },
@@ -115,22 +111,6 @@
    "alt": "NASA web page announcing the restored Apollo 11 moonwalk video"
   },
   {
-   "id": "09-06",
-   "claim_id": "c13",
-   "place_after": "As of 2026, more than five decades after the last Apollo landing",
-   "type": "image",
-   "title": "Apollo 17, the last landing",
-   "caption": "Commander Eugene Cernan salutes the flag during Apollo 17 in December 1972, NASA's final lunar landing mission. No one has walked on the Moon since.",
-   "creator": "NASA",
-   "date": "December 12, 1972",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Cernan_Jump_Salutes_Flag_(9460247018).jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cernan_Jump_Salutes_Flag_%289460247018%29.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "NASA, AS17-134-20380, 1972. Wikimedia Commons. Public domain.",
-   "alt": "Astronaut in a spacesuit salutes the American flag on the Moon"
-  },
-  {
    "id": "09-07",
    "claim_id": "c14",
    "place_after": "As of 2026, more than five decades after the last Apollo landing",
@@ -216,7 +196,7 @@
    "place_after": "The SLS rocket and Orion spacecraft carried four astronauts around the Moon",
    "type": "document",
    "title": "Inspector General on the lunar lander contracts, 2026",
-   "caption": "NASA's Inspector General reported on March 10, 2026 that problems developing the SpaceX and Blue Origin lunar landers will delay planned Artemis launch dates. It also found that NASA had controlled the contracts' costs.",
+   "caption": "NASA's Inspector General reported on March 10, 2026 that problems developing the SpaceX and Blue Origin lunar landers will delay planned Artemis launch dates.",
    "creator": "NASA Office of Inspector General",
    "date": "March 10, 2026",
    "source_url": "https://oig.nasa.gov/office-of-inspector-general-oig/audit-reports/nasas-management-of-the-human-landing-system-contracts",

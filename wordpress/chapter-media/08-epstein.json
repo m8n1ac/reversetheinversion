@@ -25,28 +25,12 @@
    "text": "Epstein had been removed from suicide watch days earlier despite a prior incident in the same facility"
   },
   {
-   "id": "c10",
-   "text": "No client of the trafficking operation has been charged with a federal sex-trafficking offense arising from the Epstein network"
-  },
-  {
    "id": "c11",
    "text": "Ghislaine Maxwell was convicted on related charges"
   },
   {
    "id": "c14",
-   "text": "was negotiated with the involvement of Alexander Acosta"
-  },
-  {
-   "id": "c15",
-   "text": "A 2019 report, citing a former official, said Acosta had been told Epstein “belonged to intelligence” and to “leave it alone”"
-  },
-  {
-   "id": "c16",
-   "text": "Acosta has since denied under questioning that he said it"
-  },
-  {
-   "id": "c17",
-   "text": "A federal judge later ruled that prosecutors broke the law by concealing the agreement from victims"
+   "text": "Epstein’s 2008 non-prosecution agreement in Florida"
   },
   {
    "id": "c18",
@@ -96,7 +80,7 @@
    "place_after": "According to the Justice Department Inspector General, nearly all of the cameras",
    "type": "document",
    "title": "Inspector General report: the camera failure",
-   "caption": "The Inspector General's 2023 report says the jail's video recorder failed on July 29, 2019, that only one camera recorded the unit, and that staff falsified records. It also gives the medical examiner's finding: suicide by hanging. Content warning: the page describes how he died.",
+   "caption": "The Inspector General's 2023 report says the jail's video recorder failed on July 29, 2019, that only one camera recorded the unit, and that staff falsified records. Content warning: the page describes how he died.",
    "creator": "US Department of Justice, Office of the Inspector General",
    "date": "June 27, 2023",
    "source_url": "https://commons.wikimedia.org/wiki/File:US_Department_of_Justice_Investigation_and_Review_of_the_Federal_Bureau_of_Prisons%E2%80%99_Custody,_Care,_and_Supervision_of_Jeffrey_Epstein_at_the_Metropolitan_Correctional_Center_in_New_York.pdf?page=4",
@@ -144,7 +128,7 @@
    "place_after": "According to the Justice Department Inspector General, nearly all of the cameras",
    "type": "document",
    "title": "The indictment's claim that the guards slept",
-   "caption": "A 2019 report on the officers' indictment, which alleged that for one two-hour period both \"appeared to have been asleep.\" This was an allegation, and the case ended without a trial.",
+   "caption": "A 2019 report on the officers' indictment, which alleged that for one two-hour period both \"appeared to have been asleep.\"",
    "creator": "PBS NewsHour",
    "date": "November 19, 2019",
    "source_url": "https://www.pbs.org/newshour/nation/epstein-jail-guards-charged-with-falsifying-records",
@@ -171,22 +155,6 @@
    "alt": "Report page noting earlier suicide watch and the report's conclusions"
   },
   {
-   "id": "08-09",
-   "claim_id": "c10",
-   "place_after": "No client of the trafficking operation has been charged with a federal",
-   "type": "document",
-   "title": "The July 2025 Justice Department and FBI memo",
-   "caption": "The July 2025 Justice Department and FBI memo. It says the review found no evidence that could open an investigation of uncharged third parties, no incriminating \"client list,\" and no credible evidence of blackmail.",
-   "creator": "US Department of Justice and FBI",
-   "date": "July 2025",
-   "source_url": "https://commons.wikimedia.org/wiki/File:First_page_of_the_memo_released_in_July_2025_by_the_FBI_about_the_final_investigation_findings_of_Jeffrey_Epstein_01.jpg",
-   "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/First_page_of_the_memo_released_in_July_2025_by_the_FBI_about_the_final_investigation_findings_of_Jeffrey_Epstein_01.jpg",
-   "embed_url": "",
-   "delivery": "host",
-   "credit_line": "US Department of Justice and FBI, July 2025. Public domain.",
-   "alt": "First page of a 2025 Justice Department and FBI memo on Epstein files"
-  },
-  {
    "id": "08-10",
    "claim_id": "c11",
    "place_after": "No client of the trafficking operation has been charged with a federal",
@@ -208,7 +176,7 @@
    "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
    "type": "document",
    "title": "Justice Department review of the agreement, executive summary",
-   "caption": "The Justice Department's 2020 review found Alexander Acosta \"responsible for the NPA,\" the non-prosecution agreement, and called his decision poor judgment. It found no professional misconduct and no evidence that improper factors influenced him.",
+   "caption": "The Justice Department's 2020 review found the US Attorney in South Florida at the time \"responsible for the NPA,\" the non-prosecution agreement, and called the decision poor judgment.",
    "creator": "US Department of Justice, Office of Professional Responsibility",
    "date": "November 2020",
    "source_url": "https://www.justice.gov/opr/page/file/1336471/dl",
@@ -217,70 +185,6 @@
    "delivery": "link",
    "credit_line": "DOJ Office of Professional Responsibility, November 2020.",
    "alt": "Justice Department review of the Epstein agreement"
-  },
-  {
-   "id": "08-13",
-   "claim_id": "c14",
-   "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
-   "type": "video",
-   "title": "Acosta answers questions about the deal",
-   "caption": "Alexander Acosta, then Labor Secretary, speaks to reporters about the Epstein plea deal on July 10, 2019. He was the US Attorney in South Florida when the agreement was made.",
-   "creator": "CNBC Television",
-   "date": "July 10, 2019",
-   "source_url": "https://www.youtube.com/watch?v=wx3bkpG3A1U",
-   "file_url": "",
-   "embed_url": "https://www.youtube-nocookie.com/embed/wx3bkpG3A1U",
-   "delivery": "embed",
-   "credit_line": "CNBC Television, July 10, 2019. YouTube.",
-   "alt": "Video of Alexander Acosta speaking to reporters"
-  },
-  {
-   "id": "08-14",
-   "claim_id": "c15",
-   "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
-   "type": "document",
-   "title": "Where the \"belonged to intelligence\" line came from",
-   "caption": "A July 10, 2019 article traces the line to a Daily Beast piece by Vicky Ward and questions how reliable it is. The source is unnamed and the account is secondhand. No official record confirms it.",
-   "creator": "Talking Points Memo",
-   "date": "July 10, 2019",
-   "source_url": "https://talkingpointsmemo.com/edblog/i-was-told-epstein-belonged-to-intelligence-and-to-leave-it-alone",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Talking Points Memo, July 10, 2019.",
-   "alt": "Article on the origin of the belonged to intelligence quotation"
-  },
-  {
-   "id": "08-15",
-   "claim_id": "c16",
-   "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
-   "type": "document",
-   "title": "Acosta's interview with the House committee",
-   "caption": "The House Oversight Committee's release of the transcript of Acosta's 2025 interview. According to a press account carried by AOL, when asked whether he had ever said Epstein belonged to intelligence, he answered, \"I have not.\"",
-   "creator": "House Committee on Oversight and Government Reform",
-   "date": "October 17, 2025",
-   "source_url": "https://oversight.house.gov/release/oversight-committee-releases-acosta-transcript",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "House Oversight Committee, October 17, 2025.",
-   "alt": "House committee page releasing the Acosta interview transcript"
-  },
-  {
-   "id": "08-16",
-   "claim_id": "c17",
-   "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
-   "type": "document",
-   "title": "The federal court order on victims' rights",
-   "caption": "In this September 2019 order, Judge Kenneth Marra restates his February ruling that the government violated the Crime Victims' Rights Act by not conferring with victims. An appeals court later held that the Act allowed no such lawsuit.",
-   "creator": "US District Court, Southern District of Florida",
-   "date": "September 16, 2019",
-   "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-flsd-9_08-cv-80736/pdf/USCOURTS-flsd-9_08-cv-80736-2.pdf",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Doe v. United States, No. 08-80736, S.D. Fla., September 16, 2019. GovInfo.",
-   "alt": "Federal court order in Doe v. United States"
   },
   {
    "id": "08-17",
@@ -379,22 +283,6 @@
    "alt": "Text post by the US Attorney SDNY announcing Ghislaine Maxwell's 20-year sentence."
   },
   {
-   "id": "08-x2",
-   "claim_id": "c17",
-   "place_after": "Epstein’s 2008 non-prosecution agreement in Florida was negotiated with the involvement",
-   "type": "x_post",
-   "title": "Herald reports the judge's ruling",
-   "caption": "The Miami Herald posted on February 21, 2019 that a judge ruled federal prosecutors, among them Alexander Acosta, broke federal law when they signed a plea agreement with Epstein.",
-   "creator": "@MiamiHerald",
-   "date": "February 21, 2019",
-   "source_url": "https://x.com/MiamiHerald/status/1098714332819611648",
-   "file_url": "",
-   "embed_url": "https://x.com/MiamiHerald/status/1098714332819611648",
-   "delivery": "embed",
-   "credit_line": "Miami Herald (@MiamiHerald) on X, February 21, 2019.",
-   "alt": "Text post by the Miami Herald reporting the February 2019 ruling."
-  },
-  {
    "id": "08-03",
    "claim_id": "c2",
    "place_after": "Jeffrey Epstein was arrested in July 2019 on federal sex-trafficking",
@@ -416,7 +304,7 @@
    "place_after": "Epstein's 2008 non-prosecution agreement in Florida was negotiated with the",
    "type": "document",
    "title": "The non-prosecution agreement, first page",
-   "caption": "The first page of Epstein's agreement with the US Attorney's Office in South Florida, then led by Alexander Acosta. It was signed on September 24, 2007. Epstein pleaded guilty in state court in June 2008.",
+   "caption": "The first page of Epstein's agreement with the US Attorney's Office in South Florida. It was signed on September 24, 2007. Epstein pleaded guilty in state court in June 2008.",
    "creator": "US Attorney's Office, Southern District of Florida",
    "date": "September 24, 2007",
    "source_url": "https://commons.wikimedia.org/wiki/File:Non-Prosecution_Agreement_of_Jeffrey_Epstein_by_Alexander_Acosta.pdf?page=1",

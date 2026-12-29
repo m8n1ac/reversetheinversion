@@ -21,20 +21,12 @@
    "text": "it could reach 440 that way but not 439, which is a prime number"
   },
   {
-   "id": "c15",
-   "text": "A list in the papers of the physicist Vern Knudsen does show three German delegates"
-  },
-  {
    "id": "c19",
    "text": "What did change them is equal temperament, the system that divides the octave into twelve identical steps so that one keyboard can play in every key"
   },
   {
    "id": "c21",
    "text": "Giuseppe Verdi is part of the story too"
-  },
-  {
-   "id": "c23",
-   "text": "In 1988 a petition asked the Italian government to lower the standard to 432"
   },
   {
    "id": "c25",
@@ -183,22 +175,6 @@
    "alt": "First page of a paper on the history of concert pitch"
   },
   {
-   "id": "36-06",
-   "claim_id": "c15",
-   "place_after": "Objections were real. In 1950 the French musician",
-   "type": "document",
-   "title": "The delegates at London, 1939",
-   "caption": "Lead Stories cites the Vern Knudsen papers at UCLA for who attended in 1939: five French, three Italian, one Dutch, nine British and three German delegates. The article also shows a table from Nature, May 27, 1939, on the national reports.",
-   "creator": "Lead Stories",
-   "date": "October 31, 2022",
-   "source_url": "https://leadstories.com/hoax-alert/2022/10/fact-check-tuning-standard-of-a-440-hz-was-not-driven-by-nazi-and-rockefeller-desire-for-discord.html",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Lead Stories, October 2022, citing the Vern Oliver Knudsen papers, UCLA, and Nature, May 27, 1939.",
-   "alt": "Article with a table of 1939 national reports on musical pitch"
-  },
-  {
    "id": "36-07",
    "claim_id": "c19",
    "place_after": "There is a stronger case that modern music is out of tune",
@@ -245,22 +221,6 @@
    "delivery": "host",
    "credit_line": "Jack de Nijs / Anefo, 1962. Nationaal Archief, 914-3532. CC0.",
    "alt": "Renata Tebaldi in a dark gown and long white gloves, singing beside a conductor and orchestra"
-  },
-  {
-   "id": "36-10",
-   "claim_id": "c23",
-   "place_after": "A century later the singers took it up again",
-   "type": "document",
-   "title": "Pitch Battles",
-   "caption": "Colin Dickey's essay in The Believer tells the story of the 1988 petition for 432, signed by Domingo, Pavarotti, Nilsson and other opera stars. It also quotes Robert Dussaut's 1950 complaint about the London conference.",
-   "creator": "Colin Dickey",
-   "date": "Not stated",
-   "source_url": "https://thebeliever.net/?p=40762",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Colin Dickey, \"Pitch Battles,\" The Believer.",
-   "alt": "Magazine essay titled Pitch Battles"
   },
   {
    "id": "36-11",
@@ -364,7 +324,7 @@
    "place_after": "In all these cases the stated reason was metal",
    "type": "video",
    "title": "A devout city becomes godless, 1929",
-   "caption": "A 1929 Soviet newsreel that shows the church bells of Vladimir being taken down and a crowd around a fallen bell. It presents the closing of the city's churches as something the workers had asked for.",
+   "caption": "A 1929 Soviet newsreel that shows the church bells of Vladimir being taken down and a crowd around a fallen bell.",
    "creator": "Sovkinozhurnal, no. 14",
    "date": "1929",
    "source_url": "https://soviethistory.msu.edu/1929/churches-closed/churches-closed-video/a-devout-city-becomes-godless-1929/",

@@ -37,10 +37,6 @@
    "text": "The transcript and evidence presented in a trial of more than three weeks and over seventy witnesses are public"
   },
   {
-   "id": "c16",
-   "text": "The Department of Justice review that followed identified serious procedural defects in the civil trial, including a defendant who did not contest the claims and the absence of adversarial testing of key evidence"
-  },
-  {
    "id": "c19",
    "text": "the Poor People’s Campaign, his opposition to the Vietnam War, and his increasing focus on economic rather than purely racial issues"
   },
@@ -56,7 +52,7 @@
    "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
    "type": "document",
    "title": "The Kerry Committee report",
-   "caption": "The Senate subcommittee report led by John Kerry. Page 2 finds \"substantial evidence of drug smuggling\" through the war zones by individual Contras, Contra suppliers and others. It did not find that Contra leaders were personally involved.",
+   "caption": "The Senate subcommittee report led by John Kerry. Page 2 finds \"substantial evidence of drug smuggling\" through the war zones by individual Contras, Contra suppliers and others.",
    "creator": "US Senate Subcommittee on Terrorism, Narcotics and International Operations",
    "date": "1988, 100th Congress, 2nd session",
    "source_url": "https://archive.org/details/KerryCommitteeReport",
@@ -72,7 +68,7 @@
    "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
    "type": "document",
    "title": "Oliver North's notebook, July 12, 1985",
-   "caption": "A page from Oliver North's notebook dated July 12, 1985. The National Security Archive reads it as Richard Secord telling North that money for arms in a Honduran warehouse \"came from drugs.\" It records what North was told, not proof that it was true.",
+   "caption": "A page from Oliver North's notebook dated July 12, 1985. The National Security Archive reads it as Richard Secord telling North that money for arms in a Honduran warehouse \"came from drugs.\"",
    "creator": "Oliver North",
    "date": "July 12, 1985",
    "source_url": "https://nsarchive2.gwu.edu//NSAEBB/NSAEBB2/docs/doc02.pdf",
@@ -88,7 +84,7 @@
    "place_after": "The 1989 Kerry Committee report and the 1998 CIA",
    "type": "document",
    "title": "CIA Inspector General's testimony, 1998",
-   "caption": "CIA Inspector General Frederick Hitz told Congress in March 1998 of instances where the CIA did not promptly cut off people \"alleged to have engaged in drug trafficking.\" He also said he found \"absolutely no evidence\" of a CIA conspiracy to bring drugs into the United States.",
+   "caption": "CIA Inspector General Frederick Hitz told Congress in March 1998 of instances where the CIA did not promptly cut off people \"alleged to have engaged in drug trafficking.\"",
    "creator": "Frederick P. Hitz",
    "date": "March 16, 1998",
    "source_url": "https://irp.fas.org/congress/1998_hr/980316-ps.htm",
@@ -195,22 +191,6 @@
    "alt": "Transcript of the King family press conference"
   },
   {
-   "id": "10-11",
-   "claim_id": "c16",
-   "place_after": "The Department of Justice review that followed identified serious",
-   "type": "document",
-   "title": "Justice Department review: the trial",
-   "caption": "The Justice Department's 2000 report says the jury \"adopted a verdict offered by the parties,\" who did not introduce Jowers' many inconsistent claims. It found the conspiracy allegations not credible and recommended no further federal investigation.",
-   "creator": "US Department of Justice, Civil Rights Division",
-   "date": "2000",
-   "source_url": "https://www.justice.gov/crt/about/crm/mlk/part6.php",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "US Department of Justice, Investigation of Recent Allegations Regarding the Assassination of Dr. Martin Luther King, Jr., 2000.",
-   "alt": "Justice Department web page reviewing the King v. Jowers trial"
-  },
-  {
    "id": "10-12",
    "claim_id": "c19",
    "place_after": "King’s activities in 1968 — the Poor People’s Campaign",
@@ -248,7 +228,7 @@
    "place_after": "King’s activities in 1968 — the Poor People’s Campaign",
    "type": "image",
    "title": "King and President Johnson, 1966",
-   "caption": "Dr. King with President Lyndon Johnson in the White House Cabinet Room on March 18, 1966. The photograph shows them meeting. It does not document their later conflict.",
+   "caption": "Dr. King with President Lyndon Johnson in the White House Cabinet Room on March 18, 1966.",
    "creator": "Yoichi Okamoto",
    "date": "March 18, 1966",
    "source_url": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_2.jpg",

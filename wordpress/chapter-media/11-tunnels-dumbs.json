@@ -21,20 +21,12 @@
    "text": "Denver International Airport was constructed with an unusually large and expensive underground baggage-handling system that was ultimately abandoned"
   },
   {
-   "id": "c12",
-   "text": "The public art program and the dedication stone have been interpreted by researchers as containing intentional symbolic messaging"
-  },
-  {
    "id": "c13",
    "text": "Older cities contain documented but little-known tunnel networks: Chicago’s freight tunnels"
   },
   {
    "id": "c14",
    "text": "the Atlantic Avenue tunnel in New York"
-  },
-  {
-   "id": "c15",
-   "text": "the Shanghai tunnels in Portland (whose history is disputed)"
   },
   {
    "id": "c17",
@@ -80,7 +72,7 @@
    "place_after": "The United States and other nuclear powers constructed hundreds of hardened",
    "type": "image",
    "title": "FEMA's administrator at Mount Weather, 2008",
-   "caption": "FEMA's own photograph of its administrator, David Paulison, taken during a visit to the Mount Weather Emergency Operations Center in Virginia on March 21, 2008. The agency names the site openly in its caption. The picture does not show the site itself.",
+   "caption": "FEMA's own photograph of its administrator, David Paulison, taken during a visit to the Mount Weather Emergency Operations Center in Virginia on March 21, 2008. The agency names the site openly in its caption.",
    "creator": "Karen Nutini, FEMA",
    "date": "March 21, 2008",
    "source_url": "https://commons.wikimedia.org/wiki/File:FEMA_-_34709_-_FEMA_Administrator_Paulison_in_Virginia.jpg",
@@ -203,22 +195,6 @@
    "alt": "News report on the failed Denver airport baggage system"
   },
   {
-   "id": "11-11",
-   "claim_id": "c12",
-   "place_after": "Denver International Airport was constructed with an unusually large and expensive",
-   "type": "document",
-   "title": "Denver7 on the airport's murals and time capsule stone",
-   "caption": "Denver7 sets out the theories about the airport's murals and time capsule stone, and the airport's answers. A spokesperson says the Masonic symbol stands for Colorado lodges that helped with the capsule, and that \"New World Airport\" meant a new international airport.",
-   "creator": "Denver7 (KMGH)",
-   "date": "February 27, 2020",
-   "source_url": "https://www.denver7.com/news/local-news/a-dive-into-the-most-popular-wildest-conspiracies-surrounding-the-denver-international-airport",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Denver7 (KMGH), Denver.",
-   "alt": "News article about theories on Denver airport's murals and time capsule stone"
-  },
-  {
    "id": "11-12",
    "claim_id": "c13",
    "place_after": "Older cities contain documented but little-known tunnel networks",
@@ -281,22 +257,6 @@
    "delivery": "embed",
    "credit_line": "BRIC TV, Neighborhood Beat. YouTube.",
    "alt": "Video about tours of the Atlantic Avenue tunnel in Brooklyn"
-  },
-  {
-   "id": "11-16",
-   "claim_id": "c15",
-   "place_after": "Older cities contain documented but little-known tunnel networks",
-   "type": "document",
-   "title": "Oregon Encyclopedia: the Shanghai tunnels myth",
-   "caption": "The Oregon Encyclopedia's article on Portland's \"shanghai tunnels.\" It says historians have found no evidence of such a network, that the story has spread since the 1970s, and that the tours pass through basements.",
-   "creator": "Oregon Encyclopedia",
-   "date": "Not stated",
-   "source_url": "https://oregonencyclopedia.org/articles/shanghai_tunnels_myth",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Oregon Encyclopedia, Shanghai Tunnels Myth.",
-   "alt": "Encyclopedia article on the Portland Shanghai tunnels myth"
   },
   {
    "id": "11-17",

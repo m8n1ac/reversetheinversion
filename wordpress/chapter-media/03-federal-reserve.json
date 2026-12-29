@@ -41,10 +41,6 @@
    "text": "Its board is appointed by the President"
   },
   {
-   "id": "c17",
-   "text": "operates with substantial independence from congressional appropriations"
-  },
-  {
    "id": "c18",
    "text": "appropriations and audit"
   },
@@ -244,7 +240,7 @@
    "place_after": "The resulting institution is neither federal in the constitutional",
    "type": "video",
    "title": "How the Federal Reserve is structured",
-   "caption": "A St. Louis Fed page with a video on the System's structure. It says the seven Board members are nominated by the President and confirmed by the Senate, and that member banks hold Reserve Bank stock without the control that ordinary stock carries.",
+   "caption": "A St. Louis Fed page with a video on the System's structure. It says the seven Board members are nominated by the President and confirmed by the Senate, and that member banks hold Reserve Bank stock.",
    "creator": "Federal Reserve Bank of St. Louis",
    "date": "November 2018",
    "source_url": "https://www.stlouisfed.org/open-vault/2018/november/is-federal-reserve-part-government",
@@ -253,22 +249,6 @@
    "delivery": "link",
    "credit_line": "Federal Reserve Bank of St. Louis, Open Vault blog, November 2018.",
    "alt": "St. Louis Fed page with a video on the structure of the Federal Reserve"
-  },
-  {
-   "id": "03-13",
-   "claim_id": "c17",
-   "place_after": "The resulting institution is neither federal in the constitutional",
-   "type": "document",
-   "title": "Who owns the Federal Reserve?",
-   "caption": "The Federal Reserve Board's own answer to the question. It says the Board is not funded by congressional appropriations, is an agency of the federal government, and publishes independently audited financial statements.",
-   "creator": "Board of Governors of the Federal Reserve System",
-   "date": "Undated web page",
-   "source_url": "https://federalreserve.gov/faqs/about_14986.htm",
-   "file_url": "",
-   "embed_url": "",
-   "delivery": "link",
-   "credit_line": "Board of Governors of the Federal Reserve System.",
-   "alt": "Federal Reserve Board FAQ page on who owns the Federal Reserve"
   },
   {
    "id": "03-14",
@@ -324,7 +304,7 @@
    "place_after": "In late November 1910, Senator Nelson W. Aldrich, Assistant Secretary",
    "type": "document",
    "title": "The Meeting at Jekyll Island",
-   "caption": "The Federal Reserve's own history site describes the 1910 meeting: six men in Aldrich's private train car, first names only, and a duck hunt as the cover story. It says the 1913 Act closely resembled their plan in technical details but not in political control.",
+   "caption": "The Federal Reserve's own history site describes the 1910 meeting: six men in Aldrich's private train car, first names only, and a duck hunt as the cover story. It says the 1913 Act closely resembled their plan in technical details.",
    "creator": "Gary Richardson and Jessie Romero, Federal Reserve History",
    "date": "December 4, 2015",
    "source_url": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
@@ -356,7 +336,7 @@
    "place_after": "The resulting institution is neither federal in the constitutional",
    "type": "document",
    "title": "Testimony on audits of the Federal Reserve",
-   "caption": "Federal Reserve General Counsel Scott Alvarez told a House committee on September 25, 2009 that Congress had excluded monetary policy and dealings with foreign central banks from GAO audits. He also said an outside accounting firm audits the Fed's financial statements every year.",
+   "caption": "Federal Reserve General Counsel Scott Alvarez told a House committee on September 25, 2009 that Congress had excluded monetary policy and dealings with foreign central banks from GAO audits.",
    "creator": "Scott G. Alvarez, Board of Governors of the Federal Reserve System",
    "date": "September 25, 2009",
    "source_url": "https://www.federalreserve.gov/newsevents/testimony/alvarez20090925a.htm",
