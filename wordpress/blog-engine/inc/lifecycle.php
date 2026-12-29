@@ -17,7 +17,6 @@ const RTIB_STAGES = [
     'rejected'  => 'Rejected',
     'retired'   => 'Retired',
 ];
-const RTIB_STANDINGS = ['documented' => 'Documented', 'disputed' => 'Disputed', 'unproven' => 'Unproven', 'false' => 'False'];
 const RTIB_CAP = 'manage_options'; // approving is the owner's alone
 
 function rtib_stage(int $id): string {
@@ -48,7 +47,7 @@ function rtib_move(int $id, string $stage, string $what): void {
 function rtib_hash(int $id): string {
     $p = get_post($id);
     $sources = array_map(fn($s) => [$s['title'], $s['url'], $s['kind'], $s['supports']], rti_sources($id));
-    return md5(wp_json_encode([$p->post_title, $p->post_excerpt, $p->post_content, $sources, rtib_get($id, 'weighed')]));
+    return md5(wp_json_encode([$p->post_title, $p->post_excerpt, $p->post_content, $sources]));
 }
 
 /** Checked sentences that failed and weren't kept with a reason: [index => item]. */

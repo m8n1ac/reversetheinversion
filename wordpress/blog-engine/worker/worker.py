@@ -72,12 +72,10 @@ def arr(items, **kw):
 STR, INT = {"type": "string"}, {"type": "integer"}
 KIND = {"type": "string", "enum": ["primary", "official", "court", "legislative", "research", "book", "journalism", "proponent", "reference"]}
 IDEAS = obj(ideas=arr(obj(entry_id=INT, title=STR, brief=STR)))
-RESEARCH = obj(sources=arr(obj(title=STR, url=STR, kind=KIND, supports=STR, side={"type": "string", "enum": ["for", "against", "context"]})), findings=STR)
-STANDING = {"type": "string", "enum": ["documented", "disputed", "unproven", "false"]}
-POST = obj(title=STR, excerpt=STR, body=STR, weighed=arr(obj(claim=STR, standing=STANDING, why=STR), minItems=3),
-           source_lines=arr(obj(n=INT, title=STR, supports=STR)))
+RESEARCH = obj(sources=arr(obj(title=STR, url=STR, kind=KIND, supports=STR, side={"type": "string", "enum": ["for", "context"]})), findings=STR)
+POST = obj(title=STR, excerpt=STR, body=STR, source_lines=arr(obj(n=INT, title=STR, supports=STR)))
 CHECK = obj(
-    answers=arr(obj(id=INT, verdict={"type": "string", "enum": ["supported", "unsupported", "uncited", "unmarked", "no_claim"]}, passages=arr(obj(source=INT, quote=STR)), note=STR)),
+    answers=arr(obj(id=INT, verdict={"type": "string", "enum": ["supported", "unsupported", "uncited", "opposing", "no_claim"]}, passages=arr(obj(source=INT, quote=STR)), note=STR)),
     not_allowed=arr(STR),
 )
 
@@ -210,7 +208,7 @@ def research(job, folder):
 
 
 def brief(job):
-    current = {k: job[k] for k in ("title", "excerpt", "body", "weighed")} if job["body"] else None
+    current = {k: job[k] for k in ("title", "excerpt", "body")} if job["body"] else None
     return {k: job[k] for k in ("title", "brief", "note")} | {"entry": job["entry"], "current_post": current}
 
 
@@ -231,18 +229,17 @@ def tidy(post):
     """Citations in one form, and none where the site shows none."""
     bare = lambda t: re.sub(r"\s+", " ", CITE.sub("", separate(t))).strip()
     return {"title": bare(post["title"]), "excerpt": bare(post["excerpt"]), "body": separate(post["body"]),
-            "weighed": [{"claim": bare(w["claim"]), "standing": w["standing"], "why": separate(w["why"])} for w in post["weighed"]],
             "source_lines": post["source_lines"]}
 
 
 def renumber(post, opened):
     """Numbers the sources in the order the post first cites them and drops the ones it doesn't use."""
-    order = cites("\n".join([post["body"], *(w["why"] for w in post["weighed"])]))
+    order = cites(post["body"])
     new = {old: i + 1 for i, old in enumerate(order)}
     swap = lambda t: CITE.sub(lambda m: f"[{new[int(m[1])]}]", t)
     lines = {s["n"]: {"title": s["title"], "supports": s["supports"]} for s in post["source_lines"]}
     sources = [opened[n] | lines.get(n, {}) for n in order]
-    return {"title": post["title"], "excerpt": post["excerpt"], "body": swap(post["body"]), "weighed": [w | {"why": swap(w["why"])} for w in post["weighed"]]}, sources, order
+    return {"title": post["title"], "excerpt": post["excerpt"], "body": swap(post["body"])}, sources, order
 
 
 ABBREVIATION = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Gen|Col|Capt|Lt|Sgt|Adm|Cmdr|Sen|Rep|Gov|Pres|St|Rev|Hon|Brig|Maj|Fr|Jr|Sr|No|Nos|Vol|Sec|Secs|Fig|Figs|Pt|Pts|Sess|Cong|Doc|Ex|Exh|Art|Bros|al|vs|pp|p|ch|cf|ca|Inc|Co|Corp|Ltd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z])\.$")
@@ -261,7 +258,7 @@ def split_sentences(line):
     return [s for s in [*out, line[start:].strip()] if s]
 
 
-def split_post(title, excerpt, body, weighed):
+def split_post(title, excerpt, body):
     """Every piece of the post that can make a claim, numbered. No piece can go missing: the check must answer for each one."""
     pieces = [("title", title), *(("summary", s) for s in split_sentences(excerpt))]
     for line in body.split("\n"):
@@ -269,7 +266,6 @@ def split_post(title, excerpt, body, weighed):
         if text:
             whole = line.lstrip().startswith((">", "#"))  # a heading or a quotation is judged in one piece
             pieces += [("heading" if line.startswith("#") else "body", s) for s in ([text] if whole else split_sentences(text))]
-    pieces += [("weighed claim", f"Claim: {w['claim']} Standing given: {w['standing']}. Because: {w['why']}") for w in weighed]
     return [{"id": i, "part": part, "text": text, "cites": cites(text)} for i, (part, text) in enumerate(pieces, 1)]
 
 
@@ -285,7 +281,7 @@ def judge(piece, said, texts):
     if said is None:
         return "unsupported", "The check gave no answer for this sentence."
     verdict, note = said["verdict"], said["note"]
-    must_cite = piece["part"] in ("body", "weighed claim")
+    must_cite = piece["part"] == "body"
     if verdict == "no_claim" and piece["cites"]:
         verdict, note = "unsupported", "The check didn't say whether the source supports this."
     if verdict == "supported" and must_cite and not piece["cites"]:
@@ -301,13 +297,13 @@ def judge(piece, said, texts):
             which = ", ".join(f"source {n}" for n in missing) or "a source"
             verdict, note = "unsupported", f"The check found no matching passage in {which}, word for word."
     if verdict in ("supported", "no_claim"):
-        for q in quoted(piece["text"].partition(" Because: ")[2] if piece["part"] == "weighed claim" else piece["text"]):
+        for q in quoted(piece["text"]):
             if not any(plain(q) in texts.get(n, "") for n in piece["cites"] or texts):
                 return "unsupported", f"The quotation “{q[:80]}” isn't in the cited source, word for word."
     return verdict, note
 
 
-def check(title, excerpt, body, weighed, kept_text, sources, folder, files=None):
+def check(title, excerpt, body, kept_text, sources, folder, files=None):
     """The separate check. A second Claude, which didn't write the post, reads every piece of it against each source's full text; then judge() looks up what it relied on.
     files are texts downloaded minutes ago, in the order of sources; without them each source is downloaded again."""
     texts, opened = {}, []
@@ -319,7 +315,7 @@ def check(title, excerpt, body, weighed, kept_text, sources, folder, files=None)
         opened.append({"n": n, "ok": not problem, "note": problem})
         texts[n] = "" if problem else plain(path.read_text())
     body = KEEP.sub(lambda m: kept_text.get(m[1], ""), body)
-    pieces = split_post(title, excerpt, body, weighed)
+    pieces = split_post(title, excerpt, body)
     data = {"pieces": pieces, "sources": [{"n": i, "file": f"{i}.txt", "title": s["title"], "url": s["url"]} for i, s in enumerate(sources, 1)]}
     said = claude("check.md", data, CHECK, CHECKING_MODEL, ["Read", "Grep", "Glob"], folder / "check")
 
@@ -336,8 +332,6 @@ def check(title, excerpt, body, weighed, kept_text, sources, folder, files=None)
     problems += [f"It cites source {n}, which isn't in the list." for n in cites(everything) if n not in texts]
     if separate(everything) != everything:
         problems.append("Citations of two sources are written [1][2], not [1, 2].")
-    if not re.search(r"^## .*disput", body, re.M | re.I):
-        problems.append("The section on where it is disputed is missing.")
     return {"claims": claims, "sources": opened, "problems": problems}
 
 
@@ -348,14 +342,14 @@ def write_and_check(job, folder):
     draft = tidy(claude("write.md", {**brief(job), "research_notes": findings, "sources": listing, "entry_links": job["links"]}, POST, WRITING_MODEL, read, folder))
     for attempt in range(SOFTEN_ROUNDS + 1):
         last = attempt == SOFTEN_ROUNDS
-        unknown = [n for n in cites("\n".join([draft["body"], *(w["why"] for w in draft["weighed"])])) if n not in opened]
+        unknown = [n for n in cites(draft["body"]) if n not in opened]
         if unknown:
             if last:
                 raise JobError(f"The draft kept citing sources that don't exist: {unknown}")
             failed, problems = [], [f"It cites source {n}, which doesn't exist." for n in unknown]
         else:
             post, sources, order = renumber(draft, opened)
-            result = check(post["title"], post["excerpt"], post["body"], post["weighed"], job["kept_text"], sources, folder, [folder / "sources" / f"{n}.txt" for n in order])
+            result = check(post["title"], post["excerpt"], post["body"], job["kept_text"], sources, folder, [folder / "sources" / f"{n}.txt" for n in order])
             failed, problems = [c for c in result["claims"] if c["verdict"] != "supported"], result["problems"]
             print(f"  check {attempt + 1}: {len(result['claims'])} claims, {len(failed)} failed, {len(problems)} problems", flush=True)
             if last or not (failed or problems):
@@ -387,7 +381,7 @@ def main():
         (folder / sub).mkdir(parents=True)
     try:
         if job["kind"] == "check":
-            result = {"check": check(job["title"], job["excerpt"], job["body"], job["weighed"], job["kept_text"], job["sources"], folder)}
+            result = {"check": check(job["title"], job["excerpt"], job["body"], job["kept_text"], job["sources"], folder)}
         else:
             result = write_and_check(job, folder)
         print(wp("save", str(job["id"]), stdin=json.dumps(result)), end="")

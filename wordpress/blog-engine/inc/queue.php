@@ -82,7 +82,7 @@ function rtib_job_payload(int $id, array $job): array {
         'title' => html_entity_decode($p->post_title), 'excerpt' => $p->post_excerpt, 'body' => rtib_to_text($p->post_content),
         'kept_text' => (object) rtib_kept_text($p->post_content),
         'brief' => (string) get_post_meta($id, '_rtib_brief', true),
-        'sources' => rti_sources($id), 'weighed' => rtib_get($id, 'weighed'),
+        'sources' => rti_sources($id),
         'entry' => rtib_entry_digest($entry) + ['text' => rtib_entry_text($entry), 'sources' => rti_sources($entry->ID)],
         'links' => array_map(fn($e) => ['title' => html_entity_decode($e->post_title), 'path' => wp_parse_url(get_permalink($e), PHP_URL_PATH)], rti_entries()),
     ];
@@ -153,7 +153,6 @@ function rtib_save_result(int $id, array $r): void {
         kses_remove_filters(); // the text is escaped above, and kept blocks are the editor's own
         delete_post_meta($id, '_rtib_kept'); // reasons given for the old text don't carry over
         update_post_meta($id, '_rti_sources', wp_slash(rti_clean_sources(array_map(fn($s) => ['also' => ''] + $s, $r['sources']))));
-        rtib_set($id, 'weighed', $r['weighed']);
         $result = wp_update_post(wp_slash([
             'ID' => $id, 'post_title' => htmlspecialchars($r['title'], ENT_NOQUOTES), 'post_excerpt' => sanitize_text_field($r['excerpt']),
             'post_name' => wp_unique_post_slug(sanitize_title($r['title']), $id, 'publish', 'post', 0), 'post_content' => $content,

@@ -8,7 +8,7 @@ A good idea takes one specific document, person, meeting, claim or question from
 - Prefer topics where primary documents are online: government archives, congressional records, court files, declassified collections, contemporary newspapers, peer-reviewed papers.
 - Don't repeat or lightly reword anything in `taken`.
 - `title`: under 70 characters, plain and specific, sentence case. No colon-and-subtitle, no "the truth about", no exclamation marks.
-- `brief`: 60 to 110 words. Say what the post would argue, the question it answers, two to four specific records to look for, and what the main objection to it is.
+- `brief`: 60 to 110 words. Say what the post would argue, the question it answers, and two to four specific records to look for.
 - `entry_id`: the id of the entry it comes from.
 
 Put the strongest idea first.

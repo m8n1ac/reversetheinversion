@@ -1,5 +1,5 @@
 <?php
-/** What the engine adds to its posts on the site: linked citations, the claims table, the numbered sources and the way back to the archive. */
+/** What the engine adds to its posts on the site: linked citations, the numbered sources and the way back to the archive. */
 defined('ABSPATH') || exit;
 
 add_filter('the_content', function (string $html): string {
@@ -7,18 +7,8 @@ add_filter('the_content', function (string $html): string {
     $id = get_the_ID();
     if (!rtib_stage($id) || !$sources = rti_sources($id)) return $html;
     $html = preg_replace('/\s+(?=\[\d+\])/', '', $html); // the number sits against its word
-    return rti_cite($html, count($sources)) . rtib_weighed_html(rtib_get($id, 'weighed'), count($sources)) . rtib_archive_html($id) . rtib_sources_html($sources);
+    return rti_cite($html, count($sources)) . rtib_archive_html($id) . rtib_sources_html($sources);
 }, 20);
-
-function rtib_weighed_html(array $claims, int $source_count): string {
-    if (!$claims) return '';
-    $rows = '';
-    foreach ($claims as $c) {
-        $rows .= sprintf('<li><span class="rtib-standing rtib-%s">%s</span><div><p class="rtib-claim">%s</p><p>%s</p></div></li>',
-            esc_attr($c['standing']), esc_html(RTIB_STANDINGS[$c['standing']]), esc_html($c['claim']), rti_cite(preg_replace('/\s+(?=\[\d+\])/', '', esc_html($c['why'])), $source_count));
-    }
-    return "<section class=\"rtib-end\" aria-labelledby=\"claims-heading\"><h2 id=\"claims-heading\" class=\"band-title\">The claims, weighed</h2><ul class=\"rtib-weighed\">$rows</ul></section>";
-}
 
 function rtib_archive_html(int $id): string {
     $entry = get_post((int) get_post_meta($id, '_rtib_entry', true));
