@@ -17,7 +17,7 @@ $standard = get_post_meta($entry->ID, '_rti_standard', true) ?: WP_CLI::error('E
 if (str_contains($content, $new['extended']['heading'])) WP_CLI::error('Already done.');
 if (count($sources) !== 10) WP_CLI::error('Expected 10 sources, found ' . count($sources) . '.');
 $parts = count(rti_segment_blocks($content));
-if ($parts !== 4 || count($standard['segments']) < 1) WP_CLI::error("Expected 4 segments, found $parts.");
+if ($parts !== 2) WP_CLI::error("Expected 2 segments, found $parts.");
 $at = strpos($content, RTI_SEGMENT);
 if ($at === false) WP_CLI::error('No segment to put it before.');
 
