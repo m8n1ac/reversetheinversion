@@ -1,6 +1,8 @@
 </main>
 <footer class="site-foot">
-  <img class="foot-art" src="<?php echo esc_url(get_theme_file_uri('assets/cross-infinity.webp')); ?>" width="1280" height="720" alt="A glowing cross standing before an infinity loop of dark stone" loading="lazy" decoding="async">
+  <a class="foot-art" href="https://discernedawareness.com/" aria-label="Discerned Awareness">
+    <img src="<?php echo esc_url(get_theme_file_uri('assets/cross-infinity.webp')); ?>" width="1280" height="720" alt="A glowing cross standing before an infinity loop of dark stone" loading="lazy" decoding="async">
+  </a>
   <div class="wide">
     <p>reversetheinversion.com</p>
     <ul>

@@ -13,8 +13,9 @@ function rti_segment_blocks(string $content): array {
     return array_values(array_filter(parse_blocks($content), fn($b) => ($b['attrs']['className'] ?? '') === 'segment'));
 }
 
-/** The cited pictures and films inside a block, in order. */
+/** The cited pictures and films, and the firmament note, inside a block, in order. */
 function rti_visuals(array $block): array {
+    if ($block['blockName'] === 'core/shortcode' && str_contains($block['innerHTML'], '[firmament_note]')) return [$block];
     if ($block['blockName'] === 'rti/media') return !empty($block['attrs']['picture']) || rti_player($block['attrs']['embed'] ?? '') ? [$block] : [];
     return array_merge([], ...array_map('rti_visuals', $block['innerBlocks']));
 }

@@ -15,6 +15,7 @@ add_action('save_post', fn($id) => wp_is_post_revision($id) || rti_index($id), 2
 
 /** Block markup to plain text, one line per block and no footnote numbers. */
 function rti_plain(string $html): string {
+    $html = strip_shortcodes($html);
     $text = wp_strip_all_tags(preg_replace('/<(\/(p|h\d|li|td|th|figcaption|blockquote)|br\s*\/?)>/i', "\n", $html));
     return preg_replace('/\s*\[\d+\]/', '', $text);
 }

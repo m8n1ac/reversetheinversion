@@ -6,9 +6,9 @@ require_once ABSPATH . 'wp-admin/includes/media.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
 require_once ABSPATH . 'wp-admin/includes/image.php';
 
-/** Plain entry copy to inline HTML: escaped, with *italics* and [links](/to/this/site). */
+/** Plain entry copy to inline HTML: escaped, with *italics* and [links](/to/this/site or https://elsewhere). */
 function rti_import_inline(string $t): string {
-    return preg_replace(['/\*([^*]+)\*/', '~\[([^\]]+)\]\((/[^)"]+)\)~'], ['<em>$1</em>', '<a href="$2">$1</a>'], htmlspecialchars($t, ENT_NOQUOTES));
+    return preg_replace(['/\*([^*]+)\*/', '~\[([^\]]+)\]\(((?:/|https://)[^)"]+)\)~'], ['<em>$1</em>', '<a href="$2">$1</a>'], htmlspecialchars($t, ENT_NOQUOTES));
 }
 
 function rti_import_post(array $post): int {

@@ -17,6 +17,20 @@ const RTI_FOOT_NAV = [
     '/rss.xml' => 'RSS',
 ];
 
+/** The box with the firmament picture that leads to the Firmament site. */
+function rti_firmament_box(): string {
+    return sprintf('<a class="map-box" href="https://firmament.reversetheinversion.com/">'
+        . '<img src="%s" width="820" height="547" alt="A hammered golden firmament holds back the waters above, with sun, moon and stars over a flat earth set on pillars in the great deep">'
+        . '<span class="map-words"><strong>The single largest inversion of all time</strong>'
+        . '<span class="map-go">Explore the Firmament<span aria-hidden="true">&nbsp;&rarr;</span></span></span></a>',
+        esc_url(get_theme_file_uri('assets/biblical-model.webp')));
+}
+
+// [firmament_note] in an entry: the box, the owner's note and a direct link to the 3D model.
+add_shortcode('firmament_note', fn() => '<div class="firmament-note">' . rti_firmament_box()
+    . '<p>I believe this is the lynchpin to all their lies, so I created a dedicated site specifically for this topic. '
+    . '<a href="https://firmament.reversetheinversion.com/map/">Open the 3D flat earth model &rarr;</a></p></div>');
+
 function rti_pad(int $n): string {
     return str_pad((string) $n, 2, '0', STR_PAD_LEFT);
 }
