@@ -250,6 +250,7 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .lead-links a { display: inline-block; padding-block: .375rem; color: var(--gold); }
 .lead-links a.lead-go { padding: .625rem 1.25rem; background: var(--gold); color: var(--bg); }
 /* Two entries that tell one story share a frame. */
+.home-body .cards.cards-first { grid-template-columns: 1fr; margin-bottom: 1.25rem; }
 .pair { grid-column: 1 / -1; display: grid; gap: 1.25rem; padding: 1rem; border: 1px dashed var(--gold); }
 @media (min-width: 640px) { .pair { grid-template-columns: repeat(2, 1fr); } }
 .pair-label { grid-column: 1 / -1; font-family: var(--mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .2em; color: var(--gold); }

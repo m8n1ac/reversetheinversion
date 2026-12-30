@@ -1,0 +1,102 @@
+[
+ {
+  "n": 43,
+  "slug": "43-pineal-fluoride",
+  "title": "The Pineal Gland and the Fluoride in Your Water",
+  "topic": "Pineal Gland / Fluoride / Melatonin / Water Fluoridation",
+  "blurb": "A tiny gland in the middle of your head has been called the seat of the soul. Fluoride piles up in it, and fluoride went into the water.",
+  "subtitle": "The gland Descartes called the seat of the soul, and what collects in it",
+  "years": [
+   1945,
+   2025
+  ],
+  "themes": [
+   "public-health"
+  ],
+  "scan": null,
+  "intro": "Deep in the middle of your head sits a tiny gland the philosopher René Descartes called the seat of the soul [1]. A researcher opened it up and found fluoride packed inside [2]. Not medical advice; keep any treatment you’re on.",
+  "topics": [
+   {
+    "heading": "Fluoride Piles Up in the Gland",
+    "conditioned": "That the fluoride in your water goes to your teeth and the rest just passes through.",
+    "truth": [
+     "In 2001 the researcher Jennifer Luke reported on the pineal glands of 11 older people after death. The glands held about 297 milligrams of fluoride per kilogram. Muscle from the same bodies held about 0.5 [2]. That is hundreds of times more.",
+     "The gland holds calcium, and the more calcium these glands held, the more fluoride came with it [2]."
+    ],
+    "why": "The gland people have tied to the soul has become a place where fluoride settles, and nobody mentioned it when they turned on the tap."
+   },
+   {
+    "heading": "The Seat of the Soul",
+    "conditioned": "That the pineal gland is a small, forgettable part of the brain.",
+    "truth": [
+     "In January 1640 Descartes wrote: “My view is that this gland is the principal seat of the soul, and the place in which all our thoughts are formed” [1].",
+     "Scripture speaks of one eye: “if therefore thine eye be single, thy whole body shall be full of light” (Matthew 6:22). Jacob named a place Peniel, “for I have seen God face to face” (Genesis 32:30). I tie both to this gland, the third eye."
+    ],
+    "why": "Dull this gland and you dull the part of a person tied to light, sleep and spirit."
+   },
+   {
+    "heading": "Less Melatonin, Earlier Puberty",
+    "conditioned": "That fluoride has nothing to do with how a body sleeps or grows up.",
+    "truth": [
+     "For her doctoral work at the University of Surrey, Luke raised gerbils on low and high fluoride diets. The high fluoride group made significantly less melatonin, the hormone of sleep, and reached sexual maturity sooner [3][4].",
+     "She suggested that higher fluoride levels in children’s blood could explain why puberty has been arriving younger [3]."
+    ],
+    "why": "Children drink the same water, and their gland is still setting the body’s clock."
+   },
+   {
+    "heading": "What Officials Have Now Said",
+    "conditioned": "That putting fluoride in water was settled, safe science that nobody serious questions.",
+    "truth": [
+     "Grand Rapids, Michigan, became the first city to add it to its water on January 25, 1945 [5].",
+     "In August 2024 the US National Toxicology Program reported, with moderate confidence, that higher fluoride exposure, such as drinking water with more than 1.5 milligrams per liter, is linked to lower IQ in children [6].",
+     "In 2025 Utah became the first state to ban fluoride in public water, and Florida followed [7]."
+    ],
+    "why": "Water is the one thing nobody can skip. Dose the water and you dose everyone, the sleeping gland included. Not medical advice; keep any treatment you’re on."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Descartes and the Pineal Gland",
+    "url": "https://plato.stanford.edu/archives/win2025/entries/pineal-gland/",
+    "kind": "reference",
+    "supports": "Descartes’ letter of January 29, 1640"
+   },
+   {
+    "title": "Fluoride deposition in the aged human pineal gland, Caries Research 35 (2001), by Jennifer Luke",
+    "url": "https://doi.org/10.1159/000047443",
+    "kind": "research",
+    "supports": "11 bodies; fluoride in the pineal gland, muscle and bone; fluoride rising with calcium"
+   },
+   {
+    "title": "Fluoride, volume 31, number 4 (1998), opening editorial on Jennifer Luke’s gerbil study, page 175",
+    "url": "https://fluorideresearch.org/314/files/FJ1998_v31_n4_p175-250.pdf",
+    "kind": "research",
+    "supports": "Less melatonin and earlier maturity in gerbils on high fluoride"
+   },
+   {
+    "title": "The Effect of Fluoride on the Physiology of the Pineal Gland, Jennifer Luke, doctoral thesis, University of Surrey (1997)",
+    "url": "https://openresearch.surrey.ac.uk/esploro/outputs/99516257402346",
+    "kind": "research",
+    "supports": "The full study"
+   },
+   {
+    "title": "CDC: Timeline for community water fluoridation",
+    "url": "https://www.cdc.gov/fluoridation/timeline-for-community-water-fluoridation/index.html",
+    "kind": "official",
+    "supports": "Grand Rapids, January 25, 1945"
+   },
+   {
+    "title": "National Toxicology Program: Fluoride exposure and neurodevelopment (August 2024)",
+    "url": "https://ntp.niehs.nih.gov/research/assessments/noncancer/completed/fluoride",
+    "kind": "official",
+    "supports": "Moderate confidence that more than 1.5 mg per liter is linked to lower IQ in children"
+   },
+   {
+    "title": "PBS NewsHour: DeSantis signs bill making Florida second state to ban fluoride",
+    "url": "https://www.pbs.org/newshour/politics/gov-desantis-signs-bill-making-florida-2nd-state-to-ban-fluoride-from-its-water-system",
+    "kind": "journalism",
+    "supports": "Utah first, Florida second, 2025"
+   }
+  ]
+ }
+]

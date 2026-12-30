@@ -1,0 +1,54 @@
+{
+ "segment": {
+  "heading": "The Splashdown With No Steam",
+  "conditioned": "That Artemis II flew around the Moon, tore back through the sky as a fireball and floated down into the Pacific on April 10, 2026.",
+  "truth": [
+   "Look at what you were actually shown: a capsule hanging under parachutes. NASA knows exactly how to make that picture. It has pulled full-size test versions of the Orion capsule out of C-17 cargo planes and floated them down under parachutes over the Army’s Yuma Proving Ground in Arizona, from as high as 35,000 feet [1][2].",
+   "Now the heat. NASA’s own figure for what the heat shield faces coming home is around 5,000 degrees Fahrenheit [3].",
+   "Then the capsule hits the ocean. I say a shield that faced 5,000 degrees should roar with steam when it meets water. Watch the splashdown again. Where is the cloud of steam [4]?"
+  ],
+  "why": "Parachutes over blue water are the proof the public is handed. A cargo plane can make that picture, and water that does not steam tells you this capsule never came through that fire."
+ },
+ "standard": {
+  "heading": "The splashdown with no steam",
+  "conditioned": "Artemis II came back as a fireball and splashed down.",
+  "truth": [
+   "NASA knows how to make that parachute picture. It has pulled test capsules out of cargo planes and floated them down over Arizona [1][2].",
+   "NASA says the heat shield faces about 5,000°F coming home [3]. Then the capsule hits the water. Watch for the cloud of steam [4]. I see none."
+  ],
+  "why": "A plane and parachutes can make the picture. No steam means no fire."
+ },
+ "sources": [
+  {
+   "title": "NASA: Parachutes for NASA’s Orion spacecraft hit no snags in most difficult test",
+   "url": "https://www.nasa.gov/news-release/parachutes-for-nasas-orion-spacecraft-hit-no-snags-in-most-difficult-test/",
+   "kind": "official",
+   "supports": "Test capsule pulled out of a C-17 at 35,000 feet over Yuma Proving Ground"
+  },
+  {
+   "title": "U.S. Army: Final NASA Orion test at Yuma Proving Ground",
+   "url": "https://www.army.mil/article/211599/final_nasa_orion_test_at_yuma_proving_ground_a_rousing_success",
+   "kind": "official",
+   "supports": "Mock capsule dropped from a C-17 at 35,000 feet, September 2018"
+  },
+  {
+   "title": "NASA: Orion’s heat shield ready to take the heat",
+   "url": "https://www.nasa.gov/humans-in-space/after-15-years-1000-tests-orions-heat-shield-ready-to-take-the-heat/",
+   "kind": "official",
+   "supports": "Around 5,000 degrees Fahrenheit on reentry"
+  },
+  {
+   "title": "NASA recap film: Welcome Home, Artemis II",
+   "url": "https://commons.wikimedia.org/wiki/File:Welcome_Home,_Artemis_II_(Official_NASA_Recap).webm",
+   "kind": "primary",
+   "supports": "The splashdown footage"
+  }
+ ],
+ "picture": {
+  "url": "https://www.nasa.gov/wp-content/uploads/2023/03/669469main_jsc2012e103254_full.jpg",
+  "page": "https://www.nasa.gov/image-article/orion-parachute-test-july-18/",
+  "caption": "A NASA test capsule floating down under parachutes after a C-17 plane dropped it from 25,000 feet, Yuma, Arizona, July 18, 2012.",
+  "credit": "NASA. Public domain.",
+  "alt": "A capsule hanging under small parachutes in a clear blue sky"
+ }
+}
