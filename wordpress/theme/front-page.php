@@ -3,7 +3,10 @@ $entries = rti_entries();
 $groups = rti_groups($entries);
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); the_post(); ?>
-<p class="build-note">Under construction, check sources; more content to be provided/expanded. <span>First Pass. Share the Truth. &#10013;&#xFE0E;</span></p>
+<details class="build-note" open>
+  <summary>Under construction</summary>
+  <p>Check sources; more content to be provided/expanded. <span>First Pass. Share the Truth. &#10013;&#xFE0E;</span></p>
+</details>
 <section class="hero wide">
   <div class="hero-art">
     <?php // The picture is the Home page's featured image: Pages > Home > Featured image.
@@ -13,7 +16,6 @@ get_header(); the_post(); ?>
     <h1 aria-label="Reverse the Inversion">
       <span class="hero-top hero-rise" aria-hidden="true">REVERSE THE</span>
       <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
-      <span class="awaken" aria-hidden="true">Awaken!</span>
     </h1>
     <?php echo rti_firmament_box(); ?>
   </div>

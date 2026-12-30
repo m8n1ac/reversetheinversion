@@ -53,6 +53,13 @@
     document.querySelectorAll('.source-group').forEach((g) => { g.hidden = !g.querySelector('[data-kind]:not([hidden])'); });
   }));
 
+  // Home page: the notice folds after ten seconds, unless the reader has already used it
+  const note = document.querySelector('.build-note');
+  if (note) {
+    const fold = setTimeout(() => { note.open = false; }, 10000);
+    note.querySelector('summary').addEventListener('click', () => clearTimeout(fold));
+  }
+
   // Home page: mark the group being read in the jump bar
   const jump = document.querySelector('.group-nav');
   if (jump) {

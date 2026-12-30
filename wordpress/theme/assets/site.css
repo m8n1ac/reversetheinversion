@@ -43,7 +43,7 @@ img, svg, video { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 :is(h1, h2, h3, p, li, a, figcaption) { overflow-wrap: anywhere; }
 ::selection { background: var(--gold); color: var(--bg); }
-:is(a, button, input):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+:is(a, button, input, summary):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 [hidden] { display: none !important; }
 
 .wide, .read { width: 100%; margin-inline: auto; padding-inline: var(--gutter); }
@@ -177,7 +177,7 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 }
 /* A small box under the headline, never wider than it, that leads to the Firmament site. */
 .hero-lead { position: relative; width: fit-content; max-width: 100%; }
-.map-box { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(8rem, 2fr) minmax(0, 3fr); align-items: center; width: 0; min-width: min(100%, 34rem); margin-top: 2.25rem; background: var(--surface); border: 1px solid var(--border); transition: border-color .2s; }
+.map-box { display: grid; grid-template-columns: minmax(8rem, 2fr) minmax(0, 3fr); align-items: center; width: 0; min-width: min(100%, 34rem); margin-top: 2.25rem; background: var(--surface); border: 1px solid var(--border); transition: border-color .2s; }
 .map-box:hover { color: inherit; border-color: var(--gold); }
 .map-box img { width: 100%; height: 100%; object-fit: cover; }
 .map-words { padding: 1rem 1.25rem; }
@@ -189,17 +189,13 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
 .firmament-note { margin-block: 2.25rem; }
 .firmament-note .map-box { margin-top: 0; }
 .firmament-note > p { margin-top: .75rem; }
-/* "Awaken!" comes toward the reader in faint red from behind the headline, then fades. */
-.hero h1 { isolation: isolate; }
-.awaken { position: absolute; inset: 0; z-index: -1; display: flex; align-items: center; justify-content: center; pointer-events: none; color: #e0332b; font-weight: 700; font-size: clamp(3.5rem, 15vw, 7rem); letter-spacing: .02em; white-space: nowrap; opacity: 0; animation: awaken 6s ease-out 1.75s infinite; }
-@keyframes awaken {
-  0% { opacity: 0; transform: scale(.4); }
-  15% { opacity: .5; }
-  45% { opacity: .28; transform: scale(1.35); }
-  60%, 100% { opacity: 0; transform: scale(1.6); }
-}
-@media (prefers-reduced-motion: reduce) { .awaken { animation: none; opacity: .22; } }
-.build-note { padding: .625rem var(--gutter); border-bottom: 1px solid var(--border); font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-align: center; color: var(--muted); }
+/* The home page notice: open on arrival, folds to its first words after ten seconds (site.js). */
+.build-note { padding: .25rem var(--gutter); border-bottom: 1px solid var(--border); font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-align: center; color: var(--muted); }
+.build-note summary { width: fit-content; min-height: 1.75rem; margin-inline: auto; display: flex; align-items: center; gap: .5em; cursor: pointer; list-style: none; text-transform: uppercase; letter-spacing: .15em; }
+.build-note summary::-webkit-details-marker { display: none; }
+.build-note summary::after { content: '+'; color: var(--gold); }
+.build-note[open] summary::after { content: '\2212'; }
+.build-note summary:hover { color: var(--gold); }
 .build-note span { color: var(--gold); white-space: nowrap; }
 /* A quote under the headline. */
 .home-text { padding-bottom: 4rem; }
