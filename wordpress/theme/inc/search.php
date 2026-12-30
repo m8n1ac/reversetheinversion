@@ -11,7 +11,8 @@ function rti_index(int $id): void {
     $text = rti_sentences(html_entity_decode(implode("\n", $parts), ENT_QUOTES));
     update_post_meta($id, '_rti_search', wp_slash($text));
 }
-add_action('save_post', fn($id) => wp_is_post_revision($id) || rti_index($id), 20); // after the sources box has saved
+add_action('save_post', fn($id) => wp_is_post_revision($id) || rti_index($id), 20); // after the details box has saved
+add_action('rest_after_insert_entry', fn($post) => rti_index($post->ID)); // REST and the editor write the sources after save_post
 
 /** Block markup to plain text, one line per block and no footnote numbers. */
 function rti_plain(string $html): string {

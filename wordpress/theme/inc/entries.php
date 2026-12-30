@@ -40,7 +40,7 @@ add_action('init', function () {
         'show_in_rest' => true,
         'menu_icon'    => 'dashicons-media-document',
         'menu_position' => 4,
-        'supports'     => ['title', 'editor', 'excerpt', 'thumbnail', 'revisions'],
+        'supports'     => ['title', 'editor', 'excerpt', 'thumbnail', 'revisions', 'custom-fields'], // custom-fields: REST carries the fields of inc/meta.php
         'has_archive'  => 'episodes',
         'rewrite'      => ['slug' => 'episode', 'with_front' => false, 'feeds' => false],
         'template'     => array_merge(

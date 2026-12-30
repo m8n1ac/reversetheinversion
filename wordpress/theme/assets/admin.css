@@ -1,8 +1,9 @@
-#rti-source-list { margin: 0; padding: 0; list-style: none; counter-reset: source; }
-.rti-source { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid #dcdcde; counter-increment: source; }
-.rti-source-n::before { content: counter(source); font-weight: 600; font-size: 16px; }
-.rti-source-n { width: 28px; text-align: right; }
-.rti-source-fields { flex: 1; display: grid; gap: 8px; }
-.rti-source-fields label { font-weight: 600; }
-.rti-source-fields input, .rti-source-fields select, .rti-source-fields textarea { display: block; margin-top: 4px; font-weight: 400; }
+.rti-rows { margin-top: 12px; }
+.rti-row { border-top: 1px solid #dcdcde; }
+.rti-row .rti-row-title { display: flex; gap: 8px; width: 100%; height: auto; padding: 8px 0; text-align: left; white-space: normal; }
+.rti-row-title b { flex: none; min-width: 20px; text-align: right; }
+.rti-row-title span { flex: 1; overflow-wrap: anywhere; }
+.rti-row-fields { display: grid; gap: 12px; padding: 4px 0 16px; }
+.rti-row-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.rti-rows > .components-button.is-primary { margin-top: 12px; }
 .column-rti_n { width: 48px; }

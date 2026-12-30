@@ -39,7 +39,7 @@ Have a separate verification agent do this, fix what it finds, and check again u
 - Every address in the live site's `sitemap-0.xml` returns 200 on the private copy with the login, or leads to a page that does. Without the login, everything returns 401 or 403: pages, `wp-login.php`, `wp-json`, uploads.
 - Home, an entry with a scan (21), a long entry, the blog, a post, themes, timeline, sources, search and about, in a real browser at 390, 820, 1366 and 1920 pixels wide, dark and light: no sideways scrolling, nothing clipped or overlapping.
 - Signed in to the admin, as a user who has never opened the editor:
-  - In a new entry, the "Entry details" and "Sources" boxes are visible under the text without opening anything. Two sources, a subtitle with quotes and the years all save and show.
+  - In a new entry, the "Entry details" box is visible under the text without opening anything, and the "Sources" and "Standard version" panels are in the Entry sidebar. Two sources, a subtitle with quotes and the years all save and show.
   - Opening and saving entry 21 keeps its 8 sources, and no block is marked invalid.
   - Upload one picture, one video, one audio file, no large samples: a few MB at most, through the Media Library. Put them in a draft blog post and a draft entry, and check that they show and play. Report the upload limit as configured.
   - A blog post can be published from the editor and appears at `/blog/`. A scheduled post publishes on time.
@@ -55,6 +55,35 @@ Have a separate verification agent do this, fix what it finds, and check again u
 2. `wp search-replace https://inverted.m8n1ac.com https://reversetheinversion.com --all-tables`, then `wp option update blog_public 1` and `wp rewrite flush`.
 3. In the live nginx site, replace the `root` and `location` rules with the shared snippet, dropping any setting the snippet already makes. `nginx -t`, reload, check. Remove the password-protected site last, once the live one is checked.
 4. Rollback: restore the saved nginx file and reload, then import the database backup so WordPress answers on the private address again.
+
+## Sources, markers and pictures of an entry
+
+- **Sources** are the entry's `_rti_sources` field: a list of `{title, url, kind, supports, also}`. A source's number is its place in the list, starting at 1. Only `title` is required. `kind` is `primary`, `official`, `court`, `legislative`, `research`, `book`, `journalism`, `proponent` or `reference` (when left out); `supports` is the note shown under the source; `also` lists more copies as `{title, url}`.
+- **Markers** are typed in the text as the source's number in square brackets: `[3]`, or `[3][7]` for two. The page turns each into a small link to that source. A number the entry has no source for stays as typed. Never write the `<sup>` yourself.
+- **Standard text**, the short view, is the `_rti_standard` field: `{intro, segments: [{part, heading, conditioned, truth: [], why, quote: {text, by} or null}]}`. It takes the same markers. Send it whole; `{}` removes it.
+- **Picture**: the featured image. It is the share picture, and is not shown on the entry's page.
+
+All of it is edited in the Entry sidebar, or over REST by a user who can edit the entry, with an application password:
+
+```
+POST /wp-json/wp/v2/media     the file, with Content-Disposition: attachment; filename="picture.jpg"
+POST /wp-json/wp/v2/entry
+{
+  "status": "draft",
+  "title": "Title",
+  "excerpt": "Summary for cards and search engines.",
+  "content": "<!-- wp:paragraph {\"className\":\"entry-intro\"} -->\n<p class=\"entry-intro\">A statement [1], and another [2].</p>\n<!-- /wp:paragraph -->",
+  "featured_media": 123,
+  "meta": {
+    "_rti_sources": [
+      {"title": "First source", "url": "https://example.com/a", "kind": "primary", "supports": "What it supports."},
+      {"title": "A book with no link", "kind": "book", "supports": "Pages 10 to 12."}
+    ]
+  }
+}
+```
+
+`_rti_sources` replaces the whole list, so to add one source, read the list, append, and send it all.
 
 ## The video blog
 

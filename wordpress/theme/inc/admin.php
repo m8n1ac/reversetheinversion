@@ -1,5 +1,5 @@
 <?php
-/** Edit-screen boxes for an entry: its details and its numbered sources. */
+/** The edit-screen box for an entry's details. Its sources and Standard text have panels in the sidebar: inc/meta.php. */
 defined('ABSPATH') || exit;
 
 const RTI_DETAIL_FIELDS = [
@@ -11,7 +11,6 @@ const RTI_DETAIL_FIELDS = [
 
 add_action('add_meta_boxes_entry', function () {
     add_meta_box('rti-details', 'Entry details', 'rti_details_box', 'entry', 'normal', 'high');
-    add_meta_box('rti-sources', 'Sources', 'rti_sources_box', 'entry', 'normal', 'high');
 });
 
 function rti_details_box(WP_Post $post): void {
@@ -35,30 +34,6 @@ function rti_details_box(WP_Post $post): void {
     echo '</table><p class="description">The summary on cards and in search engines is the Excerpt, in the Entry panel on the right. Set a featured image there to use as the share picture.</p>';
 }
 
-function rti_source_row(string $i, array $s): string {
-    $s += ['title' => '', 'url' => '', 'kind' => 'reference', 'supports' => '', 'also' => []];
-    $also = implode("\n", array_map(fn($a) => "{$a['title']} | {$a['url']}", $s['also']));
-    $options = '';
-    foreach (RTI_SOURCE_KINDS as $k => $label) {
-        $options .= sprintf('<option value="%s"%s>%s</option>', $k, selected($s['kind'], $k, false), esc_html($label));
-    }
-    $name = "rti_sources[$i]";
-    return '<li class="rti-source"><div class="rti-source-n"></div><div class="rti-source-fields">'
-        . sprintf('<label>Title<input type="text" class="widefat" name="%s[title]" value="%s"></label>', $name, esc_attr($s['title']))
-        . sprintf('<label>Link<input type="url" class="widefat" name="%s[url]" value="%s"></label>', $name, esc_attr($s['url']))
-        . sprintf('<label>Type<select name="%s[kind]">%s</select></label>', $name, $options)
-        . sprintf('<label>What it supports<input type="text" class="widefat" name="%s[supports]" value="%s"></label>', $name, esc_attr($s['supports']))
-        . sprintf('<label>More copies, one per line as: Title | Link<textarea class="widefat" rows="1" name="%s[also]">%s</textarea></label>', $name, esc_textarea($also))
-        . '<p><button type="button" class="button" data-rti="up">Move up</button> <button type="button" class="button" data-rti="down">Move down</button> <button type="button" class="button-link-delete" data-rti="remove">Remove</button></p></div></li>';
-}
-
-function rti_sources_box(WP_Post $post): void {
-    echo '<p class="description">Cite a source in the text by its number in square brackets, like [3]. Moving a source changes its number, so update the text to match.</p><ol id="rti-source-list">';
-    foreach (rti_sources($post->ID) as $i => $s) echo rti_source_row((string) $i, $s);
-    echo '</ol><p><button type="button" class="button button-primary" id="rti-add-source">Add source</button></p>';
-    echo '<template id="rti-source-template">' . rti_source_row('__i__', []) . '</template>';
-}
-
 add_action('admin_enqueue_scripts', function () {
     if (get_current_screen()?->post_type !== 'entry') return;
     $dir = get_template_directory();
@@ -66,7 +41,7 @@ add_action('admin_enqueue_scripts', function () {
     wp_enqueue_style('rti-admin', get_template_directory_uri() . '/assets/admin.css', [], filemtime("$dir/assets/admin.css"));
 });
 
-/** True when this request is a genuine save from the boxes above. */
+/** True when this request is a genuine save from the box above. */
 function rti_is_box_save(int $post_id): bool {
     return isset($_POST['rti_nonce'])
         && wp_verify_nonce(sanitize_key($_POST['rti_nonce']), 'rti_entry')
@@ -91,30 +66,7 @@ add_action('save_post_entry', function (int $post_id) {
     $main = absint($_POST['rti_main_theme'] ?? 0);
     update_post_meta($post_id, '_rti_main_theme', $main);
     if ($main) wp_set_object_terms($post_id, $main, 'entry_theme', true); // the group is always one of its themes
-    update_post_meta($post_id, '_rti_sources', wp_slash(rti_clean_sources(wp_unslash($_POST['rti_sources'] ?? []))));
 });
-
-/** Sanitised, renumbered source rows; rows with no title and no link are dropped. */
-function rti_clean_sources(array $rows): array {
-    $out = [];
-    foreach ($rows as $row) {
-        $title = sanitize_text_field($row['title'] ?? '');
-        $url = esc_url_raw(trim($row['url'] ?? ''), ['http', 'https']);
-        if ($title === '' && $url === '') continue;
-        $also = [];
-        foreach (preg_split('/\R/', $row['also'] ?? '', -1, PREG_SPLIT_NO_EMPTY) as $line) {
-            [$t, $u] = str_contains($line, '|') ? array_map('trim', explode('|', $line, 2)) : ['', trim($line)];
-            $u = esc_url_raw($u, ['http', 'https']);
-            if ($u) $also[] = ['title' => sanitize_text_field($t) ?: 'copy', 'url' => $u];
-        }
-        $out[] = [
-            'title' => $title ?: $url, 'url' => $url,
-            'kind' => isset(RTI_SOURCE_KINDS[$row['kind'] ?? '']) ? $row['kind'] : 'reference',
-            'supports' => sanitize_text_field($row['supports'] ?? ''), 'also' => $also,
-        ];
-    }
-    return $out;
-}
 
 // Entries list in the admin: number column, in number order.
 add_filter('manage_entry_posts_columns', fn($c) => ['cb' => $c['cb'], 'rti_n' => 'No.'] + $c);
