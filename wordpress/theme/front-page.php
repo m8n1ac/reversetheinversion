@@ -1,6 +1,6 @@
 <?php
 $entries = rti_entries();
-$lead = array_values(array_filter($entries, fn($e) => $e->menu_order === RTI_HOME_LEAD))[0];
+$lead = array_values(array_filter($entries, fn($e) => $e->menu_order === RTI_HOME_LEAD))[0] ?? null;
 $groups = rti_groups(array_filter($entries, fn($e) => $e !== $lead));
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); the_post(); ?>
@@ -39,7 +39,7 @@ if (get_the_content()) : ?>
 
   <section aria-labelledby="files-title">
     <h2 id="files-title" class="band-title">The Files <span>/</span> <?php echo count($entries); ?> entries</h2>
-    <?php rti_lead_card($lead); ?>
+    <?php if ($lead) rti_lead_card($lead); ?>
     <nav class="group-nav" aria-label="Jump to a group">
       <ul class="chips">
         <?php foreach ($groups as [$theme, $list]) : ?>

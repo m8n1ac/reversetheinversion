@@ -35,7 +35,7 @@ function rti_firmament_box(): string {
 
 function rti_covenant_box(): string {
     return rti_site_box('https://covenant.reversetheinversion.com/', 'assets/covenant-scroll.webp',
-        'An open scroll of Greek scripture, Galatians 3:29, lit by a flame', 'The promise to Abraham stands', 'Enter the Covenant');
+        'An open scroll of Greek scripture, Galatians 3:24 to 29, lit by a flame', 'The promise to Abraham stands', 'Enter the Covenant');
 }
 
 function rti_awareness_box(): string {
