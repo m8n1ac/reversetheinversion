@@ -125,16 +125,6 @@ h1, h2, h3, h4 { line-height: 1.25; text-wrap: balance; }
   .nav-links a[aria-current] { border-color: var(--gold); }
 }
 
-/* ── Previous and next entry ──────────────────────────────────────── */
-.side-arrow { position: fixed; top: 50%; translate: 0 -50%; z-index: 45; display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid var(--border); border-radius: 50%; background: color-mix(in oklab, var(--bg) 85%, transparent); color: var(--gold); font-family: var(--mono); font-size: 1.25rem; }
-.side-arrow:hover { border-color: var(--gold); }
-.side-prev { left: .5rem; }
-.side-next { right: .5rem; }
-@media (max-width: 1199.98px) { /* no free margin beside the text: the arrows sit in the bottom corners */
-  .side-arrow { top: auto; translate: none; bottom: calc(.75rem + env(safe-area-inset-bottom)); width: 2.75rem; height: 2.75rem; }
-  .single-entry .site-foot .wide { padding-bottom: 5rem; }
-}
-
 /* ── Footer ───────────────────────────────────────────────────────── */
 /* Every page ends by fading into the dark, where the cross stands. Screen blending drops the
    picture's black, and the mask fades its edges, so it has no visible box. */
@@ -395,12 +385,15 @@ html:has(.view-bar) { scroll-padding-top: 9rem; }
 .view-bar { position: sticky; top: 4rem; z-index: 40; background: var(--surface); border-bottom: 1px solid var(--border); }
 .admin-bar .view-bar { top: calc(4rem + 32px); }
 .view-bar > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .5rem; }
-.view-note { font-size: .9375rem; font-style: italic; color: var(--muted); }
+.side-arrow { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; font-family: var(--mono); font-size: 1.25rem; color: var(--gold); }
+a.side-arrow { border: 1px solid var(--border); border-radius: 50%; }
+a.side-arrow:hover { border-color: var(--gold); }
+.view-note { margin-right: auto; font-size: .9375rem; font-style: italic; color: var(--muted); }
 .view-switch { display: flex; margin-left: auto; border: 1px solid var(--gold); }
 .view-switch button, .view-end button { min-height: 2.5rem; padding-inline: 1rem; font-family: var(--mono); font-size: .8125rem; text-transform: uppercase; letter-spacing: .08em; }
 .view-switch button[aria-pressed='true'] { background: var(--gold); color: var(--bg); }
 .view-switch small, .view-end small { margin-left: .375rem; font-size: .75rem; text-transform: none; letter-spacing: 0; }
-@media (max-width: 639.98px) { .view-note { display: none; } .view-switch { width: 100%; } .view-switch button { flex: 1; } }
+@media (max-width: 639.98px) { .view-note { display: none; } .view-bar > div { gap: .5rem; } .view-switch { flex: 1; } .view-switch button { flex: 1; padding-inline: .25rem; } .view-switch small { display: block; margin-left: 0; } }
 .content .full-detail a { display: inline-block; padding-block: .5rem; font-family: var(--mono); font-size: .8125rem; text-transform: uppercase; letter-spacing: .12em; text-decoration: none; }
 .content blockquote cite { display: block; margin-top: .75rem; font-family: var(--mono); font-size: .8125rem; font-style: normal; color: var(--muted); }
 .content .view-end { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); }
@@ -507,7 +500,7 @@ html:has(.view-bar) { scroll-padding-top: 9rem; }
   .content .more-media .ev:not(.ev-link) figcaption { margin-top: .75rem; }
 }
 @media (min-width: 1280px) {
-  .has-media { --side: min(20.6vw, 18.25rem); --gap: clamp(1.75rem, 2.8vw, 3.25rem); --edge: 4.5rem; max-width: calc(min(48rem, 100vw - 2 * (var(--side) + var(--gap) + var(--edge)) - 1rem) + 2 * var(--gutter)); }
+  .has-media { --side: min(20.6vw, 18.25rem); --gap: clamp(1.75rem, 2.8vw, 3.25rem); --edge: 1.5rem; max-width: calc(min(48rem, 100vw - 2 * (var(--side) + var(--gap) + var(--edge)) - 1rem) + 2 * var(--gutter)); }
   .has-media .content { --inset: 0rem; display: flow-root; }
   .has-media .q { --inset: calc(2rem + 2px); }
   .beside { display: block; }
@@ -569,4 +562,4 @@ body:has(.viewer[open]) { overflow: hidden; }
   html { scroll-behavior: auto; }
   *, ::before, ::after { animation: none !important; transition: none !important; }
 }
-@media print { .site-head, .site-foot, .prev-next, .side-arrow { display: none; } }
+@media print { .site-head, .site-foot, .prev-next, .view-bar { display: none; } }

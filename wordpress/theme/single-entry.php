@@ -11,15 +11,9 @@ $prev = $i ? $all[$i - 1] : null;
 $next = $i !== false ? ($all[$i + 1] ?? null) : null;
 $short = post_password_required() ? '' : rti_standard_html($entry);
 $full = apply_filters('the_content', get_the_content());
-if ($short) {
-    $full = rti_part_ids($full);
-    rti_view_bar(rti_minutes($short), rti_minutes($full));
-}
+if ($short) $full = rti_part_ids($full);
+rti_view_bar($prev, $next, $short ? [rti_minutes($short), rti_minutes($full)] : null);
 ?>
-<nav class="side-arrows" aria-label="Previous and next entry">
-  <?php if ($prev) : ?><a class="side-arrow side-prev" href="<?php echo esc_url(get_permalink($prev)); ?>" aria-label="Previous entry: <?php echo esc_attr(get_the_title($prev)); ?>" title="<?php echo esc_attr(get_the_title($prev)); ?>">&larr;</a><?php endif; ?>
-  <?php if ($next) : ?><a class="side-arrow side-next" href="<?php echo esc_url(get_permalink($next)); ?>" aria-label="Next entry: <?php echo esc_attr(get_the_title($next)); ?>" title="<?php echo esc_attr(get_the_title($next)); ?>">&rarr;</a><?php endif; ?>
-</nav>
 <article class="sheet read<?php if (rti_has_media()) echo ' has-media'; ?>">
   <header class="entry-head">
     <a class="back" href="/episodes/">&larr; All entries</a>

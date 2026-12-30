@@ -49,16 +49,31 @@ function rti_minutes(string $html): int {
     return max(1, (int) ceil(str_word_count(wp_strip_all_tags($html)) / RTI_WORDS_PER_MINUTE));
 }
 
-/** The bar with the Standard / Extended switch, under the site header. */
-function rti_view_bar(int $short, int $full): void {
+/** An arrow to the neighboring entry, or an empty place for it at the first and last one. */
+function rti_side_arrow(?WP_Post $entry, string $label, string $arrow): void {
+    if (!$entry) {
+        echo '<span class="side-arrow" aria-hidden="true"></span>';
+        return;
+    }
+    $title = get_the_title($entry);
+    printf('<a class="side-arrow" href="%s" aria-label="%s" title="%s">%s</a>',
+        esc_url(get_permalink($entry)), esc_attr("$label: $title"), esc_attr($title), $arrow);
+}
+
+/** The bar under the site header: an arrow at each end and, when there are two views, the Standard / Extended switch. */
+function rti_view_bar(?WP_Post $prev, ?WP_Post $next, ?array $minutes): void {
     ?>
 <div class="view-bar">
   <div class="wide">
+    <?php rti_side_arrow($prev, 'Previous entry', '&larr;'); ?>
+    <?php if ($minutes) : ?>
     <p class="view-note"><span class="note-standard">You're reading the short version.</span><span class="note-extended">You're reading the full text.</span></p>
     <div class="view-switch" role="group" aria-label="How much to show">
-      <button type="button" data-view-set="standard">Standard <small><?php echo $short; ?> min</small></button>
-      <button type="button" data-view-set="extended">Extended <small><?php echo $full; ?> min</small></button>
+      <button type="button" data-view-set="standard">Standard <small><?php echo $minutes[0]; ?> min</small></button>
+      <button type="button" data-view-set="extended">Extended <small><?php echo $minutes[1]; ?> min</small></button>
     </div>
+    <?php endif; ?>
+    <?php rti_side_arrow($next, 'Next entry', '&rarr;'); ?>
   </div>
 </div>
     <?php
