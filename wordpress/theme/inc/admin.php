@@ -22,8 +22,8 @@ function rti_details_box(WP_Post $post): void {
     foreach (RTI_DETAIL_FIELDS as $key => [$label, $help]) {
         $is_year = str_starts_with($key, 'year');
         printf(
-            '<tr><th><label for="rti_%1$s">%2$s</label></th><td><input type="%3$s" id="rti_%1$s" name="rti_%1$s" value="%4$s" class="%5$s"><p class="description">%6$s</p></td></tr>',
-            $key, $label, $is_year ? 'number' : 'text', esc_attr(rti_meta($post->ID, $key)), $is_year ? 'small-text' : 'large-text', $help
+            '<tr><th><label for="rti_%1$s">%2$s</label></th><td><input type="%3$s" id="rti_%1$s" name="rti_%1$s" value="%4$s" class="%5$s"%7$s><p class="description">%6$s</p></td></tr>',
+            $key, $label, $is_year ? 'number' : 'text', esc_attr(rti_meta($post->ID, $key)), $is_year ? 'small-text' : 'large-text', $help, $is_year ? '' : ' maxlength="' . RTI_LINE_MAX . '"'
         );
     }
     $options = '<option value="0">The first theme ticked</option>';

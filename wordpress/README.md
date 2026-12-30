@@ -61,6 +61,7 @@ Have a separate verification agent do this, fix what it finds, and check again u
 - **Sources** are the entry's `_rti_sources` field: a list of `{title, url, kind, supports, also}`. A source's number is its place in the list, starting at 1. Only `title` is required. `kind` is `primary`, `official`, `court`, `legislative`, `research`, `book`, `journalism`, `proponent` or `reference` (when left out); `supports` is the note shown under the source; `also` lists more copies as `{title, url}`.
 - **Markers** are typed in the text as the source's number in square brackets: `[3]`, or `[3][7]` for two. The page turns each into a small link to that source. A number the entry has no source for stays as typed. Never write the `<sup>` yourself.
 - **Standard text**, the short view, is the `_rti_standard` field: `{intro, segments: [{part, heading, conditioned, truth: [], why, quote: {text, by} or null}]}`. It takes the same markers. Send it whole; `{}` removes it.
+- **Entry details**: `rti_number` is the entry number, a whole number from 1 that no other published entry has (a taken one is refused with 409; drafts may share one). `rti_years` is one year or a range, `"1967"` or `"1917–1959"`; it places the entry on the timeline. The subtitle and topic line are `_rti_subtitle` and `_rti_topic` in `meta`, plain text up to 300 characters. All four are what the "Entry details" box edits.
 - **Picture**: the featured image. It is the share picture, and is not shown on the entry's page.
 
 All of it is edited in the Entry sidebar, or over REST by a user who can edit the entry, with an application password:
@@ -74,7 +75,11 @@ POST /wp-json/wp/v2/entry
   "excerpt": "Summary for cards and search engines.",
   "content": "<!-- wp:paragraph {\"className\":\"entry-intro\"} -->\n<p class=\"entry-intro\">A statement [1], and another [2].</p>\n<!-- /wp:paragraph -->",
   "featured_media": 123,
+  "rti_number": 99,
+  "rti_years": "1917–1959",
   "meta": {
+    "_rti_subtitle": "Shown under the title",
+    "_rti_topic": "Small line / On cards",
     "_rti_sources": [
       {"title": "First source", "url": "https://example.com/a", "kind": "primary", "supports": "What it supports."},
       {"title": "A book with no link", "kind": "book", "supports": "Pages 10 to 12."}
