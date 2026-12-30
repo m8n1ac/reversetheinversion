@@ -1,6 +1,7 @@
 <?php
 $entries = rti_entries();
-$groups = rti_groups($entries);
+$lead = array_values(array_filter($entries, fn($e) => $e->menu_order === RTI_HOME_LEAD))[0];
+$groups = rti_groups(array_filter($entries, fn($e) => $e !== $lead));
 $numerals = ['conditioned' => 'I', 'truth' => 'II', 'why' => 'III'];
 get_header(); the_post(); ?>
 <details class="build-note" open>
@@ -17,7 +18,6 @@ get_header(); the_post(); ?>
       <span class="hero-top hero-rise" aria-hidden="true">REVERSE THE</span>
       <span class="hero-word" aria-hidden="true">INV<span>ERS</span>ION</span>
     </h1>
-    <?php echo rti_firmament_box(); ?>
   </div>
 </section>
 <script>document.querySelector('.hero').classList.add('go')</script>
@@ -39,6 +39,7 @@ if (get_the_content()) : ?>
 
   <section aria-labelledby="files-title">
     <h2 id="files-title" class="band-title">The Files <span>/</span> <?php echo count($entries); ?> entries</h2>
+    <?php rti_lead_card($lead); ?>
     <nav class="group-nav" aria-label="Jump to a group">
       <ul class="chips">
         <?php foreach ($groups as [$theme, $list]) : ?>
@@ -51,15 +52,17 @@ if (get_the_content()) : ?>
       <h3 class="group-title"><?php echo esc_html($theme->name ?? 'More entries'); ?></h3>
       <?php if ($theme?->description) : ?><p class="group-line"><?php echo esc_html($theme->description); ?></p><?php endif; ?>
       <div class="cards">
-      <?php foreach ($list as $e) : ?>
-        <a class="card" href="<?php echo esc_url(get_permalink($e)); ?>">
-          <span class="num"><?php echo rti_pad($e->menu_order); ?></span>
-          <h4><?php echo esc_html(get_the_title($e)); ?></h4>
-          <p class="topic"><?php echo esc_html(rti_meta($e->ID, 'topic')); ?></p>
-          <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
-          <span class="more">Examine <span>&rarr;</span></span>
-        </a>
-      <?php endforeach; ?>
+      <?php
+      $pair = array_values(array_filter($list, fn($e) => in_array($e->menu_order, RTI_HOME_PAIR, true)));
+      if (count($pair) === 2) :
+          usort($pair, fn($x, $y) => array_search($x->menu_order, RTI_HOME_PAIR) <=> array_search($y->menu_order, RTI_HOME_PAIR));
+          $list = array_filter($list, fn($e) => !in_array($e, $pair, true)); ?>
+        <div class="pair">
+          <p class="pair-label">Tartaria + Aether</p>
+          <?php array_map('rti_home_card', $pair); ?>
+        </div>
+      <?php endif;
+      array_map('rti_home_card', array_values($list)); ?>
       </div>
     </section>
     <?php endforeach; ?>

@@ -17,13 +17,30 @@ const RTI_FOOT_NAV = [
     '/rss.xml' => 'RSS',
 ];
 
-/** The box with the firmament picture that leads to the Firmament site. */
+/** A picture and a few words that lead to one of the sites. */
+function rti_site_box(string $url, string $picture, string $alt, string $title, string $go): string {
+    return sprintf('<a class="map-box" href="%s">'
+        . '<img src="%s" width="820" height="547" alt="%s" loading="lazy" decoding="async">'
+        . '<span class="map-words"><strong>%s</strong>'
+        . '<span class="map-go">%s<span aria-hidden="true">&nbsp;&rarr;</span></span></span></a>',
+        esc_url($url), esc_url(get_theme_file_uri($picture)), esc_attr($alt), esc_html($title), esc_html($go));
+}
+
+const RTI_VAULT_ALT = 'The flat earth under a hammered vault of glass with water above it, sun, moon and stars inside, standing on stone pillars in the great deep';
+
 function rti_firmament_box(): string {
-    return sprintf('<a class="map-box" href="https://firmament.reversetheinversion.com/">'
-        . '<img src="%s" width="820" height="547" alt="A hammered golden firmament holds back the waters above, with sun, moon and stars over a flat earth set on pillars in the great deep">'
-        . '<span class="map-words"><strong>The single largest inversion of all time</strong>'
-        . '<span class="map-go">Explore the Firmament<span aria-hidden="true">&nbsp;&rarr;</span></span></span></a>',
-        esc_url(get_theme_file_uri('assets/biblical-model.webp')));
+    return rti_site_box('https://firmament.reversetheinversion.com/', 'assets/firmament-vault.webp', RTI_VAULT_ALT,
+        'The single largest inversion of all time', 'Explore the Firmament');
+}
+
+function rti_covenant_box(): string {
+    return rti_site_box('https://covenant.reversetheinversion.com/', 'assets/covenant-scroll.webp',
+        'An open scroll of Greek scripture, Galatians 3:29, lit by a flame', 'The promise to Abraham stands', 'Enter the Covenant');
+}
+
+function rti_awareness_box(): string {
+    return rti_site_box('https://discernedawareness.com/', 'assets/cross-infinity.webp',
+        'A glowing cross standing before an infinity loop of dark stone', 'Knowing is the key', 'Enter Discerned Awareness');
 }
 
 // [firmament_note] in an entry: the box, the owner's note and a direct link to the 3D model.
@@ -57,6 +74,40 @@ function rti_theme_chips(int $id): void {
     echo '<ul class="chips" aria-label="Themes">';
     foreach ($themes as $t) printf('<li><a class="chip" href="%s">%s</a></li>', esc_url(get_term_link($t)), esc_html($t->name));
     echo '</ul>';
+}
+
+/** An entry's card on the home page. */
+function rti_home_card(WP_Post $e): void {
+    ?>
+        <a class="card" href="<?php echo esc_url(get_permalink($e)); ?>">
+          <span class="num"><?php echo rti_pad($e->menu_order); ?></span>
+          <h4><?php echo esc_html(get_the_title($e)); ?></h4>
+          <p class="topic"><?php echo esc_html(rti_meta($e->ID, 'topic')); ?></p>
+          <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
+          <span class="more">Examine <span>&rarr;</span></span>
+        </a>
+    <?php
+}
+
+/** The entry set apart at the top of The Files, with its doors into the Firmament. */
+function rti_lead_card(WP_Post $e): void {
+    ?>
+    <article class="lead-entry">
+      <a class="lead-picture" href="<?php echo esc_url(get_permalink($e)); ?>" tabindex="-1" aria-hidden="true">
+        <img src="<?php echo esc_url(get_theme_file_uri('assets/firmament-vault.webp')); ?>" width="1640" height="1094" alt="" decoding="async">
+      </a>
+      <div class="lead-words">
+        <p class="eyebrow"><?php echo rti_pad($e->menu_order); ?> &middot; The lynchpin</p>
+        <h3><a href="<?php echo esc_url(get_permalink($e)); ?>"><?php echo esc_html(get_the_title($e)); ?></a></h3>
+        <p class="blurb"><?php echo esc_html($e->post_excerpt); ?></p>
+        <ul class="lead-links">
+          <li><a class="lead-go" href="<?php echo esc_url(get_permalink($e)); ?>">Examine &rarr;</a></li>
+          <li><a href="https://firmament.reversetheinversion.com/">The Firmament &rarr;</a></li>
+          <li><a href="https://firmament.reversetheinversion.com/map/">3D flat earth model &rarr;</a></li>
+        </ul>
+      </div>
+    </article>
+    <?php
 }
 
 /** Archive rows, used by the archive and theme pages. */

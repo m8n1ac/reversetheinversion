@@ -19,6 +19,10 @@ const RTI_SOURCE_KINDS = [
 /** Kinds that carry their own authority get the gold badge. */
 const RTI_DOCUMENTARY = ['primary', 'official', 'court', 'legislative'];
 
+// The home page: the entry set apart at the top of The Files, and two entries shown side by side as one story.
+const RTI_HOME_LEAD = 2;
+const RTI_HOME_PAIR = [12, 40];
+
 const RTI_QUESTIONS = [
     'conditioned' => 'What were we conditioned to believe?',
     'truth'       => 'What is the actual truth?',
